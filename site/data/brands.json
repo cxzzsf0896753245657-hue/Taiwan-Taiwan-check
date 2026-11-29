@@ -503,11 +503,11 @@
   {
    "name": "欣全實業",
    "kind": "子公司",
-   "note": "味全持股 98%，飲料包材代工（2014 年網友彙整，現況未確認）",
+   "note": "味全持股 98.68%，飲料包材",
    "src": {
-    "pub": "PTT 網友彙整（2014，現況以官網為準）",
-    "t": "頂新魏家旗下企業整理",
-    "url": "https://disp.cc/b/CPLife/86UK",
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
     "kind": "news"
    }
   },
@@ -530,6 +530,116 @@
     "pub": "kikinote 網友彙整",
     "t": "頂新魏家相關企業",
     "url": "https://kikinote.net/44355",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "康合國際貿易",
+   "kind": "子公司",
+   "note": "持股 99.99%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "中國青年商店",
+   "kind": "子公司",
+   "note": "持股 99.79%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "康全工程",
+   "kind": "子公司",
+   "note": "持股 99.85%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "味全新事業發展",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "維京群島味全國際有限公司",
+   "kind": "子公司",
+   "note": "持股 100%（境外控股）",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "維京群島味全有限公司",
+   "kind": "子公司",
+   "note": "持股 100%（境外控股）",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "泰味全",
+   "kind": "子公司",
+   "note": "持股 60%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "福頂食品",
+   "kind": "轉投資",
+   "note": "持股 37.5%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "康聯投資",
+   "kind": "轉投資",
+   "note": "持股 16.67%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "味全亞洲投資有限公司",
+   "kind": "轉投資",
+   "note": "持股 1%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1201 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1201",
     "kind": "news"
    }
   }
@@ -717,6 +827,50 @@
     "url": "https://health.tainan.gov.tw/warehouse/F812BC5D-EF07-48A1-A901-2A055B4A549B/F_1782983814560e.pdf",
     "kind": "gov"
    }
+  },
+  {
+   "name": "中聯油脂",
+   "kind": "轉投資",
+   "note": "與福壽、福懋合資的油脂廠",
+   "src": {
+    "pub": "自由時報",
+    "t": "中聯油脂董事改選",
+    "url": "https://news.ltn.com.tw/topic/福懋油脂",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "全家便利商店（已出售）",
+   "kind": "前子公司",
+   "note": "原持股約 2 成；2022-12-05 以 80.97 億元出售予萬寶開發，另涉內線交易偵辦",
+   "src": {
+    "pub": "聯合新聞網",
+    "t": "泰山出售全家股權爆內線交易",
+    "url": "https://udn.com/news/story/7321/9661181",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "泰山八寶粥",
+   "kind": "產品",
+   "note": "泰山招牌點心飲品",
+   "src": {
+    "pub": "自由時報",
+    "t": "泰山企業專題",
+    "url": "https://news.ltn.com.tw/topic/泰山企業",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "泰山田中油脂廠、田中食品廠",
+   "kind": "廠區",
+   "note": "彰化田中，各約 1.4 萬坪、1.3 萬坪",
+   "src": {
+    "pub": "今周刊（財訊）",
+    "t": "泰山賣全家之後",
+    "url": "https://www.businesstoday.com.tw/article/category/183027/post/202212250016/",
+    "kind": "news"
+   }
   }
  ],
  "e-fushou": [
@@ -763,6 +917,127 @@
     "url": "https://health.tainan.gov.tw/warehouse/F812BC5D-EF07-48A1-A901-2A055B4A549B/F_1782983814560e.pdf",
     "kind": "gov"
    }
+  },
+  {
+   "name": "福壽新實業",
+   "kind": "子公司",
+   "note": "持股 99.07%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1219 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1219",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "綺麗投資",
+   "kind": "子公司",
+   "note": "持股 85.70%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1219 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1219",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "億載控股集團",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1219 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1219",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "萬集盛農業科技",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1219 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1219",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "洽富實業（氣冷雞、肉品加工）",
+   "kind": "子公司",
+   "note": "持股 47.75%，福壽稱為肉品加工子公司；供應星宇、華航機上餐",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1219 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1219",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "中聯油脂",
+   "kind": "轉投資",
+   "note": "持股 32.33%，與泰山、福懋合資",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1219 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1219",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "洽通實業",
+   "kind": "轉投資",
+   "note": "持股 37.5%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1219 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1219",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "頂大國際",
+   "kind": "轉投資",
+   "note": "持股 28%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1219 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1219",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "宏昇畜牧",
+   "kind": "轉投資",
+   "note": "持股 49%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "1219 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/1219",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "喜瑞爾（寵物食品）",
+   "kind": "品牌",
+   "note": "福壽旗下寵物食品品牌",
+   "src": {
+    "pub": "蕃新聞",
+    "t": "福壽臺北國際食品展",
+    "url": "https://n.yam.com/Article/20250627352163",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "宏昌香油",
+   "kind": "產品",
+   "note": "台南市衛生局公布的中聯油下游產品名單中列於福壽名下",
+   "src": {
+    "pub": "台南市政府衛生局",
+    "t": "中聯油脂大豆沙拉油下游業者及其產品名單",
+    "url": "https://health.tainan.gov.tw/warehouse/F812BC5D-EF07-48A1-A901-2A055B4A549B/F_1783933343265e.pdf",
+    "kind": "gov"
+   }
   }
  ],
  "e-fumao": [
@@ -797,6 +1072,39 @@
     "t": "中聯油脂公司大豆沙拉油下游業者及其產品名單",
     "url": "https://health.tainan.gov.tw/warehouse/F812BC5D-EF07-48A1-A901-2A055B4A549B/F_1782983814560e.pdf",
     "kind": "gov"
+   }
+  },
+  {
+   "name": "寧波轉投資公司",
+   "kind": "轉投資",
+   "note": "1999 年於中國寧波設立，拓展中國市場",
+   "src": {
+    "pub": "股感知識庫",
+    "t": "福懋油（1225）公司介紹",
+    "url": "https://www.stockfeel.com.tw/?p=85744",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "中聯油脂",
+   "kind": "轉投資",
+   "note": "與福壽、泰山合資；福懋將黃豆粉交中聯代為生產銷售",
+   "src": {
+    "pub": "股感知識庫",
+    "t": "福懋油（1225）公司介紹",
+    "url": "https://www.stockfeel.com.tw/?p=85744",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "福懋興業、福懋科技（無關）",
+   "kind": "說明",
+   "note": "名稱相同但屬台塑集團，與福懋油脂無關，勿混淆",
+   "src": {
+    "pub": "股感知識庫",
+    "t": "福懋油（1225）公司介紹",
+    "url": "https://www.stockfeel.com.tw/?p=85744",
+    "kind": "news"
    }
   }
  ],
@@ -901,6 +1209,72 @@
     "t": "築間 11 大品牌全攻略（2024-08）",
     "kind": "news",
     "url": "https://www.beauty321.com/amp/post/63220"
+   }
+  },
+  {
+   "name": "麟德殿牛肉麵（四時茶館）",
+   "kind": "品牌",
+   "note": "2026-04 台中七期開幕",
+   "src": {
+    "pub": "聯合新聞網",
+    "t": "築間新品牌麟德殿・四時茶館開幕",
+    "url": "https://udn.com/news/story/7270/9470255",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "百年土種蔘雞湯",
+   "kind": "品牌",
+   "note": "代理韓國首爾米其林推薦品牌，2026-05 開幕",
+   "src": {
+    "pub": "聯合新聞網",
+    "t": "築間新品牌",
+    "url": "https://udn.com/news/story/7270/9470255",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "中央韓鍋酒舍",
+   "kind": "品牌",
+   "note": "2025-12 加入",
+   "src": {
+    "pub": "旺得富",
+    "t": "築間品牌數達16個",
+    "url": "https://wantrich.chinatimes.com/news/20260204900629-420101",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "喜辰港式點心茶餐廳",
+   "kind": "品牌",
+   "note": "2025-12 加入",
+   "src": {
+    "pub": "旺得富",
+    "t": "築間品牌數達16個",
+    "url": "https://wantrich.chinatimes.com/news/20260204900629-420101",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "芡芳石頭火鍋",
+   "kind": "品牌",
+   "note": "中平價石頭火鍋",
+   "src": {
+    "pub": "風傳媒",
+    "t": "築間專題",
+    "url": "https://www.storm.mg/keyword/築間",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "集團規模",
+   "kind": "說明",
+   "note": "2026-04 旗下 17 個品牌、海內外 179 家店",
+   "src": {
+    "pub": "旺得富",
+    "t": "築間第二季營收",
+    "url": "https://wantrich.chinatimes.com/news/20260428901765-420501",
+    "kind": "news"
    }
   }
  ],
@@ -1370,6 +1744,50 @@
     "pub": "今周刊",
     "t": "中國時報確定花落旺旺集團蔡氏家族（2008）",
     "url": "https://www.businesstoday.com.tw/article/category/183016/post/200811060007/",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "神旺控股",
+   "kind": "子公司",
+   "note": "蔡衍明家族控股公司，2008 年以其名義買下中時集團",
+   "src": {
+    "pub": "天下雜誌",
+    "t": "報告主任，我們買了《中時》",
+    "url": "https://www.cw.com.tw/article/5110709",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "伊林娛樂",
+   "kind": "事業",
+   "note": "模特兒、藝人經紀（網友整理，待查證）",
+   "src": {
+    "pub": "Dcard 網友整理",
+    "t": "旺旺中時媒體集團",
+    "url": "https://www.dcard.tw/f/trending/p/261246737",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "時藝多媒體",
+   "kind": "事業",
+   "note": "特展、藝文活動（網友整理，待查證）",
+   "src": {
+    "pub": "Dcard 網友整理",
+    "t": "旺旺中時媒體集團",
+    "url": "https://www.dcard.tw/f/trending/p/261246737",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "艾普羅民調",
+   "kind": "事業",
+   "note": "市場與民意調查（網友整理，待查證）",
+   "src": {
+    "pub": "Dcard 網友整理",
+    "t": "旺旺中時媒體集團",
+    "url": "https://www.dcard.tw/f/trending/p/261246737",
     "kind": "news"
    }
   }
@@ -2444,6 +2862,448 @@
     "pub": "三立新聞網",
     "t": "劣油案大逆轉 台糖獲賠1191萬元",
     "url": "https://www.setn.com/klist/1353",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-huahang": [
+  {
+   "name": "華信航空",
+   "kind": "子公司",
+   "note": "持股 96.96%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "台灣虎航",
+   "kind": "子公司",
+   "note": "持股 65.48%（2019 年上市前減持）",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "華航園區",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "華美投資",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "華膳空廚",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "華航（亞洲）",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "華航大飯店",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "華夏航科國際",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "臺灣飛機維修公司",
+   "kind": "子公司",
+   "note": "持股 100%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "先啟資訊系統",
+   "kind": "子公司",
+   "note": "持股 93.93%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "華潔洗滌",
+   "kind": "子公司",
+   "note": "持股 55%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "華儲",
+   "kind": "子公司",
+   "note": "持股 54%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "高雄空廚",
+   "kind": "子公司",
+   "note": "持股 53.67%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "桃園航勤",
+   "kind": "轉投資",
+   "note": "持股 49%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "臺灣航勤",
+   "kind": "轉投資",
+   "note": "持股 47.35%",
+   "src": {
+    "pub": "旺得富（公開資訊整理）",
+    "t": "2610 基本資料・轉投資",
+    "url": "https://wantrich.chinatimes.com/tw-market/listed/stock/2610",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-tcbank": [
+  {
+   "name": "台中銀保險經紀人",
+   "kind": "子公司",
+   "note": "前董事長王貴鋒任其負責人期間涉挪用公款 10 億元（另案）",
+   "src": {
+    "pub": "三立新聞網",
+    "t": "台中商業銀行相關報導",
+    "url": "https://www.setn.com/klist/187940",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "台中銀分行（全國約 90 處）",
+   "kind": "說明",
+   "note": "分行名單見高雄市政府公告附件",
+   "src": {
+    "pub": "高雄市政府",
+    "t": "金融機構分行名稱",
+    "url": "https://landp-ws.kcg.gov.tw/FS01/FilePath/5/relfile/38/1757/58ef6d85-3089-47cd-9e3a-39c2f5b21e5d.pdf",
+    "kind": "gov"
+   }
+  }
+ ],
+ "e-xhs": [
+  {
+   "name": "行吟信息科技（上海）",
+   "kind": "子公司",
+   "note": "小紅書營運主體；2026 年出資 DeepSeek 持股平台杭州程硯（0.9565%）",
+   "src": {
+    "pub": "36氪",
+    "t": "DeepSeek 新增出資主體",
+    "url": "https://eu.36kr.com/zh/p/4076523051422852",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "DeepSeek（深度求索）",
+   "kind": "轉投資",
+   "note": "2026-10 透過持股平台投資，金額 10～30 億人民幣，無投票權",
+   "src": {
+    "pub": "新浪財經（21世紀經濟報道）",
+    "t": "小紅書投中梁文鋒",
+    "url": "https://finance.sina.cn/stock/jdts/2026-11-04/detail-inixpvva1670472.d.html",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "圓周旅跡",
+   "kind": "子公司",
+   "note": "AI 旅行規劃，全資收購",
+   "src": {
+    "pub": "新浪財經（21世紀經濟報道）",
+    "t": "小紅書投資布局",
+    "url": "https://finance.sina.cn/stock/jdts/2026-11-04/detail-inixnuir8478820.d.html",
+    "kind": "news"
+   }
+  }
+ ],
+ "e-deepseek": [
+  {
+   "name": "杭州深度求索人工智能基礎技術研究有限公司",
+   "kind": "子公司",
+   "note": "DeepSeek 營運主體，梁文鋒穿透持股約 84%",
+   "src": {
+    "pub": "虎嗅",
+    "t": "誰在管理 DeepSeek",
+    "url": "https://www.huxiu.com/article/4048556.html",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "幻方量化",
+   "kind": "關係企業",
+   "note": "梁文鋒創辦的量化私募，2023 年孵化 DeepSeek 並提供研發經費",
+   "src": {
+    "pub": "鳳凰網科技（彭博）",
+    "t": "DeepSeek 的資金後盾",
+    "url": "https://tech.ifeng.com/c/8prGzEKMvnt",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "杭州程礪、杭州程硯（持股平台）",
+   "kind": "關係企業",
+   "note": "融資持股平台，執行事務合伙人為梁文鋒控制的杭州程策；投資方含騰訊、寧德時代、小紅書等",
+   "src": {
+    "pub": "36氪",
+    "t": "DeepSeek 新增出資主體",
+    "url": "https://eu.36kr.com/zh/p/4076523051422852",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-judydoll": [
+  {
+   "name": "橘宜集團（上海橘宜化妝品）",
+   "kind": "集團",
+   "note": "母公司；旗下另有酵色",
+   "src": {
+    "pub": "The Bamboo Works",
+    "t": "橘宜集團",
+    "url": "https://thebambooworks.com/zh/tag/橘宜化妝品/",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "酵色 JOOCYEE",
+   "kind": "同集團（非名下）",
+   "note": "同屬橘宜集團",
+   "src": {
+    "pub": "The Bamboo Works",
+    "t": "橘宜集團",
+    "url": "https://thebambooworks.com/zh/tag/橘宜化妝品/",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-joocyee": [
+  {
+   "name": "橘宜集團（上海橘宜化妝品）",
+   "kind": "集團",
+   "note": "母公司",
+   "src": {
+    "pub": "The Bamboo Works",
+    "t": "橘宜集團",
+    "url": "https://thebambooworks.com/zh/tag/橘宜化妝品/",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "橘朵 Judydoll",
+   "kind": "同集團（非名下）",
+   "note": "同屬橘宜集團",
+   "src": {
+    "pub": "The Bamboo Works",
+    "t": "橘宜集團",
+    "url": "https://thebambooworks.com/zh/tag/橘宜化妝品/",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-timage": [
+  {
+   "name": "珀萊雅",
+   "kind": "集團",
+   "note": "2019 年收購彩棠",
+   "src": {
+    "pub": "網易",
+    "t": "珀萊雅收購彩棠",
+    "url": "https://www.163.com/dy/article/HV3SCV8S0553657V.html",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "花知曉 Flower Knows",
+   "kind": "同集團（非名下）",
+   "note": "2026 年由珀萊雅取得控股",
+   "src": {
+    "pub": "上交所／第一財經",
+    "t": "Proya gains control of Flower Knows",
+    "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260525_10819574.shtml",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-flowerknows": [
+  {
+   "name": "珀萊雅",
+   "kind": "集團",
+   "note": "2026 年取得控股",
+   "src": {
+    "pub": "上交所／第一財經",
+    "t": "Proya gains control of Flower Knows",
+    "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260525_10819574.shtml",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "彩棠 TIMAGE",
+   "kind": "同集團（非名下）",
+   "note": "同屬珀萊雅",
+   "src": {
+    "pub": "網易",
+    "t": "珀萊雅收購彩棠",
+    "url": "https://www.163.com/dy/article/HV3SCV8S0553657V.html",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-perfectdiary": [
+  {
+   "name": "逸仙電商（廣州逸仙電子商務）",
+   "kind": "集團",
+   "note": "母公司",
+   "src": {
+    "pub": "買購網",
+    "t": "完美日記",
+    "url": "https://www.maigoo.com/best/46701.html",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "Eve Lom",
+   "kind": "同集團（非名下）",
+   "note": "逸仙收購的英國護膚品牌",
+   "src": {
+    "pub": "TechCrunch",
+    "t": "Yatsen to buy Eve Lom",
+    "url": "https://techcrunch.com/?p=2120152",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-skintific": [
+  {
+   "name": "廣州蜚美網路技術",
+   "kind": "集團",
+   "note": "母公司",
+   "src": {
+    "pub": "TVBS新聞網",
+    "t": "中國品牌出海範本",
+    "url": "https://news.tvbs.com.tw/china/3074291",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "Timephoria",
+   "kind": "同集團（非名下）",
+   "note": "菲律賓行銷由 SKINTIFIC 員工代表發言，疑同集團（待查證）",
+   "src": {
+    "pub": "Manila Bulletin",
+    "t": "Timephoria 報導",
+    "url": "https://mb.com.ph/2026/06/09/this-global-cosmetics-brand-believes-makeup-should-be-about-self-expression-not-perfection",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-lilybyred": [
+  {
+   "name": "DYD Co.",
+   "kind": "子公司",
+   "note": "lilybyred 母公司（韓國 KOSDAQ）",
+   "src": {
+    "pub": "Jing Daily",
+    "t": "Chinese firm buys stake in Lilybyred",
+    "url": "https://jingdaily.com/intels/2026-04/06/chinese-firm-buys-controlling-stake-in-k-beauty-brand-lilybyred",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "杭州歡禧集團",
+   "kind": "集團",
+   "note": "2026-04 取得 DYD 36% 股權成最大股東",
+   "src": {
+    "pub": "Jing Daily",
+    "t": "Chinese firm buys stake in Lilybyred",
+    "url": "https://jingdaily.com/intels/2026-04/06/chinese-firm-buys-controlling-stake-in-k-beauty-brand-lilybyred",
+    "kind": "news"
+   }
+  }
+ ],
+ "c-3ce": [
+  {
+   "name": "Stylenanda（Nanda Co.）",
+   "kind": "集團",
+   "note": "3CE 母公司，2018 年由萊雅 100% 收購",
+   "src": {
+    "pub": "Korea JoongAng Daily",
+    "t": "L'Oreal purchases 100% stake in Stylenanda",
+    "url": "https://www.koreajoongangdaily.com/business/loreal-purchases-100-stake-in-stylenanda/11362958",
     "kind": "news"
    }
   }
