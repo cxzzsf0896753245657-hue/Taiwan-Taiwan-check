@@ -5436,7 +5436,7 @@
   ],
   "summary": "電商平台。2025年韓國個資外洩事件確認波及逾20萬台灣用戶，數產署行政檢查中；韓國主管機關另重罰母公司。",
   "origin": "auto",
-  "updated": "2026-11-27T14:05:44Z",
+  "updated": "2026-11-29T15:11:56Z",
   "events": [
    {
     "date": "2026-02-24",
@@ -5482,6 +5482,27 @@
       "pub": "台灣英文新聞",
       "t": "酷澎遭韓國個資委裁罰",
       "url": "https://www.taiwannews.com.tw/zh/news/6381854",
+      "kind": "news"
+     }
+    ]
+   },
+   {
+    "date": "2026-09-21",
+    "case": "數發部裁罰",
+    "tag": "資安",
+    "status": "admin",
+    "text": "數位發展部對酷澎台灣公司與代表人各罰 75 萬元、合計 150 萬元，涉 204,552 個台灣帳號；認定未達情節重大。",
+    "sources": [
+     {
+      "pub": "動區動趨",
+      "t": "酷澎個資外洩台灣罰150萬",
+      "url": "https://www.blocktempo.com/?p=537593",
+      "kind": "news"
+     },
+     {
+      "pub": "中央社",
+      "t": "收到個資外洩通知 別急著只改密碼",
+      "url": "https://www.cna.com.tw/business/chinese/445617",
       "kind": "news"
      }
     ]
@@ -6286,6 +6307,1418 @@
       "kind": "news"
      }
     ]
+   }
+  ]
+ },
+ {
+  "id": "c-changgu",
+  "name": "長谷農產有限公司（三英朝天椒辣椒粉）",
+  "aliases": [
+   "長谷農產",
+   "三英朝天椒"
+  ],
+  "category": "食品/產品",
+  "tags": [
+   "食安"
+  ],
+  "related": [],
+  "summary": "雲林北港業者，明知中國進口辣椒粉驗出蘇丹紅仍加工販售 7,663 公斤，負責人一審判 6 月不得緩刑。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-07-29",
+    "case": "雲林地院一審",
+    "tag": "食安",
+    "status": "guilty",
+    "text": "林姓負責人明知辣椒粉驗出蘇丹色素三號，仍指示員工將剩料 7,663.2 公斤加工成「三英朝天椒辣椒粉」售出，金額約 125 萬元；雲林地院依食安法判 6 月併科罰金 30 萬元、不予緩刑，公司另罰 30 萬元。可上訴。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "辣椒粉含蘇丹紅仍製售 業者辯「吃了沒影響」遭判刑6月",
+      "url": "https://www.cna.com.tw/news/asoc/202608060105.aspx",
+      "kind": "news"
+     },
+     {
+      "pub": "自由時報",
+      "t": "長谷辣椒粉蘇丹紅案判決",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5530297",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-xinlongfa",
+  "name": "鑫隆發實業（百年堂冷壓黃金苦茶油）",
+  "aliases": [
+   "鑫隆發",
+   "百年堂",
+   "聯廣國際",
+   "中寮鄉農會苦茶油"
+  ],
+  "category": "食品/產品",
+  "tags": [
+   "食安"
+  ],
+  "related": [],
+  "summary": "嘉義苦茶油製造商，代工的苦茶油檢出苯駢芘 6.3ppb 超標，產品下架、產線停工。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-08-06",
+    "case": "苦茶油苯駢芘超標",
+    "tag": "食安",
+    "status": "admin",
+    "text": "鑫隆發自主送驗自製苦茶油檢出苯駢芘 6.3ppb（上限 2.0）；委託代工的聯廣國際「百年堂冷壓黃金苦茶油」及中寮鄉農會苦茶油預防性下架回收，嘉義縣衛生局命停工。茶籽產地為中國。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "苦茶油已6家油廠出問題 食藥署將啟動輔導措施",
+      "url": "https://www.cna.com.tw/news/ahel/202608060122.aspx",
+      "kind": "news"
+     },
+     {
+      "pub": "三立新聞網（鏡週刊轉載）",
+      "t": "苦茶油問題廠增至6家",
+      "url": "https://www.mirrormedia.mg/external/setn_1884928",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-nong70",
+  "name": "農七十生物科技（冬化技研苦茶油）",
+  "aliases": [
+   "農七十",
+   "農70",
+   "冬化技研"
+  ],
+  "category": "食品/產品",
+  "tags": [
+   "食安"
+  ],
+  "related": [],
+  "summary": "新北苦茶油業者，自主通報產品苯駢芘 6.4ppb 超標，新北市衛生局勒令苦茶油產線停工。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-08-04",
+    "case": "苦茶油苯駢芘超標",
+    "tag": "食安",
+    "status": "admin",
+    "text": "「冬化技研苦茶油」檢出苯駢芘 6.4ppb，超標 3.2 倍，新北市衛生局勒令苦茶油產線停工；原料來自中國。",
+    "sources": [
+     {
+      "pub": "食力 foodNEXT",
+      "t": "台南、新北公布苦茶油苯駢芘超標",
+      "url": "https://www.foodnext.net/news/newsnow/paper/6971189833",
+      "kind": "news"
+     },
+     {
+      "pub": "中央社",
+      "t": "苦茶油已6家油廠出問題 食藥署將啟動輔導措施",
+      "url": "https://www.cna.com.tw/news/ahel/202608060122.aspx",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-dechang",
+  "name": "德昌商號（台南白河苦茶油）",
+  "aliases": [
+   "德昌"
+  ],
+  "category": "食品/產品",
+  "tags": [
+   "食安"
+  ],
+  "related": [],
+  "summary": "台南白河業者自製苦茶油苯駢芘 3.0ppb 超標，下架封存。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-08-04",
+    "case": "苦茶油苯駢芘超標",
+    "tag": "食安",
+    "status": "admin",
+    "text": "台南市衛生局抽驗德昌商號自製苦茶油檢出苯駢芘 3.0ppb，庫存封存，茶籽購自台中金品芳食品，移請台中市衛生局追查。",
+    "sources": [
+     {
+      "pub": "食力 foodNEXT",
+      "t": "台南、新北公布苦茶油苯駢芘超標",
+      "url": "https://www.foodnext.net/news/newsnow/paper/6971189833",
+      "kind": "news"
+     },
+     {
+      "pub": "中央社",
+      "t": "苦茶油已6家油廠出問題 食藥署將啟動輔導措施",
+      "url": "https://www.cna.com.tw/news/ahel/202608060122.aspx",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-yuanfa",
+  "name": "源發製油工廠（嘉義市苦茶油）",
+  "aliases": [
+   "源發",
+   "聚興製油"
+  ],
+  "category": "食品/產品",
+  "tags": [
+   "食安"
+  ],
+  "related": [],
+  "summary": "嘉義市苦茶油製造商，供應的苦茶油遭台南下游分裝後檢出苯駢芘超標。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-08-04",
+    "case": "苦茶油苯駢芘超標",
+    "tag": "食安",
+    "status": "admin",
+    "text": "台南東山聚興製油工廠向源發購入苦茶油分裝販售，經台南市衛生局抽驗苯駢芘超標，庫存封存並移請嘉義市衛生局查處源頭。",
+    "sources": [
+     {
+      "pub": "食力 foodNEXT",
+      "t": "台南、新北公布苦茶油苯駢芘超標",
+      "url": "https://www.foodnext.net/news/newsnow/paper/6971189833",
+      "kind": "news"
+     },
+     {
+      "pub": "中央社",
+      "t": "苦茶油已6家油廠出問題 食藥署將啟動輔導措施",
+      "url": "https://www.cna.com.tw/news/ahel/202608060122.aspx",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-qingliu",
+  "name": "清六食堂",
+  "aliases": [],
+  "category": "食品/產品",
+  "tags": [
+   "食安"
+  ],
+  "related": [],
+  "summary": "新北新店連鎖餐廳，蒸烤蛋保溫不當致 176 人就醫的沙門氏菌食物中毒，負責人遭起訴。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-10-29",
+    "case": "北檢起訴",
+    "tag": "食安",
+    "status": "trial",
+    "text": "2026 年清明連假中興店、公所店顧客食物中毒，176 人就醫、41 人驗出沙門氏菌；檢方認定蒸烤蛋保溫溫度不當，依食安法過失危害健康、過失傷害等罪起訴謝姓負責人及洪姓合夥人。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "蒸烤蛋保溫不當導致食物中毒 清六食堂負責人遭訴",
+      "url": "https://cna.com.tw/news/asoc/202610290057.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "c-haojun",
+  "name": "好菌好俊康普茶",
+  "aliases": [
+   "好菌好俊"
+  ],
+  "category": "食品/產品",
+  "tags": [
+   "食安",
+   "詐騙"
+  ],
+  "related": [],
+  "summary": "康普茶業者竄改效期、摻過期原料，夫妻檔負責人遭桃檢起訴。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-08-05",
+    "case": "桃檢起訴",
+    "tag": "食安",
+    "status": "trial",
+    "text": "鍾姓、林姓夫妻負責人竄改康普茶效期並使用逾期原料，依三人以上共同詐欺取財、食安法販賣假冒食品罪起訴，聲請沒收犯罪所得 275 萬餘元。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "康普茶竄改效期還摻過期原料 桃檢起訴夫妻檔",
+      "url": "https://www.cna.com.tw/news/asoc/202608050109.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "c-peijun",
+  "name": "珮鈞有限公司",
+  "aliases": [
+   "珮鈞"
+  ],
+  "category": "食品/產品",
+  "tags": [
+   "食安"
+  ],
+  "related": [
+   "保欣企業"
+  ],
+  "summary": "進口商，2018 年中國辣椒粉含蘇丹紅、2024 年越南黑胡椒再驗出蘇丹紅；立委指與保欣企業同址。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024-11-11",
+    "case": "邊境查驗不合格",
+    "tag": "食安",
+    "status": "admin",
+    "text": "食藥署公布 2 批越南黑胡椒檢出蘇丹紅，輸入業者珮鈞為屢犯（2018 年已有中國辣椒粉含蘇丹紅紀錄）；立委揭露其與保欣企業登記同一地址。",
+    "sources": [
+     {
+      "pub": "台灣英文新聞",
+      "t": "越南黑胡椒蘇丹紅 屢犯業者",
+      "url": "https://www.taiwannews.com.tw/zh/news/6241539",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-zhangjn",
+  "name": "張鈞甯",
+  "aliases": [],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "涉中"
+  ],
+  "related": [],
+  "summary": "2024 年賴清德就職時轉發央視「台灣從來不是一個國家」微博貼文（中央社整理）。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024-05-20",
+    "case": "轉發中共官媒統戰貼文",
+    "tag": "涉中",
+    "status": "report",
+    "text": "中央社整理：賴清德就職後，央視微博稱「台灣從來不是一個國家…祖國統一勢不可擋」，張鈞甯等藝人陸續轉發。陸委會其後調查 23 名藝人，2025 年 8 月完成告誡、未處罰；本站未查得其是否在 23 人名單內。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "台灣藝人近年親中表態一覽",
+      "url": "https://www.cna.com.tw/news/aipl/202505160135.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-yangcl",
+  "name": "楊丞琳",
+  "aliases": [],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "涉中"
+  ],
+  "related": [],
+  "summary": "2024 年賴清德就職時轉發央視「台灣從來不是一個國家」微博貼文（中央社整理）。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024-05-20",
+    "case": "轉發中共官媒統戰貼文",
+    "tag": "涉中",
+    "status": "report",
+    "text": "中央社整理：賴清德就職後，央視微博稱「台灣從來不是一個國家…祖國統一勢不可擋」，楊丞琳等藝人陸續轉發。陸委會其後調查 23 名藝人，2025 年 8 月完成告誡、未處罰；本站未查得其是否在 23 人名單內。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "台灣藝人近年親中表態一覽",
+      "url": "https://www.cna.com.tw/news/aipl/202505160135.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-chenyx",
+  "name": "陳妍希",
+  "aliases": [],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "涉中"
+  ],
+  "related": [],
+  "summary": "2024 年賴清德就職時轉發央視「台灣從來不是一個國家」微博貼文（中央社整理）。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024-05-20",
+    "case": "轉發中共官媒統戰貼文",
+    "tag": "涉中",
+    "status": "report",
+    "text": "中央社整理：賴清德就職後，央視微博稱「台灣從來不是一個國家…祖國統一勢不可擋」，陳妍希等藝人陸續轉發。陸委會其後調查 23 名藝人，2025 年 8 月完成告誡、未處罰；本站未查得其是否在 23 人名單內。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "台灣藝人近年親中表態一覽",
+      "url": "https://www.cna.com.tw/news/aipl/202505160135.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-chenqe",
+  "name": "陳喬恩",
+  "aliases": [],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "涉中"
+  ],
+  "related": [],
+  "summary": "2024 年賴清德就職時轉發央視「台灣從來不是一個國家」微博貼文（中央社整理）。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024-05-20",
+    "case": "轉發中共官媒統戰貼文",
+    "tag": "涉中",
+    "status": "report",
+    "text": "中央社整理：賴清德就職後，央視微博稱「台灣從來不是一個國家…祖國統一勢不可擋」，陳喬恩等藝人陸續轉發。陸委會其後調查 23 名藝人，2025 年 8 月完成告誡、未處罰；本站未查得其是否在 23 人名單內。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "台灣藝人近年親中表態一覽",
+      "url": "https://www.cna.com.tw/news/aipl/202505160135.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-yangzw",
+  "name": "楊宗緯",
+  "aliases": [],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "涉中"
+  ],
+  "related": [],
+  "summary": "2024 年賴清德就職時轉發央視「台灣從來不是一個國家」微博貼文（中央社整理）。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024-05-20",
+    "case": "轉發中共官媒統戰貼文",
+    "tag": "涉中",
+    "status": "report",
+    "text": "中央社整理：賴清德就職後，央視微博稱「台灣從來不是一個國家…祖國統一勢不可擋」，楊宗緯等藝人陸續轉發。陸委會其後調查 23 名藝人，2025 年 8 月完成告誡、未處罰；本站未查得其是否在 23 人名單內。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "台灣藝人近年親中表態一覽",
+      "url": "https://www.cna.com.tw/news/aipl/202505160135.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-axin",
+  "name": "阿信（陳信宏）",
+  "aliases": [
+   "陳信宏",
+   "五月天阿信"
+  ],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "涉中"
+  ],
+  "related": [],
+  "summary": "五月天主唱，2024 年北京演唱會說「我們中國人嘛，來北京一定吃烤鴨的」。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024-05",
+    "case": "演唱會發言",
+    "tag": "涉中",
+    "status": "report",
+    "text": "中央社整理：五月天在北京鳥巢開唱時，阿信說「我們中國人嘛，來北京一定吃烤鴨的」。屬言論，非違法認定。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "台灣藝人近年親中表態一覽",
+      "url": "https://www.cna.com.tw/news/aipl/202505160135.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-caiyl",
+  "name": "蔡依林",
+  "aliases": [
+   "Jolin"
+  ],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "涉中"
+  ],
+  "related": [],
+  "summary": "2024 年演唱會說「我們中國南昌最熱情了」。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024",
+    "case": "演唱會發言",
+    "tag": "涉中",
+    "status": "report",
+    "text": "中央社整理：蔡依林於演唱會中說「我們中國南昌最熱情了」。屬言論，非違法認定。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "台灣藝人近年親中表態一覽",
+      "url": "https://www.cna.com.tw/news/aipl/202505160135.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-yerz",
+  "name": "葉瑞璋",
+  "aliases": [],
+  "category": "其他",
+  "tags": [
+   "涉中",
+   "犯罪/司法"
+  ],
+  "related": [],
+  "summary": "前海巡上校，退役後為中國刺探情報，違反國安法判刑 8 月定讞；追繳退休金時脫產遭管收。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024",
+    "case": "國安法判刑定讞",
+    "tag": "涉中",
+    "status": "final",
+    "text": "依違反國家安全法判刑 8 月、沒收犯罪所得 1 萬 5 千元定讞，2025 年 6 月刑滿。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "共諜案專題",
+      "url": "https://news.ltn.com.tw/topic/共諜案",
+      "kind": "news"
+     },
+     {
+      "pub": "自由時報",
+      "t": "國家安全法專題",
+      "url": "https://news.ltn.com.tw/topic/國家安全法",
+      "kind": "news"
+     }
+    ]
+   },
+   {
+    "date": "2026-07-16",
+    "case": "追繳退休金脫產遭管收",
+    "tag": "犯罪/司法",
+    "status": "admin",
+    "text": "國防部追討逾千萬退休金，葉男將基隆房產贈與配偶，法務部行政執行署宜蘭分署聲請管收，為首例。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "共諜案專題",
+      "url": "https://news.ltn.com.tw/topic/共諜案",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p-qianjz",
+  "name": "錢家兆",
+  "aliases": [],
+  "category": "其他",
+  "tags": [
+   "涉中",
+   "犯罪/司法"
+  ],
+  "related": [],
+  "summary": "前四海幫成員，受廈門村長金錢誘惑，試圖吸收金防部退役軍官未遂，判刑 3 年 2 月定讞。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-07-17",
+    "case": "國安法發展組織未遂罪定讞",
+    "tag": "涉中",
+    "status": "final",
+    "text": "高雄高分院依國家安全法發展組織未遂罪判 3 年 2 月，最高法院駁回上訴定讞。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "國家安全法專題",
+      "url": "https://news.ltn.com.tw/topic/國家安全法",
+      "kind": "news"
+     },
+     {
+      "pub": "自由時報",
+      "t": "共諜案專題",
+      "url": "https://news.ltn.com.tw/topic/共諜案",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p-chenmz",
+  "name": "陳敏政",
+  "aliases": [],
+  "category": "其他",
+  "tags": [
+   "涉中",
+   "犯罪/司法"
+  ],
+  "related": [
+   "胡繼堯"
+  ],
+  "summary": "退役中士，與台商胡繼堯遭中國吸收，拍下與不知情少將合照交給中共、獲 1 萬美元。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-07-09",
+    "case": "士林地院一審",
+    "tag": "涉中",
+    "status": "guilty",
+    "text": "依修正前國家安全法發展組織罪判 4 年，另刺探公務秘密未遂判 6 月；曾兩度企圖吸收澎湖林姓少校未遂。可上訴。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "共諜案專題",
+      "url": "https://news.ltn.com.tw/topic/共諜案",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-hujy",
+  "name": "胡繼堯",
+  "aliases": [],
+  "category": "其他",
+  "tags": [
+   "涉中",
+   "犯罪/司法"
+  ],
+  "related": [
+   "陳敏政"
+  ],
+  "summary": "台商，與退役中士陳敏政遭中國吸收，刺探公務秘密未遂。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-07-09",
+    "case": "士林地院一審",
+    "tag": "涉中",
+    "status": "guilty",
+    "text": "依刺探、收集公務秘密未遂罪判 8 月，可上訴。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "共諜案專題",
+      "url": "https://news.ltn.com.tw/topic/共諜案",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-wangwz",
+  "name": "王文宗",
+  "aliases": [],
+  "category": "其他",
+  "tags": [
+   "涉中",
+   "犯罪/司法"
+  ],
+  "related": [
+   "王詩媛"
+  ],
+  "summary": "台南學甲慈濟宮董事長，涉招待里長等百人赴中國旅遊為女兒王詩媛助選，依反滲透法偵辦；另因藏匿學甲 88 槍擊案主嫌判 6 月。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-10-15",
+    "case": "反滲透法、選罷法偵辦",
+    "tag": "涉中",
+    "status": "invest",
+    "text": "台南地檢署搜索，認涉投票行賄罪及反滲透法，諭令 150 萬元交保。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "王文宗、王詩媛被搜索",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5607776",
+      "kind": "news"
+     },
+     {
+      "pub": "公視新聞",
+      "t": "涉招待郵輪旅遊賄選…王文宗父女",
+      "url": "https://news.pts.org.tw/article/831747",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p-wangsy",
+  "name": "王詩媛",
+  "aliases": [],
+  "category": "政治人物",
+  "tags": [
+   "涉中",
+   "犯罪/司法"
+  ],
+  "related": [
+   "王文宗"
+  ],
+  "summary": "2026 台南市議員參選人，涉與父親王文宗招待里長赴中國旅遊，依反滲透法偵辦。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-10-15",
+    "case": "反滲透法、選罷法偵辦",
+    "tag": "涉中",
+    "status": "invest",
+    "text": "台南地檢署認涉投票行賄罪及反滲透法，諭令 100 萬元交保。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "王文宗、王詩媛被搜索",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5607776",
+      "kind": "news"
+     },
+     {
+      "pub": "公視新聞",
+      "t": "王文宗父女交保",
+      "url": "https://news.pts.org.tw/article/831747",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p-qiurl",
+  "name": "邱瑞蓮",
+  "aliases": [],
+  "category": "政治人物",
+  "tags": [
+   "涉中",
+   "犯罪/司法"
+  ],
+  "related": [
+   "陳文中"
+  ],
+  "summary": "2022 北市內湖清白里長候選人（落選），受中共平潭台工部資助發中國快篩賄選，二審依反滲透法判 5 年 8 月。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2022-11-28",
+    "case": "反滲透法起訴首例",
+    "tag": "涉中",
+    "status": "trial",
+    "text": "與丈夫陳文中受福建平潭實驗區台工部資助，取得 4,320 劑中國快篩附名片發放里民。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "反滲透法起訴首例",
+      "url": "https://www.cna.com.tw/news/asoc/202211280256.aspx",
+      "kind": "news"
+     }
+    ]
+   },
+   {
+    "date": "2026-07-09",
+    "case": "高院二審",
+    "tag": "涉中",
+    "status": "guilty",
+    "text": "一審依醫材管理法、選罷法判 3 年 8 月；高院改依反滲透法加重判 5 年 8 月，可上訴。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "里長候選人發中國快篩賄選 改依反滲透法重判5年8月",
+      "url": "https://udn.com/news/story/7321/9617684",
+      "kind": "news"
+     },
+     {
+      "pub": "自由時報",
+      "t": "賄選專題",
+      "url": "https://news.ltn.com.tw/topic/賄選",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p-chenwz2",
+  "name": "陳文中（邱瑞蓮丈夫）",
+  "aliases": [],
+  "category": "其他",
+  "tags": [
+   "涉中",
+   "犯罪/司法"
+  ],
+  "related": [
+   "邱瑞蓮"
+  ],
+  "summary": "邱瑞蓮丈夫，同案受中共資助發中國快篩賄選，二審判 5 年 8 月。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-07-09",
+    "case": "高院二審",
+    "tag": "涉中",
+    "status": "guilty",
+    "text": "高院依反滲透法加重判 5 年 8 月，可上訴。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "改依反滲透法重判5年8月",
+      "url": "https://udn.com/news/story/7321/9617684",
+      "kind": "news"
+     },
+     {
+      "pub": "中央社",
+      "t": "反滲透法起訴首例",
+      "url": "https://www.cna.com.tw/news/asoc/202211280256.aspx",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p-chenlsm",
+  "name": "陳賴素美",
+  "aliases": [],
+  "category": "政治人物",
+  "tags": [
+   "貪污"
+  ],
+  "related": [],
+  "summary": "前民進黨立委，桃園縣市議員任內詐領助理費 785 萬判 2 年緩刑 5 年；立委任內又詐領 240 萬遭起訴。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2023-08",
+    "case": "議員助理費一審",
+    "tag": "貪污",
+    "status": "guilty",
+    "text": "2006–2016 縣市議員任內以低薪高報、人頭助理詐得 785 萬元，桃園地院判應執行 2 年、緩刑 5 年、褫奪公權 3 年。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "陳賴素美又詐立委助理費遭訴",
+      "url": "https://udn.com/news/story/7321/9454673",
+      "kind": "news"
+     }
+    ]
+   },
+   {
+    "date": "2026-04",
+    "case": "立委助理費起訴",
+    "tag": "貪污",
+    "status": "trial",
+    "text": "2015–2020 立委任內與 6 名親友以低薪高報、人頭方式詐領 240 萬元，桃園地檢署依貪污等罪起訴 7 人。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "陳賴素美又詐立委助理費遭訴",
+      "url": "https://udn.com/news/story/7321/9454673",
+      "kind": "news"
+     },
+     {
+      "pub": "聯合新聞網",
+      "t": "前立委陳賴素美詐240萬助理費",
+      "url": "https://udn.com/news/story/7320/9454621",
+      "kind": "news"
+     }
+    ]
+   }
+  ],
+  "party": "民進黨"
+ },
+ {
+  "id": "p-huangjz",
+  "name": "黃俊哲",
+  "aliases": [],
+  "category": "政治人物",
+  "tags": [
+   "貪污"
+  ],
+  "related": [],
+  "summary": "前民進黨新北市議員，涉收賄關說、侵占公益團體款、詐領補助款，收押禁見。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-06-03",
+    "case": "收押禁見",
+    "tag": "貪污",
+    "status": "invest",
+    "text": "新北地檢署指揮廉政署搜索，涉詐領居家照顧補助 20 萬餘元、挪用公益團體 300 多萬元、收受建商 400 萬餘元關說，法院裁定收押禁見。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "賄選專題（黃俊哲收押）",
+      "url": "https://news.ltn.com.tw/topic/賄選",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ],
+  "party": "民進黨"
+ },
+ {
+  "id": "p-linsz",
+  "name": "林世宗",
+  "aliases": [],
+  "category": "民意代表",
+  "tags": [
+   "貪污",
+   "犯罪/司法"
+  ],
+  "related": [],
+  "summary": "民進黨台北市議員（士林北投），涉里長餐會賄選遭士檢搜索約談。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-10-29",
+    "case": "投票行賄罪偵辦",
+    "tag": "犯罪/司法",
+    "status": "invest",
+    "text": "士林地檢署從士林區里長候選人餐會賄選案溯源，搜索其服務處及議會辦公室，朝投票行賄罪偵辦。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "林世宗涉里長餐會賄選",
+      "url": "https://news.ltn.com.tw/topic/林世宗",
+      "kind": "news"
+     },
+     {
+      "pub": "聯合新聞網",
+      "t": "民進黨4連霸議員林世宗涉賄選遭搜索",
+      "url": "https://udn.com/news/story/6656/9844823",
+      "kind": "news"
+     }
+    ]
+   }
+  ],
+  "party": "民進黨"
+ },
+ {
+  "id": "p-liuwc",
+  "name": "劉韋呈",
+  "aliases": [],
+  "category": "政治人物",
+  "tags": [
+   "犯罪/司法"
+  ],
+  "related": [],
+  "summary": "板橋海山里長候選人，涉包場招待選民看電影，新北檢起訴。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-10-02",
+    "case": "選罷法起訴",
+    "tag": "犯罪/司法",
+    "status": "trial",
+    "text": "板橋海山里長候選人，涉包場招待選民看電影，新北地檢署依投票行賄等罪起訴。",
+    "sources": [
+     {
+      "pub": "三立新聞網",
+      "t": "新北檢起訴3里長候選人",
+      "url": "https://www.setn.com/ampnews/1916405",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-xieqy",
+  "name": "謝清炎",
+  "aliases": [],
+  "category": "政治人物",
+  "tags": [
+   "犯罪/司法"
+  ],
+  "related": [],
+  "summary": "中和民有里長（尋求連任），涉在老人共餐發放現金 100 元，新北檢起訴。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-10-02",
+    "case": "選罷法起訴",
+    "tag": "犯罪/司法",
+    "status": "trial",
+    "text": "中和民有里長（尋求連任），涉在老人共餐發放現金 100 元，新北地檢署依投票行賄等罪起訴。",
+    "sources": [
+     {
+      "pub": "三立新聞網",
+      "t": "新北檢起訴3里長候選人",
+      "url": "https://www.setn.com/ampnews/1916405",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-yeyx",
+  "name": "葉宜秀",
+  "aliases": [],
+  "category": "政治人物",
+  "tags": [
+   "犯罪/司法"
+  ],
+  "related": [],
+  "summary": "新莊全泰里長候選人，涉贈送端午節禮品，新北檢起訴。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-10-02",
+    "case": "選罷法起訴",
+    "tag": "犯罪/司法",
+    "status": "trial",
+    "text": "新莊全泰里長候選人，涉贈送端午節禮品，新北地檢署依投票行賄等罪起訴。",
+    "sources": [
+     {
+      "pub": "三立新聞網",
+      "t": "新北檢起訴3里長候選人",
+      "url": "https://www.setn.com/ampnews/1916405",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-zhangfl",
+  "name": "張芳麗",
+  "aliases": [],
+  "category": "民意代表",
+  "tags": [
+   "犯罪/司法"
+  ],
+  "related": [],
+  "summary": "基隆前議長，違反選罷法判刑 7 月、褫奪公權 2 年、緩刑 4 年，2026 年被中選會認定不得登記參選。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-10-16",
+    "case": "候選人資格不符",
+    "tag": "犯罪/司法",
+    "status": "final",
+    "text": "因違反選罷法遭判刑 7 月、褫奪公權 2 年、緩刑 4 年，中選會認定資格不符，不得登記為候選人。",
+    "sources": [
+     {
+      "pub": "公視新聞",
+      "t": "基隆張芳麗資格不符",
+      "url": "https://news.pts.org.tw/article/831747",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ],
+  "party": "無黨籍"
+ },
+ {
+  "id": "p-libd",
+  "name": "李伯道",
+  "aliases": [],
+  "category": "其他",
+  "tags": [
+   "性騷擾"
+  ],
+  "related": [],
+  "summary": "前懲戒法院院長，遭申訴性騷擾成立，興訟敗訴確定。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2023-07-11",
+    "case": "司法院調查",
+    "tag": "性騷擾",
+    "status": "report",
+    "text": "遭指控性騷擾，司法院稱已調查完畢；李伯道稱「未逾矩，若造成不適很抱歉」。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "前懲戒法院院長李伯道涉性騷擾 司法院：已調查完畢",
+      "url": "https://www.cna.com.tw/news/firstnews/202307110298.aspx",
+      "kind": "news"
+     }
+    ]
+   },
+   {
+    "date": "2026-10-08",
+    "case": "性騷擾成立、敗訴確定",
+    "tag": "性騷擾",
+    "status": "final",
+    "text": "遭申訴性騷擾成立，提起行政訴訟敗訴確定。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "前懲戒法院院長李伯道遭申訴性騷擾成立 興訟敗訴確定",
+      "url": "https://cna.com.tw/news/asoc/202610080298.aspx",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-genghis",
+  "name": "成吉思汗健身房（館長陳之漢）",
+  "aliases": [
+   "館長",
+   "陳之漢",
+   "成吉思汗"
+  ],
+  "category": "企業/品牌",
+  "tags": [
+   "性騷擾"
+  ],
+  "related": [],
+  "summary": "網紅館長陳之漢經營的健身房，前員工指控遭主管言語性騷擾、被迫離職，新北市勞工局調查。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-02-12",
+    "case": "職場性騷擾、霸凌指控",
+    "tag": "性騷擾",
+    "status": "invest",
+    "text": "前員工指控 2024、2025 年於三重館、蘆洲館遭主管言語性騷擾並被迫簽自願離職書，公司遲至 2026 年 1 月才調查；新北市勞工局表示將釐清雇主責任，違法最高罰 100 萬。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "館長健身房爆職場性騷、霸凌",
+      "url": "https://news.ltn.com.tw/topic/職場性騷擾",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-sunsheng",
+  "name": "孫生",
+  "aliases": [
+   "反骨男孩"
+  ],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "性犯罪"
+  ],
+  "related": [],
+  "summary": "前「反骨男孩」成員，遭控 4 件性侵案，其中 2 案一審判 1 年 4 月。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-06",
+    "case": "台北地院一審",
+    "tag": "性犯罪",
+    "status": "guilty",
+    "text": "依強制猥褻罪、對未滿 16 歲女子為性交罪共判 1 年 4 月；另涉無故播送性影像等，其餘案件審理中。可上訴。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "前反骨男孩孫生涉4性侵案 2罪共判1年4月",
+      "url": "https://udn.com/news/story/7321/9596978",
+      "kind": "news"
+     },
+     {
+      "pub": "TVBS新聞網",
+      "t": "孫生涉4件性侵案官司未落幕",
+      "url": "https://news.tvbs.com.tw/news/searchresult/%E5%88%A4%E5%88%91/news",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p-yangcy",
+  "name": "楊重源",
+  "aliases": [],
+  "category": "其他",
+  "tags": [
+   "性犯罪"
+  ],
+  "related": [],
+  "summary": "台東馬偕醫院精神科醫師，利用諮商對男病患性騷擾並性侵，一審判 4 年 8 月。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-08-06",
+    "case": "一審判決",
+    "tag": "性犯罪",
+    "status": "guilty",
+    "text": "依利用醫療機會性騷擾罪判 4 月、強制性交罪判 4 年 8 月，可上訴。",
+    "sources": [
+     {
+      "pub": "三立新聞網（鏡週刊轉載）",
+      "t": "精神科名醫驚爆性侵",
+      "url": "https://www.mirrormedia.mg/external/amp/setn_1885015",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "p-sakuliu",
+  "name": "撒古流",
+  "aliases": [
+   "撒古流‧巴瓦瓦隆"
+  ],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "性犯罪"
+  ],
+  "related": [],
+  "summary": "排灣族藝術家，強制性交罪判 4 年 6 月定讞，國家文藝獎遭撤銷並追回獎金。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-04",
+    "case": "最高法院定讞",
+    "tag": "性犯罪",
+    "status": "final",
+    "text": "2021 年倚仗權勢對仰慕其藝術的女子強制性交，一、二審判 4 年 6 月，最高法院駁回上訴定讞；國藝會撤銷國家文藝獎、追回 100 萬元獎金。",
+    "sources": [
+     {
+      "pub": "關鍵評論網（整理中央社）",
+      "t": "撒古流性侵判刑定讞",
+      "url": "https://www.thenewslens.com/article/266774",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p-yanyl",
+  "name": "炎亞綸",
+  "aliases": [
+   "吳秉孺",
+   "Aaron Yan"
+  ],
+  "category": "藝人/公眾人物",
+  "tags": [
+   "性犯罪"
+  ],
+  "related": [],
+  "summary": "拍攝、持有並傳送未成年交往對象的性影像，判 7 月緩刑 3 年確定。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2024-05-30",
+    "case": "士林地院判決",
+    "tag": "性犯罪",
+    "status": "final",
+    "text": "2017–2018 年明知對方未滿 18 歲仍拍攝性行為影像並傳給 2 名網友，依兒少性剝削條例判 7 月、另個資法判 4 月，均緩刑 3 年；強制性交部分不起訴。後判刑確定。",
+    "sources": [
+     {
+      "pub": "TVBS新聞網",
+      "t": "Court finds Aaron Yan guilty",
+      "url": "https://news.tvbs.com.tw/english/2502213",
+      "kind": "news"
+     },
+     {
+      "pub": "Taipei Times",
+      "t": "Aaron Yan given sentence",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2024/05/31/2003818662",
+      "kind": "news"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-wufu",
+  "name": "五福旅遊",
+  "aliases": [],
+  "category": "企業/品牌",
+  "tags": [
+   "資安"
+  ],
+  "related": [],
+  "summary": "2026 年初遭駭，約 20 萬份旅客護照影像外洩，觀光署認定情節重大罰 100 萬。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026",
+    "case": "個資外洩裁罰",
+    "tag": "資安",
+    "status": "admin",
+    "text": "1 月偵測系統遭攻擊，旅客姓名、護照影像、行程等外洩並遭公開；觀光署認定違法情節重大，罰 100 萬元。",
+    "sources": [
+     {
+      "pub": "公視新聞",
+      "t": "五福旅遊20萬旅客個資遭駭 觀光署開罰100萬",
+      "url": "https://news.pts.org.tw/article/803570",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "c-absolute",
+  "name": "絕對能源集團",
+  "aliases": [
+   "EGT幣",
+   "TBT幣"
+  ],
+  "category": "企業/品牌",
+  "tags": [
+   "詐騙"
+  ],
+  "related": [],
+  "summary": "假借特別股吸金後，再以自創 EGT、TBT 虛擬幣吸金 57 億元，負責人等 10 人二度起訴。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026",
+    "case": "北檢二度起訴",
+    "tag": "詐騙",
+    "status": "trial",
+    "text": "架設去中心化借貸平台，以自創 EGT 幣、TBT 幣招攬至少 1,570 人吸金 57 億餘元，依詐欺犯罪危害防制條例等罪起訴 10 人，求刑 8 年至 20 年以上；先前已因特別股吸金 2 億多被起訴。",
+    "sources": [
+     {
+      "pub": "公視新聞",
+      "t": "創虛擬EGT幣吸金57億元 絕對能源集團再遭起訴",
+      "url": "https://news.pts.org.tw/article/810136",
+      "kind": "news"
+     }
+    ],
+    "manual": true
+   }
+  ]
+ },
+ {
+  "id": "c-honghan",
+  "name": "鴻翰創意（曾鴻益）",
+  "aliases": [
+   "曾鴻益"
+  ],
+  "category": "企業/品牌",
+  "tags": [
+   "詐騙"
+  ],
+  "related": [],
+  "summary": "加密貨幣交易業者，涉以「幣流迴圈」助詐團洗錢 4 千餘萬，負責人等 8 人起訴。",
+  "origin": "manual",
+  "updated": "2026-11-29T15:11:56Z",
+  "events": [
+   {
+    "date": "2026-04-27",
+    "case": "北檢起訴",
+    "tag": "詐騙",
+    "status": "trial",
+    "text": "負責人曾鴻益與詐團成員合作，將 4,396 萬餘元贓款換成泰達幣並以幣流迴圈藏匿流向，依洗錢、偽造文書等罪起訴 8 人。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "幣流迴圈 助詐團洗錢4千萬",
+      "url": "https://news.ltn.com.tw/amp/news/society/paper/1752700",
+      "kind": "news"
+     }
+    ],
+    "manual": true
    }
   ]
  }
