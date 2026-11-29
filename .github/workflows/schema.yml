@@ -1,0 +1,18 @@
+name: 規格檢查
+
+# 任何資料、規格或網頁改動都檢查一次是否符合 site/data/schema.json。
+# 不符合時這個檢查會標紅，Actions 頁面會列出哪一筆、哪個欄位有問題。
+on:
+  push:
+    paths: ["site/data/**", "site/index.html", "tools/**"]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/check_schema.py

@@ -16,10 +16,8 @@ DATA = os.path.join(ROOT, 'site', 'data')
 INBOX = os.path.join(ROOT, 'inbox')
 RULES = json.load(open(os.path.join(DATA, 'rules.json'), encoding='utf-8'))
 NOW = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-CATS = ['食品/產品', '企業/品牌', 'App/科技', '企業人物', '民意代表', '政治人物', '藝人/公眾人物', '組織/政黨', '其他']
-TAGS = ['食安', '涉中', '貪污', '犯罪/司法', '性犯罪', '性騷擾', '性別歧視', '資安', '詐騙', '其他']
-STATUS = ['final', 'guilty', 'trial', 'admin', 'civil', 'warn', 'invest', 'report', 'affected', 'clear']
-PARTIES = ['國民黨', '民進黨', '民眾黨', '時代力量', '無黨籍', '其他政黨']
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spec import CATS, TAGS, STATUS, PARTIES  # noqa: E402  規格來自 site/data/schema.json
 
 
 def load(name, default):

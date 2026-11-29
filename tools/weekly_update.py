@@ -9,17 +9,21 @@
     來源不夠強（沒有官方文件、也不到兩家媒體）的標示為「待查證」。
     不會修改 entries.json，所以原始資料不會被 AI 改壞。
 指令：本檔案讀取 tools/weekly_prompt.md 作為完整指令，可直接在 GitHub 網頁上編輯。
-環境變數：GEMINI_API_KEY（必要）、GEMINI_MODEL、WEEKLY_DAYS（預設 10）、WEEKLY_TRACK（預設 10）、WEEKLY_DRY=1（只印不寫）。
+規格：欄位、列舉值、名下事業（holdings）格式都由 site/data/schema.json 決定（經 tools/spec.py），改規格不用改程式。
+名下事業：新事件附帶的 holdings 寫進 inbox；另每週輪流替既有公司補名下事業，寫進 site/data/brands_auto.json（不動人工整理的 brands.json）。
+環境變數：GEMINI_API_KEY（必要）、GEMINI_MODEL、WEEKLY_DAYS（預設 10）、WEEKLY_TRACK（預設 10）、WEEKLY_HOLD（預設 6）、WEEKLY_DRY=1（只印不寫）。
 """
 import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import process_inbox as P  # noqa: E402
+import spec as SPEC  # noqa: E402  規格來自 site/data/schema.json
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 TZ = datetime.timezone(datetime.timedelta(hours=8))
 TODAY = datetime.datetime.now(TZ).date()
-POLITICAL = ('民意代表', '政治人物', '組織/政黨')
+POLITICAL = SPEC.POLITICAL
+COMPANY_CATS = ('企業/品牌', '食品/產品', 'App/科技', '企業人物')
 MAX_NEW = 40
 SLEEP = float(os.environ.get('WEEKLY_SLEEP', '7'))   # 免費額度每分鐘次數有限
 
@@ -159,8 +163,58 @@ def validate(c, canon, forced_name=None):
         ev['party'] = c['party']
     aliases = [a for a in (c.get('aliases') or []) if isinstance(a, str) and 2 <= len(a) <= 30][:5]
     related = [a for a in (c.get('related') or []) if isinstance(a, str) and 1 <= len(a) <= 40][:6]
-    return {'name': name, 'aliases': aliases, 'category': cat, 'related': related, 'summary': text[:80],
-            'verified': strong, 'event': ev}, 'ok'
+    item = {'name': name, 'aliases': aliases, 'category': cat, 'related': related, 'summary': text[:80],
+            'verified': strong, 'event': ev}
+    if cat in COMPANY_CATS and c.get('holdings'):
+        hs = check_holdings(c.get('holdings'), keys)
+        if hs:
+            item['holdings'] = hs
+    return item, 'ok'
+
+
+def check_holdings(raw, owner_keys):
+    """驗證名下事業：kind 合法、來源網址讀得到且頁面提到該事業名稱。回傳清單。"""
+    out, seen = [], set()
+    for h in (raw or [])[:40]:
+        if not isinstance(h, dict):
+            continue
+        n = str(h.get('name') or '').strip()
+        k = h.get('kind')
+        if not (1 <= len(n) <= 40) or k not in SPEC.HOLDING_KINDS or P.norm(n) in seen:
+            continue
+        src = h.get('src') or {}
+        u = str(src.get('url') or '')
+        if not u.startswith('https://'):
+            continue
+        got = probe(u)
+        if not got:
+            continue
+        final, page = got
+        np = P.norm(page)
+        if P.norm(n) not in np:
+            continue            # 來源頁面沒提到這個事業
+        seen.add(P.norm(n))
+        kind = P.kind_of(final)
+        out.append({'name': n, 'kind': k, 'note': str(h.get('note') or '')[:120],
+                    'src': {'pub': str(src.get('pub') or urllib.parse.urlparse(final).hostname)[:40], 't': str(src.get('t') or '')[:100], 'url': final, 'kind': kind},
+                    'manual': kind == 'news'})
+    return out
+
+
+def holding_targets(limit, checked):
+    """還沒有（或很少）名下事業的公司類對象，依上次檢查時間輪流。"""
+    brands = P.load('brands.json', {})
+    auto = P.load('brands_auto.json', {})
+    cands = []
+    for e in P.load('entries.json', []):
+        if e.get('category') not in COMPANY_CATS:
+            continue
+        n = len(brands.get(e['id'], [])) + len(auto.get(e['id'], []))
+        if n >= 15:
+            continue
+        cands.append((checked.get('hold:' + e['id'], ''), n, e))
+    cands.sort(key=lambda x: (x[0], x[1]))
+    return [c[2] for c in cands[:limit]]
 
 
 def track_targets(limit, checked):
@@ -198,7 +252,7 @@ def main():
 
     def prompt_for(task, since_d, context=''):
         return (template.replace('{{TODAY}}', TODAY.isoformat()).replace('{{SINCE}}', since_d)
-                .replace('{{TASK}}', task).replace('{{NAMES}}', names).replace('{{CONTEXT}}', context))
+                .replace('{{TASK}}', task).replace('{{SPEC}}', SPEC.prompt_spec()).replace('{{NAMES}}', names).replace('{{CONTEXT}}', context))
 
     def take(cands, label, forced=None):
         nonlocal n_new, seq
@@ -266,6 +320,32 @@ def main():
             run['tracked'].append({'name': e['name'], 'accepted': got})
             print(f"track {e['name']}: found {len(cands)}, accepted {got}")
             time.sleep(SLEEP)
+        auto = P.load('brands_auto.json', {})
+        run['holdings'] = []
+        for e in holding_targets(int(os.environ.get('WEEKLY_HOLD', '6')), log.get('checked', {})):
+            have = [b['name'] for b in P.load('brands.json', {}).get(e['id'], []) + auto.get(e['id'], [])]
+            task = (f'只整理「{e["name"]}」（{e["category"]}）的名下事業，不要找新事件。'
+                    '輸出格式改為 {"holdings": [ … ]}，每筆格式見規格中的 holdings。'
+                    + ('已收錄（不要重複）：' + '、'.join(have[:60]) + '。' if have else '')
+                    + '找不到可靠來源就輸出 {"holdings": []}。')
+            try:
+                res = ask(prompt_for(task, since), key, model)
+                raw = res.get('holdings') if isinstance(res, dict) else []
+            except RateLimited:
+                raise
+            except Exception as ex:
+                print('holdings failed', e['name'], str(ex)[:100])
+                time.sleep(SLEEP)
+                continue
+            log.setdefault('checked', {})['hold:' + e['id']] = P.NOW
+            hs = [h for h in check_holdings(raw, set()) if P.norm(h['name']) not in {P.norm(x) for x in have}]
+            if hs:
+                auto[e['id']] = auto.get(e['id'], []) + hs
+            run['holdings'].append({'name': e['name'], 'added': len(hs)})
+            print(f"holdings {e['name']}: +{len(hs)}")
+            time.sleep(SLEEP)
+        if not dry:
+            P.save('brands_auto.json', auto)
     except RateLimited:
         run['note'] = '免費額度用完，下週（或手動再執行）繼續'
         print('rate limited; stopping early')

@@ -83,3 +83,12 @@ base64 -w0 bilei.jks   # 複製輸出貼到 ANDROID_KEYSTORE_B64
 - **程式把關**（不信任 AI 的回答）：欄位與列舉值必須合法、日期不能在未來；每個來源網址都會實際打開，讀不到或頁面沒提到對象就丟棄；與既有資料來源相同或同日同案同狀態的視為重複；性犯罪／性騷擾沒有官方文件或兩家媒體者不收；`final` 沒有官方或法院來源時降為 `guilty`。
 - **寫入方式**：結果寫進 `site/data/inbox.json`（stage `ai`，origin `weekly`），APP 與網站會合併顯示；沒有官方文件、也不到兩家媒體的標示「待查證」。不會修改 `entries.json`，原始資料不會被 AI 改動。被丟棄的候選與原因記在 `site/data/weekly_log.json`（保留最近 12 次）。
 - 環境變數可調：`WEEKLY_DAYS`（搜尋天數，預設 10）、`WEEKLY_TRACK`（每次追蹤件數，預設 10）、`GEMINI_MODEL`。
+
+
+## 資料規格（唯一來源：`site/data/schema.json`）
+
+- 分類、議題、狀態、政黨、來源種類、名下事業的種類與欄位，全部寫在 `site/data/schema.json`。
+- 每週自動更新（`tools/weekly_update.py`）把規格轉成給 Gemini 的格式說明（提示詞裡的 `{{SPEC}}`），並用同一份規格驗證回傳內容；改規格不用改程式或提示詞。
+- 名下事業：自動更新會替新出現的公司附上 `holdings`，並每週輪流替既有公司補子公司、品牌、分店，寫進 `site/data/brands_auto.json`（人工整理的 `brands.json` 不會被改）。網頁會合併兩者，自動補的標「待查證」。
+- `tools/check_schema.py` 檢查所有資料檔與 `index.html` 的分類／狀態標籤是否符合規格；GitHub Actions 的「規格檢查」在每次資料或程式改動時執行，每週更新寫入前也會先檢查。
+- 改規格的步驟：改 `schema.json` →（若新增分類、議題或狀態）同步 `index.html` 的 `CATS`／`TAGS`／`ST` → 推上去；規格檢查沒過會標紅並列出差異。

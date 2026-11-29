@@ -28,6 +28,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python3 tools/weekly_update.py
+      - name: 依規格檢查資料（site/data/schema.json）
+        run: python3 tools/check_schema.py
       - name: 存回 repo
         id: commit
         run: |
