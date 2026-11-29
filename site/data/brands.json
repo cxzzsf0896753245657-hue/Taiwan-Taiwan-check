@@ -433,6 +433,105 @@
     "url": "https://www.weichuan.com.tw/tw/product/service/sales",
     "kind": "news"
    }
+  },
+  {
+   "name": "晟順農牧場股份有限公司",
+   "kind": "子公司",
+   "note": "味全 100% 持股；2020 年味全將牧場事業分割讓與該公司（林鳳營等牧場營運）",
+   "src": {
+    "pub": "公開資訊觀測站（鉅亨網轉載）",
+    "t": "味全分割讓與牧場事業予晟順農牧場",
+    "url": "https://news.cnyes.com/news/id/4475818",
+    "kind": "gov"
+   }
+  },
+  {
+   "name": "杭州味全食品有限公司",
+   "kind": "子公司",
+   "note": "中國子公司，負責大陸事業；味全經味全食品投資有限公司持有",
+   "src": {
+    "pub": "公開資訊觀測站重大訊息（富邦轉載）",
+    "t": "代子公司杭州味全食品有限公司公告",
+    "url": "https://fubon-ebrokerdj.fbs.com.tw//z/zc/zcv/zcvz/zcvz_AC729067-117A-4D62-B19A-97E6EED0EA81.djhtm",
+    "kind": "gov"
+   }
+  },
+  {
+   "name": "蘇州味全食品有限公司",
+   "kind": "子公司",
+   "note": "味全直接及間接持股 100% 的國外（中國）子公司",
+   "src": {
+    "pub": "公開資訊觀測站重大訊息（富邦轉載）",
+    "t": "代子公司杭州味全食品有限公司公告",
+    "url": "https://fubon-ebrokerdj.fbs.com.tw//z/zc/zcv/zcvz/zcvz_AC729067-117A-4D62-B19A-97E6EED0EA81.djhtm",
+    "kind": "gov"
+   }
+  },
+  {
+   "name": "杭州味全生技食品有限公司",
+   "kind": "子公司",
+   "note": "味全直接及間接持股 100% 的國外（中國）子公司",
+   "src": {
+    "pub": "公開資訊觀測站重大訊息（Yahoo股市轉載）",
+    "t": "味全代子公司公告",
+    "url": "https://tw.stock.yahoo.com/quote/1201",
+    "kind": "gov"
+   }
+  },
+  {
+   "name": "味全食品投資有限公司",
+   "kind": "子公司",
+   "note": "擔任杭州味全食品的法人董事，為味全對大陸投資的控股公司",
+   "src": {
+    "pub": "公開資訊觀測站重大訊息（Yahoo股市轉載）",
+    "t": "味全代子公司公告",
+    "url": "https://tw.stock.yahoo.com/quote/1201",
+    "kind": "gov"
+   }
+  },
+  {
+   "name": "味全龍（職棒球隊）",
+   "kind": "球隊",
+   "note": "中職創始球隊，1999 年解散；2019 年由味全／頂新重組，2021 年重返中職一軍",
+   "src": {
+    "pub": "公視新聞",
+    "t": "台灣職棒30年 味全龍20年後重返中職",
+    "url": "https://news.pts.org.tw/article/450410",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "欣全實業",
+   "kind": "子公司",
+   "note": "味全持股 98%，飲料包材代工（2014 年網友彙整，現況未確認）",
+   "src": {
+    "pub": "PTT 網友彙整（2014，現況以官網為準）",
+    "t": "頂新魏家旗下企業整理",
+    "url": "https://disp.cc/b/CPLife/86UK",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "松青超市（已結束）",
+   "kind": "前子公司",
+   "note": "味全持股 97.78%；2015 年因虧損與食安事件影響，終止營業並將部分資產讓與全聯",
+   "src": {
+    "pub": "關鍵評論網",
+    "t": "味全忍痛割捨松青超市",
+    "url": "https://www.thenewslens.com/article/30762",
+    "kind": "news"
+   }
+  },
+  {
+   "name": "順胜實業（林鳳營牧場、麟洛牧場等）",
+   "kind": "同集團（非味全名下）",
+   "note": "頂新魏家相關企業，經營飼料與牧場；林鳳營牧場、木崗雞蛋供應來源（2014 年網友彙整）",
+   "src": {
+    "pub": "kikinote 網友彙整",
+    "t": "頂新魏家相關企業",
+    "url": "https://kikinote.net/44355",
+    "kind": "news"
+   }
   }
  ],
  "e-tinghsin": [
