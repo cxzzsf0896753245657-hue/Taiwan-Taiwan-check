@@ -214,6 +214,32 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-06T04:52:38Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [],
+   "rejected": [],
+   "tracked": [],
+   "mode": "news",
+   "note": "免費額度用完，下週（或手動再執行）繼續"
   }
  ],
  "checked": {
