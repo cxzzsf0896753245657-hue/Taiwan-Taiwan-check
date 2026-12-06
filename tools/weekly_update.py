@@ -64,9 +64,15 @@ def pick_model(key, want=None):
     return (alt or [want or 'gemini-3.5-flash'])[0]
 
 
+class NoGrounding(Exception):
+    pass
+
+
 def ask(prompt, key, model):
-    body = {'contents': [{'role': 'user', 'parts': [{'text': prompt}]}], 'tools': [{'google_search': {}}],
-            'generationConfig': {'temperature': 0.1}}
+    grounded = MODEL.get('mode', 'search') == 'search'
+    body = {'contents': [{'role': 'user', 'parts': [{'text': prompt}]}], 'generationConfig': {'temperature': 0.1}}
+    if grounded:
+        body['tools'] = [{'google_search': {}}]
     model = MODEL.get('use', model)
     waited = False
     for attempt in range(10):
@@ -82,6 +88,9 @@ def ask(prompt, key, model):
                 print(f'{e.code} from {model}:', re.sub(r'\s+', ' ', msg)[:1200])
                 # 404、明確額度為 0、或這個模型一次都還沒成功就 429 → 視為此模型不可用，換下一個
                 zero = e.code == 404 or re.search(r'limit: 0\b|"quotaValue": "0"', msg) or not MODEL.get('ok')
+                if e.code == 429 and grounded and not MODEL.get('ok'):
+                    # 免費方案的 Gemini 3 以後不提供 Google 搜尋；改用「自己抓新聞、Gemini 只讀文章」模式
+                    raise NoGrounding()
                 if zero and FALLBACK:
                     model = MODEL['use'] = FALLBACK.pop(0)
                     print('switch model ->', model)
@@ -118,6 +127,97 @@ def probe(url):
     body = re.sub(r'<script[\s\S]*?</script>|<style[\s\S]*?</style>', ' ', raw)
     text = re.sub(r'<[^>]+>', ' ', body)
     return final, ((title.group(1) if title else '') + ' ' + text)[:200000]
+
+
+# ---- 新聞模式（不需要 Gemini 的 Google 搜尋，免費方案可用）----
+FEEDS = [  # 主流媒體 RSS：直接網址，近幾天的新聞
+    'https://feeds.feedburner.com/rsscna/social', 'https://feeds.feedburner.com/rsscna/politics',
+    'https://feeds.feedburner.com/rsscna/local', 'https://feeds.feedburner.com/rsscna/finance',
+    'https://feeds.feedburner.com/rsscna/lifehealth', 'https://feeds.feedburner.com/rsscna/stars',
+    'https://news.ltn.com.tw/rss/society.xml', 'https://news.ltn.com.tw/rss/politics.xml',
+    'https://news.ltn.com.tw/rss/life.xml', 'https://news.ltn.com.tw/rss/business.xml',
+    'https://news.pts.org.tw/xml/newsfeed.xml',
+]
+NEWS_HOSTS = ('cna.com.tw', 'ltn.com.tw', 'pts.org.tw', 'udn.com', 'chinatimes.com', 'tvbs.com.tw', 'mirrormedia.mg',
+              'storm.mg', 'ettoday.net', 'setn.com', 'nownews.com', 'ftvnews.com.tw', 'cts.com.tw', 'ttv.com.tw',
+              'yahoo.com', 'rti.org.tw', 'businesstoday.com.tw', 'cw.com.tw', 'twreporter.org', 'judicial.gov.tw', 'gov.tw')
+_FEED_CACHE = {}
+
+
+def _get(url, n=2_000_000):
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (bilei-daily)', 'Accept-Language': 'zh-TW'})
+    return urllib.request.urlopen(req, timeout=25).read(n).decode('utf-8', 'ignore')
+
+
+def _rss_items(xml):
+    out = []
+    for it in re.findall(r'<item[\s>][\s\S]*?</item>', xml):
+        g = lambda tag: (re.search(rf'<{tag}[^>]*>([\s\S]*?)</{tag}>', it) or [None, ''])[1]
+        clean = lambda x: re.sub(r'<[^>]+>', ' ', re.sub(r'<!\[CDATA\[|\]\]>', '', x or '')).strip()
+        link = clean(g('link'))
+        m = re.search(r'[?&]url=([^&]+)', link)   # Bing 轉址
+        if m and 'bing.com' in link:
+            link = urllib.parse.unquote(m.group(1))
+        d = clean(g('pubDate'))
+        try:
+            dt = datetime.datetime.strptime(d[:25].strip(), '%a, %d %b %Y %H:%M:%S').date()
+        except Exception:
+            dt = None
+        out.append({'title': clean(g('title')), 'url': link, 'date': dt, 'desc': clean(g('description'))[:300],
+                    'pub': clean(g('News:Source') or g('source'))})
+    return out
+
+
+def feed(url):
+    if url not in _FEED_CACHE:
+        try:
+            _FEED_CACHE[url] = _rss_items(_get(url))
+        except Exception as ex:
+            print('feed failed', url[:80], str(ex)[:80])
+            _FEED_CACHE[url] = []
+    return _FEED_CACHE[url]
+
+
+def bing_news(q):
+    return feed('https://www.bing.com/news/search?format=rss&setlang=zh-hant&cc=tw&q=' + urllib.parse.quote(q))
+
+
+def news_context(queries, keywords, since, maxn=10, must=None):
+    """找近期新聞並抓全文，給 Gemini 讀。must：標題或摘要必須包含的字（追蹤特定對象時用）。"""
+    pool = []
+    for q in queries:
+        pool += bing_news(q)
+    for f in FEEDS:
+        pool += [x for x in feed(f) if any(k in x['title'] + x['desc'] for k in keywords)]
+    seen, picked = set(), []
+    for x in pool:
+        u = x['url']
+        if not u.startswith('http') or u in seen or (x['date'] and x['date'].isoformat() < since):
+            continue
+        if not any(h in urllib.parse.urlparse(u).netloc for h in NEWS_HOSTS):
+            continue
+        if must and not any(m in x['title'] + x['desc'] for m in must):
+            continue
+        seen.add(u)
+        picked.append(x)
+    out = []
+    for x in picked[:maxn * 2]:
+        got = probe(x['url'])
+        if not got:
+            continue
+        text = re.sub(r'\s+', ' ', got[1])
+        i = text.find(x['title'][:8]) if x['title'] else -1
+        out.append(f"[{len(out) + 1}] {x['title']}｜{x['pub'] or urllib.parse.urlparse(got[0]).netloc}｜{x['date'] or ''}\n網址：{got[0]}\n內文：{text[max(i, 0):max(i, 0) + 2500]}")
+        if len(out) >= maxn:
+            break
+    return out
+
+
+def news_block(arts):
+    return ('\n\n## 本次沒有搜尋工具：只能根據下列新聞判斷\n'
+            '以下是程式替你抓好的近期新聞全文。只能根據這些文章寫事件，不可用記憶補充；'
+            'sources 的 url 必須逐字使用下列「網址」，pub 寫媒體名稱，kind 寫 news（政府或法院網站寫 gov／court）。'
+            '同一事件有兩家以上媒體時都列出。文章不符合收錄標準就不要收，沒有就輸出空清單。\n\n' + '\n\n'.join(arts))
 
 
 def canon_names():
@@ -303,6 +403,21 @@ def main():
         return (template.replace('{{TODAY}}', TODAY.isoformat()).replace('{{SINCE}}', since_d)
                 .replace('{{TASK}}', task).replace('{{SPEC}}', SPEC.prompt_spec()).replace('{{NAMES}}', names).replace('{{CONTEXT}}', context))
 
+    def run_ask(task, since_d, ctx='', queries=(), keywords=(), must=None):
+        """有搜尋工具就直接問；免費方案沒有搜尋工具時，先自己抓新聞再交給 Gemini 讀。"""
+        if MODEL.get('mode') == 'news':
+            arts = news_context(queries, keywords, since_d, must=must)
+            if not arts:
+                return {}
+            return ask(prompt_for(task, since_d, ctx + news_block(arts)), key, model)
+        try:
+            return ask(prompt_for(task, since_d, ctx), key, model)
+        except NoGrounding:
+            print('Google 搜尋需要付費方案 → 改用新聞模式（自己抓新聞，Gemini 只讀文章）')
+            MODEL.update(mode='news', use=model, ok=False)
+            run['mode'] = 'news'
+            return run_ask(task, since_d, ctx, queries, keywords, must)
+
     def take(cands, label, forced=None):
         nonlocal n_new, seq
         got = 0
@@ -335,7 +450,7 @@ def main():
     try:
         for t in topics:
             try:
-                res = ask(prompt_for(t['task'], since), key, model)
+                res = run_ask(t['task'], since, queries=t.get('queries', []), keywords=t.get('keywords', []))
                 cands = res.get('events') if isinstance(res, dict) else None
                 cands = cands if isinstance(cands, list) else []
             except RateLimited:
@@ -356,7 +471,9 @@ def main():
                     '請只搜尋這個日期之後的新進展：新的起訴、判決（一審、二審、三審、更審、定讞）、處分、撤銷或不起訴。'
                     '新進展要輸出成一個新階段事件；沒有新進展就輸出 {"events": []}。')
             try:
-                res = ask(prompt_for(task, last.get('date', since), ctx), key, model)
+                al = [e['name']] + [a for a in e.get('aliases', []) if len(a) >= 2]
+                res = run_ask(task, max(last.get('date', since) or since, (TODAY - datetime.timedelta(days=60)).isoformat()), ctx,
+                              queries=[e['name'] + ' 判決', e['name'] + ' 起訴'], keywords=al, must=al)
                 cands = res.get('events') if isinstance(res, dict) and isinstance(res.get('events'), list) else []
             except RateLimited:
                 raise
@@ -371,7 +488,7 @@ def main():
             time.sleep(SLEEP)
         auto = P.load('brands_auto.json', {})
         run['holdings'] = []
-        for e in holding_targets(int(os.environ.get('WEEKLY_HOLD', '6')), log.get('checked', {})):
+        for e in ([] if MODEL.get('mode') == 'news' else holding_targets(int(os.environ.get('WEEKLY_HOLD', '6')), log.get('checked', {}))):
             have = [b['name'] for b in P.load('brands.json', {}).get(e['id'], []) + auto.get(e['id'], [])]
             task = (f'只整理「{e["name"]}」（{e["category"]}）的名下事業，不要找新事件。'
                     '輸出格式改為 {"holdings": [ … ]}，每筆格式見規格中的 holdings。'
@@ -409,7 +526,7 @@ def main():
     log['runs'] = (log.get('runs', []) + [run])[-12:]
     P.save('weekly_log.json', log)
     meta = P.load('meta.json', {})
-    meta.update({'lastAuto': P.NOW, 'note': f"每週自動更新：新增 {len(run['accepted'])} 筆（待查證 {sum(1 for a in run['accepted'] if not a['verified'])} 筆），追蹤 {len(run['tracked'])} 件既有案件"})
+    meta.update({'lastAuto': P.NOW, 'note': f"每日自動更新：新增 {len(run['accepted'])} 筆（待查證 {sum(1 for a in run['accepted'] if not a['verified'])} 筆），追蹤 {len(run['tracked'])} 件既有案件"})
     P.save('meta.json', meta)
 
 
