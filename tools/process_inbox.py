@@ -167,10 +167,11 @@ def gemini(parts, key, model):
 
 def stage2(items, history):
     key, pw = os.environ.get('GEMINI_API_KEY', ''), os.environ.get('BILEI_PASSPHRASE', '')
-    model = os.environ.get('GEMINI_MODEL') or 'gemini-2.5-flash'
     if not key or not pw:
         print('stage2 skipped: GEMINI_API_KEY / BILEI_PASSPHRASE not set')
         return 0
+    from weekly_update import pick_model  # 舊模型下架時自動換成目前可用的 Flash
+    model = pick_model(key, os.environ.get('GEMINI_MODEL') or None)
     names = '、'.join(n for n, _ in known_names()[:600])
     n = 0
     for it in items:

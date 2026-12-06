@@ -32,6 +32,32 @@ class RateLimited(Exception):
     pass
 
 
+def pick_model(key, want=None):
+    """用 ListModels 找目前可用、支援 generateContent 的最新 Flash 模型（舊模型下架時自動換新）。"""
+    try:
+        names, tok = [], ''
+        for _ in range(5):
+            u = 'https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key=' + urllib.parse.quote(key) + (('&pageToken=' + tok) if tok else '')
+            d = json.load(urllib.request.urlopen(u, timeout=30))
+            names += [m['name'].split('/')[-1] for m in d.get('models', []) if 'generateContent' in m.get('supportedGenerationMethods', [])]
+            tok = d.get('nextPageToken')
+            if not tok:
+                break
+    except Exception as ex:
+        print('list models failed', str(ex)[:120])
+        return want or 'gemini-3.5-flash'
+    if want and want in names:
+        return want
+    def ver(n):
+        m = re.match(r'gemini-(\d+(?:\.\d+)?)-flash$', n)
+        return float(m.group(1)) if m else -1
+    flash = sorted((n for n in names if ver(n) > 0), key=ver, reverse=True)
+    if flash:
+        return flash[0]
+    alt = [n for n in names if n.startswith('gemini-') and 'flash' in n and not re.search(r'image|tts|live|audio|embed|lite', n)]
+    return (alt or [want or 'gemini-3.5-flash'])[0]
+
+
 def ask(prompt, key, model):
     url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(key)}'
     body = {'contents': [{'role': 'user', 'parts': [{'text': prompt}]}], 'tools': [{'google_search': {}}],
@@ -235,7 +261,8 @@ def main():
     if not key:
         print('skipped: GEMINI_API_KEY not set')
         return
-    model = os.environ.get('GEMINI_MODEL') or 'gemini-2.5-flash'
+    model = pick_model(key, os.environ.get('GEMINI_MODEL') or None)
+    print('model:', model)
     days = int(os.environ.get('WEEKLY_DAYS', '10'))
     dry = os.environ.get('WEEKLY_DRY') == '1'
     template = open(os.path.join(TOOLS, 'weekly_prompt.md'), encoding='utf-8').read()

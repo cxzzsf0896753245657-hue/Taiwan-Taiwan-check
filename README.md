@@ -71,7 +71,7 @@ base64 -w0 bilei.jks   # 複製輸出貼到 ANDROID_KEYSTORE_B64
 2. `.github/workflows/inbox.yml` 會自動執行 `tools/process_inbox.py`：
    - 第一階段（免費、免金鑰）：讀連結標題摘要，依 `site/data/rules.json` 分類，寫進 `site/data/inbox.json`，所有裝置重新整理就看得到（標示待查證）。
    - 第二階段（設定 `GEMINI_API_KEY` 後）：解密原始資料，交給 Gemini 免費額度看圖、讀連結並用 Google 搜尋查證，覆蓋初判；修改前版本存在 `site/data/inbox_history.json`；完成後刪除 `inbox/` 的原始檔。
-3. 需要的 GitHub Secrets（Settings → Secrets and variables → Actions）：`BILEI_PASSPHRASE`（私人資料密語）、`GEMINI_API_KEY`（之後補上即可，沒有時只做第一階段）。可選的 Variable：`GEMINI_MODEL`（預設 gemini-2.5-flash）。
+3. 需要的 GitHub Secrets（Settings → Secrets and variables → Actions）：`BILEI_PASSPHRASE`（私人資料密語）、`GEMINI_API_KEY`（之後補上即可，沒有時只做第一階段）。可選的 Variable：`GEMINI_MODEL`（不填會自動選目前可用的最新 Gemini Flash 模型）。
 
 ## 每日自動更新（Gemini，免費）
 

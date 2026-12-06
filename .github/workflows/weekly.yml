@@ -48,4 +48,4 @@ jobs:
           publish_dir: site
           publish_branch: gh-pages
           force_orphan: true
-          commit_message: 部署網站（每週更新）
+          commit_message: 部署網站（每日更新）
