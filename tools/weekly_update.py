@@ -69,17 +69,19 @@ def ask(prompt, key, model):
             'generationConfig': {'temperature': 0.1}}
     model = MODEL.get('use', model)
     waited = False
-    for attempt in range(6):
+    for attempt in range(10):
         url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(key)}'
         try:
             req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'content-type': 'application/json'})
             r = json.loads(urllib.request.urlopen(req, timeout=180).read())
+            MODEL['ok'] = True
             break
         except urllib.error.HTTPError as e:
             if e.code in (429, 404):
                 msg = e.read().decode('utf-8', 'ignore')
-                print(f'{e.code} from {model}:', re.sub(r'\s+', ' ', msg)[:300])
-                zero = e.code == 404 or re.search(r'limit: 0\b|"quotaValue": "0"', msg)
+                print(f'{e.code} from {model}:', re.sub(r'\s+', ' ', msg)[:1200])
+                # 404、明確額度為 0、或這個模型一次都還沒成功就 429 → 視為此模型不可用，換下一個
+                zero = e.code == 404 or re.search(r'limit: 0\b|"quotaValue": "0"', msg) or not MODEL.get('ok')
                 if zero and FALLBACK:
                     model = MODEL['use'] = FALLBACK.pop(0)
                     print('switch model ->', model)
