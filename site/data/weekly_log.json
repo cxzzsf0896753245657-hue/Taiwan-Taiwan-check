@@ -240,6 +240,144 @@
    "tracked": [],
    "mode": "news",
    "note": "免費額度用完，下週（或手動再執行）繼續"
+  },
+  {
+   "at": "2026-12-06T18:54:26Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "kmt",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "indep",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "董家瑋",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "鄭天財",
+     "tag": "貪污",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "台灣人壽",
+     "tag": "資安",
+     "status": "report",
+     "verified": true
+    },
+    {
+     "name": "NONO",
+     "tag": "性犯罪",
+     "status": "clear",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "性犯罪起訴與判決",
+     "name": "陳喆軒",
+     "reason": "性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "NONO",
+     "accepted": 1
+    },
+    {
+     "name": "歐陽娜娜",
+     "accepted": 0
+    },
+    {
+     "name": "沈慶京",
+     "accepted": 0
+    },
+    {
+     "name": "蘇震清",
+     "accepted": 0
+    },
+    {
+     "name": "泰山企業",
+     "accepted": 0
+    },
+    {
+     "name": "中華統一促進黨",
+     "accepted": 0
+    },
+    {
+     "name": "源春製油廠",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -252,6 +390,13 @@
   "侯佩岑": "2026-12-06T04:42:40Z",
   "黃取榮": "2026-12-06T04:42:40Z",
   "柯文哲": "2026-12-06T04:42:40Z",
-  "廖國棟": "2026-12-06T04:42:40Z"
+  "廖國棟": "2026-12-06T04:42:40Z",
+  "NONO": "2026-12-06T18:54:26Z",
+  "歐陽娜娜": "2026-12-06T18:54:26Z",
+  "沈慶京": "2026-12-06T18:54:26Z",
+  "蘇震清": "2026-12-06T18:54:26Z",
+  "泰山企業": "2026-12-06T18:54:26Z",
+  "中華統一促進黨": "2026-12-06T18:54:26Z",
+  "源春製油廠": "2026-12-06T18:54:26Z"
  }
 }
