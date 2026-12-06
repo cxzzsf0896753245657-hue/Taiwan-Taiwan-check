@@ -1,10 +1,10 @@
-name: 每週自動更新（Gemini）
+name: 每日自動更新（Gemini）
 
-# 每週日 18:50（台灣時間）自動執行，也可以在 GitHub「Actions → 每週自動更新 → Run workflow」手動執行。
+# 每天 18:50（台灣時間）自動執行，也可以在 GitHub「Actions → 每日自動更新 → Run workflow」手動執行。
 # 需要在 Settings → Secrets and variables → Actions 設定 GEMINI_API_KEY。沒有金鑰時會直接略過。
 on:
   schedule:
-    - cron: "50 10 * * 0"
+    - cron: "50 10 * * *"
   workflow_dispatch:
 
 permissions:
@@ -27,6 +27,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          WEEKLY_DAYS: "3"   # 每天跑，只看最近 3 天（重疊一點避免漏掉）
         run: python3 tools/weekly_update.py
       - name: 依規格檢查資料（site/data/schema.json）
         run: python3 tools/check_schema.py
@@ -37,7 +38,7 @@ jobs:
           git config user.email "bilei-bot@users.noreply.github.com"
           git add -A site/data
           if git diff --cached --quiet; then echo "changed=0" >> "$GITHUB_OUTPUT"; exit 0; fi
-          git commit -m "每週自動更新（Gemini）"
+          git commit -m "每日自動更新（Gemini）"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           echo "changed=1" >> "$GITHUB_OUTPUT"
       - if: steps.commit.outputs.changed == '1'

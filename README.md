@@ -73,13 +73,13 @@ base64 -w0 bilei.jks   # 複製輸出貼到 ANDROID_KEYSTORE_B64
    - 第二階段（設定 `GEMINI_API_KEY` 後）：解密原始資料，交給 Gemini 免費額度看圖、讀連結並用 Google 搜尋查證，覆蓋初判；修改前版本存在 `site/data/inbox_history.json`；完成後刪除 `inbox/` 的原始檔。
 3. 需要的 GitHub Secrets（Settings → Secrets and variables → Actions）：`BILEI_PASSPHRASE`（私人資料密語）、`GEMINI_API_KEY`（之後補上即可，沒有時只做第一階段）。可選的 Variable：`GEMINI_MODEL`（預設 gemini-2.5-flash）。
 
-## 每週自動更新（Gemini，免費）
+## 每日自動更新（Gemini，免費）
 
-`.github/workflows/weekly.yml` 每週日 18:50（台灣時間）執行 `tools/weekly_update.py`，也能在 Actions 頁面手動執行（Run workflow）。需要 Secret `GEMINI_API_KEY`，沒有時直接略過。
+`.github/workflows/weekly.yml` 每天 18:50（台灣時間）執行 `tools/weekly_update.py`，也能在 Actions 頁面手動執行（Run workflow）。需要 Secret `GEMINI_API_KEY`，沒有時直接略過。
 
 - **給 Gemini 的完整規格**在 `tools/weekly_prompt.md`（收錄標準、欄位格式、所有列舉值的定義、status 怎麼選、寫作規則、正反範例）。要調整收錄標準直接改這個檔。
 - **搜尋主題**在 `tools/weekly_topics.json`（食安、各黨民意代表、涉中、資安、詐騙、性騷擾、性犯罪、性別歧視、企業刑案、藝人），可自行增減。
-- **每週流程**：每個主題搜尋近 10 天新事件；另外輪流追蹤 10 件「起訴／審理中／有罪未確定／調查中」的既有案件有沒有新進度。
+- **每日流程**：每個主題搜尋近 3 天新事件；另外輪流追蹤 10 件「起訴／審理中／有罪未確定／調查中」的既有案件有沒有新進度。
 - **程式把關**（不信任 AI 的回答）：欄位與列舉值必須合法、日期不能在未來；每個來源網址都會實際打開，讀不到或頁面沒提到對象就丟棄；與既有資料來源相同或同日同案同狀態的視為重複；性犯罪／性騷擾沒有官方文件或兩家媒體者不收；`final` 沒有官方或法院來源時降為 `guilty`。
 - **寫入方式**：結果寫進 `site/data/inbox.json`（stage `ai`，origin `weekly`），APP 與網站會合併顯示；沒有官方文件、也不到兩家媒體的標示「待查證」。不會修改 `entries.json`，原始資料不會被 AI 改動。被丟棄的候選與原因記在 `site/data/weekly_log.json`（保留最近 12 次）。
 - 環境變數可調：`WEEKLY_DAYS`（搜尋天數，預設 10）、`WEEKLY_TRACK`（每次追蹤件數，預設 10）、`GEMINI_MODEL`。
@@ -88,7 +88,7 @@ base64 -w0 bilei.jks   # 複製輸出貼到 ANDROID_KEYSTORE_B64
 ## 資料規格（唯一來源：`site/data/schema.json`）
 
 - 分類、議題、狀態、政黨、來源種類、名下事業的種類與欄位，全部寫在 `site/data/schema.json`。
-- 每週自動更新（`tools/weekly_update.py`）把規格轉成給 Gemini 的格式說明（提示詞裡的 `{{SPEC}}`），並用同一份規格驗證回傳內容；改規格不用改程式或提示詞。
-- 名下事業：自動更新會替新出現的公司附上 `holdings`，並每週輪流替既有公司補子公司、品牌、分店，寫進 `site/data/brands_auto.json`（人工整理的 `brands.json` 不會被改）。網頁會合併兩者，自動補的標「待查證」。
-- `tools/check_schema.py` 檢查所有資料檔與 `index.html` 的分類／狀態標籤是否符合規格；GitHub Actions 的「規格檢查」在每次資料或程式改動時執行，每週更新寫入前也會先檢查。
+- 每日自動更新（`tools/weekly_update.py`）把規格轉成給 Gemini 的格式說明（提示詞裡的 `{{SPEC}}`），並用同一份規格驗證回傳內容；改規格不用改程式或提示詞。
+- 名下事業：自動更新會替新出現的公司附上 `holdings`，並每天輪流替既有公司補子公司、品牌、分店，寫進 `site/data/brands_auto.json`（人工整理的 `brands.json` 不會被改）。網頁會合併兩者，自動補的標「待查證」。
+- `tools/check_schema.py` 檢查所有資料檔與 `index.html` 的分類／狀態標籤是否符合規格；GitHub Actions 的「規格檢查」在每次資料或程式改動時執行，每日更新寫入前也會先檢查。
 - 改規格的步驟：改 `schema.json` →（若新增分類、議題或狀態）同步 `index.html` 的 `CATS`／`TAGS`／`ST` → 推上去；規格檢查沒過會標紅並列出差異。
