@@ -13,7 +13,7 @@
 名下事業：新事件附帶的 holdings 寫進 inbox；另每週輪流替既有公司補名下事業，寫進 site/data/brands_auto.json（不動人工整理的 brands.json）。
 環境變數：GEMINI_API_KEY（必要）、GEMINI_MODEL、WEEKLY_DAYS（預設 10）、WEEKLY_TRACK（預設 10）、WEEKLY_HOLD（預設 6）、WEEKLY_DRY=1（只印不寫）。
 """
-import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import process_inbox as P  # noqa: E402
@@ -25,7 +25,7 @@ TODAY = datetime.datetime.now(TZ).date()
 POLITICAL = SPEC.POLITICAL
 COMPANY_CATS = ('企業/品牌', '食品/產品', 'App/科技', '企業人物')
 MAX_NEW = 40
-SLEEP = float(os.environ.get('WEEKLY_SLEEP', '7'))   # 免費額度每分鐘次數有限
+SLEEP = float(os.environ.get('WEEKLY_SLEEP', '13'))   # 免費額度每分鐘次數有限
 
 
 class RateLimited(Exception):
@@ -96,9 +96,14 @@ def ask(prompt, key, model):
                     print('switch model ->', model)
                     continue
                 d = re.search(r'"retryDelay": "(\d+)s"', msg)
-                if e.code == 429 and d and not waited and int(d.group(1)) <= 90:
-                    waited = True
-                    time.sleep(int(d.group(1)) + 2)
+                if e.code == 429 and not waited:
+                    waited = True   # 每分鐘次數上限：等一下再試
+                    time.sleep(min(int(d.group(1)) if d else 60, 90) + 2)
+                    continue
+                if e.code == 429 and FALLBACK:
+                    model = MODEL['use'] = FALLBACK.pop(0)   # 每日額度用完：換另一個模型（額度分開計算）
+                    print('switch model ->', model)
+                    waited = False
                     continue
                 raise RateLimited()
             if e.code >= 500 and attempt < 2:
@@ -154,7 +159,7 @@ def _rss_items(xml):
     for it in re.findall(r'<item[\s>][\s\S]*?</item>', xml):
         g = lambda tag: (re.search(rf'<{tag}[^>]*>([\s\S]*?)</{tag}>', it) or [None, ''])[1]
         clean = lambda x: re.sub(r'<[^>]+>', ' ', re.sub(r'<!\[CDATA\[|\]\]>', '', x or '')).strip()
-        link = clean(g('link'))
+        link = html.unescape(clean(g('link')))
         m = re.search(r'[?&]url=([^&]+)', link)   # Bing 轉址
         if m and 'bing.com' in link:
             link = urllib.parse.unquote(m.group(1))
