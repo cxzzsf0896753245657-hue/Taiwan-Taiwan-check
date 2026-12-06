@@ -92,7 +92,140 @@
    "rejected": [],
    "tracked": [],
    "note": "免費額度用完，下週（或手動再執行）繼續"
+  },
+  {
+   "at": "2026-12-06T04:42:40Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [],
+   "rejected": [],
+   "tracked": [
+    {
+     "name": "寶林茶室",
+     "accepted": 0
+    },
+    {
+     "name": "賓漢香料",
+     "accepted": 0
+    },
+    {
+     "name": "陳超明",
+     "accepted": 0
+    },
+    {
+     "name": "DeepSeek",
+     "accepted": 0
+    },
+    {
+     "name": "福懋油脂",
+     "accepted": 0
+    },
+    {
+     "name": "福壽實業",
+     "accepted": 0
+    },
+    {
+     "name": "侯佩岑",
+     "accepted": 0
+    },
+    {
+     "name": "黃取榮",
+     "accepted": 0
+    },
+    {
+     "name": "柯文哲",
+     "accepted": 0
+    },
+    {
+     "name": "廖國棟",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
- "checked": {}
+ "checked": {
+  "寶林茶室": "2026-12-06T04:42:40Z",
+  "賓漢香料": "2026-12-06T04:42:40Z",
+  "陳超明": "2026-12-06T04:42:40Z",
+  "DeepSeek": "2026-12-06T04:42:40Z",
+  "福懋油脂": "2026-12-06T04:42:40Z",
+  "福壽實業": "2026-12-06T04:42:40Z",
+  "侯佩岑": "2026-12-06T04:42:40Z",
+  "黃取榮": "2026-12-06T04:42:40Z",
+  "柯文哲": "2026-12-06T04:42:40Z",
+  "廖國棟": "2026-12-06T04:42:40Z"
+ }
 }
