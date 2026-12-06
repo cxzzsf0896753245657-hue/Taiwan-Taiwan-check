@@ -32,6 +32,10 @@ class RateLimited(Exception):
     pass
 
 
+FALLBACK = []   # 目前模型沒有免費額度（429 limit 0）時依序改用
+MODEL = {}
+
+
 def pick_model(key, want=None):
     """用 ListModels 找目前可用、支援 generateContent 的最新 Flash 模型（舊模型下架時自動換新）。"""
     try:
@@ -52,6 +56,8 @@ def pick_model(key, want=None):
         m = re.match(r'gemini-(\d+(?:\.\d+)?)-flash$', n)
         return float(m.group(1)) if m else -1
     flash = sorted((n for n in names if ver(n) > 0), key=ver, reverse=True)
+    lite = sorted((n for n in names if re.match(r'gemini-[\d.]+-flash-lite$', n)), reverse=True)
+    FALLBACK[:] = [n for n in flash[1:] + lite]
     if flash:
         return flash[0]
     alt = [n for n in names if n.startswith('gemini-') and 'flash' in n and not re.search(r'image|tts|live|audio|embed|lite', n)]
@@ -59,16 +65,30 @@ def pick_model(key, want=None):
 
 
 def ask(prompt, key, model):
-    url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(key)}'
     body = {'contents': [{'role': 'user', 'parts': [{'text': prompt}]}], 'tools': [{'google_search': {}}],
             'generationConfig': {'temperature': 0.1}}
-    for attempt in range(3):
+    model = MODEL.get('use', model)
+    waited = False
+    for attempt in range(6):
+        url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(key)}'
         try:
             req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'content-type': 'application/json'})
             r = json.loads(urllib.request.urlopen(req, timeout=180).read())
             break
         except urllib.error.HTTPError as e:
-            if e.code == 429:
+            if e.code in (429, 404):
+                msg = e.read().decode('utf-8', 'ignore')
+                print(f'{e.code} from {model}:', re.sub(r'\s+', ' ', msg)[:300])
+                zero = e.code == 404 or re.search(r'limit: 0\b|"quotaValue": "0"', msg)
+                if zero and FALLBACK:
+                    model = MODEL['use'] = FALLBACK.pop(0)
+                    print('switch model ->', model)
+                    continue
+                d = re.search(r'"retryDelay": "(\d+)s"', msg)
+                if e.code == 429 and d and not waited and int(d.group(1)) <= 90:
+                    waited = True
+                    time.sleep(int(d.group(1)) + 2)
+                    continue
                 raise RateLimited()
             if e.code >= 500 and attempt < 2:
                 time.sleep(10)
@@ -262,7 +282,7 @@ def main():
         print('skipped: GEMINI_API_KEY not set')
         return
     model = pick_model(key, os.environ.get('GEMINI_MODEL') or None)
-    print('model:', model)
+    print('model:', model, '| fallback:', ', '.join(FALLBACK[:6]))
     days = int(os.environ.get('WEEKLY_DAYS', '10'))
     dry = os.environ.get('WEEKLY_DRY') == '1'
     template = open(os.path.join(TOOLS, 'weekly_prompt.md'), encoding='utf-8').read()
