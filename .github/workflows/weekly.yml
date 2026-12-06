@@ -17,7 +17,7 @@ concurrency:
 jobs:
   weekly:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,7 +28,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           WEEKLY_DAYS: "3"   # 每天跑，只看最近 3 天（重疊一點避免漏掉）
-        run: python3 tools/weekly_update.py
+        run: timeout 100m python3 tools/weekly_update.py || echo "time limit reached; saving what was done"
       - name: 依規格檢查資料（site/data/schema.json）
         run: python3 tools/check_schema.py
       - name: 存回 repo

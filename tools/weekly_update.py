@@ -224,7 +224,8 @@ def news_block(arts):
     return ('\n\n## 本次沒有搜尋工具：只能根據下列新聞判斷\n'
             '以下是程式替你抓好的近期新聞全文。只能根據這些文章寫事件，不可用記憶補充；'
             'sources 的 url 必須逐字使用下列「網址」，pub 寫媒體名稱，kind 寫 news（政府或法院網站寫 gov／court）。'
-            '同一事件有兩家以上媒體時都列出。文章不符合收錄標準就不要收，沒有就輸出空清單。\n\n' + '\n\n'.join(arts))
+            '同一事件有兩家以上媒體時都列出；只有一家媒體報導也可以收（程式會自動標成待查證），不要因為只有一家就放棄。'
+            '文章不符合收錄標準就不要收，沒有就輸出空清單。\n\n' + '\n\n'.join(arts))
 
 
 def canon_names():
@@ -456,6 +457,9 @@ def main():
             run['accepted'].append({'name': item['name'], 'tag': ev['tag'], 'status': ev['status'], 'verified': item['verified']})
             n_new += 1
             got += 1
+        if got and not dry:   # 邊做邊存：中途被取消也不會白做
+            inbox['updated'] = P.NOW
+            P.save('inbox.json', inbox)
         return got
 
     try:
