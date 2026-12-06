@@ -187,8 +187,10 @@ def news_context(queries, keywords, since, maxn=10, must=None):
     pool = []
     for q in queries:
         pool += bing_news(q)
+    nb = len(pool)
     for f in FEEDS:
         pool += [x for x in feed(f) if any(k in x['title'] + x['desc'] for k in keywords)]
+    print(f'  pool: bing {nb}, feeds {len(pool) - nb}', (pool[0]['url'][:90] + ' ' + str(pool[0]['date'])) if pool else '')
     seen, picked = set(), []
     for x in pool:
         u = x['url']
@@ -407,9 +409,13 @@ def main():
         """有搜尋工具就直接問；免費方案沒有搜尋工具時，先自己抓新聞再交給 Gemini 讀。"""
         if MODEL.get('mode') == 'news':
             arts = news_context(queries, keywords, since_d, must=must)
+            print(f'  news: {len(arts)} articles', ' / '.join(a.split('\n')[0][:40] for a in arts[:4]))
             if not arts:
                 return {}
-            return ask(prompt_for(task, since_d, ctx + news_block(arts)), key, model)
+            res = ask(prompt_for(task, since_d, ctx + news_block(arts)), key, model)
+            if not (isinstance(res, dict) and res.get('events')):
+                print('  gemini:', json.dumps(res, ensure_ascii=False)[:200])
+            return res
         try:
             return ask(prompt_for(task, since_d, ctx), key, model)
         except NoGrounding:
