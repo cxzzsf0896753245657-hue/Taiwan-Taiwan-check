@@ -523,6 +523,200 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-08T22:06:43Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 3,
+     "accepted": 2
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "Tapioca B.粉圓臀",
+     "tag": "食安",
+     "status": "admin",
+     "verified": true
+    },
+    {
+     "name": "和新生鮮有限公司",
+     "tag": "食安",
+     "status": "admin",
+     "verified": false
+    },
+    {
+     "name": "鄭天財",
+     "tag": "貪污",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "李昀靜",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "台灣人壽",
+     "tag": "資安",
+     "status": "invest",
+     "verified": true
+    },
+    {
+     "name": "李南慶",
+     "tag": "詐騙",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "郭建鑫",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "廣獲公司",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "高金素梅",
+     "tag": "涉中",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "曾麗燕",
+     "tag": "貪污",
+     "status": "trial",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "食安下架回收",
+     "name": "UNIQUE獨特市集",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "蔡志偉",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "陳怡君",
+     "accepted": 0
+    },
+    {
+     "name": "高虹安",
+     "accepted": 0
+    },
+    {
+     "name": "高金素梅",
+     "accepted": 1
+    },
+    {
+     "name": "林明昌",
+     "accepted": 0
+    },
+    {
+     "name": "林銘仁",
+     "accepted": 0
+    },
+    {
+     "name": "林岱樺",
+     "accepted": 0
+    },
+    {
+     "name": "林宜瑾",
+     "accepted": 0
+    },
+    {
+     "name": "林益世",
+     "accepted": 0
+    },
+    {
+     "name": "顏寬恒",
+     "accepted": 0
+    },
+    {
+     "name": "曾麗燕",
+     "accepted": 1
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -549,6 +743,16 @@
   "中聯油脂": "2026-12-08T00:04:44Z",
   "陳歐珀": "2026-12-08T00:04:44Z",
   "黃呂錦茹": "2026-12-08T00:04:44Z",
-  "國民黨台中市黨部": "2026-12-08T00:04:44Z"
+  "國民黨台中市黨部": "2026-12-08T00:04:44Z",
+  "陳怡君": "2026-12-08T22:06:43Z",
+  "高虹安": "2026-12-08T22:06:43Z",
+  "高金素梅": "2026-12-08T22:06:43Z",
+  "林明昌": "2026-12-08T22:06:43Z",
+  "林銘仁": "2026-12-08T22:06:43Z",
+  "林岱樺": "2026-12-08T22:06:43Z",
+  "林宜瑾": "2026-12-08T22:06:43Z",
+  "林益世": "2026-12-08T22:06:43Z",
+  "顏寬恒": "2026-12-08T22:06:43Z",
+  "曾麗燕": "2026-12-08T22:06:43Z"
  }
 }
