@@ -378,6 +378,151 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-08T00:04:44Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 5,
+     "accepted": 1
+    },
+    {
+     "id": "food-poison",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "kmt",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "dpp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "tpp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "indep",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "china",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "gender",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "corp",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "celeb",
+     "error": "HTTP Error 503: Service Unavailable"
+    }
+   ],
+   "accepted": [
+    {
+     "name": "口福美鐵板燒",
+     "tag": "食安",
+     "status": "admin",
+     "verified": false
+    },
+    {
+     "name": "黃呂錦茹",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "國民黨台中市黨部",
+     "tag": "其他",
+     "status": "guilty",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "食安下架回收",
+     "name": "桂林鐵板燒",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "食安下架回收",
+     "name": "京讚蚵仔煎",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "食安下架回收",
+     "name": "明川蛋品行",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "食安下架回收",
+     "name": "富有蛋行",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "資安與 App",
+     "name": "台灣人壽",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "徐永明",
+     "accepted": 0
+    },
+    {
+     "name": "應曉薇",
+     "accepted": 0
+    },
+    {
+     "name": "正義油品",
+     "accepted": 0
+    },
+    {
+     "name": "中聯油脂",
+     "accepted": 0
+    },
+    {
+     "name": "陳歐珀",
+     "accepted": 0
+    },
+    {
+     "name": "黃呂錦茹",
+     "accepted": 1
+    },
+    {
+     "name": "國民黨台中市黨部",
+     "accepted": 1
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -397,6 +542,13 @@
   "蘇震清": "2026-12-06T18:54:26Z",
   "泰山企業": "2026-12-06T18:54:26Z",
   "中華統一促進黨": "2026-12-06T18:54:26Z",
-  "源春製油廠": "2026-12-06T18:54:26Z"
+  "源春製油廠": "2026-12-06T18:54:26Z",
+  "徐永明": "2026-12-08T00:04:44Z",
+  "應曉薇": "2026-12-08T00:04:44Z",
+  "正義油品": "2026-12-08T00:04:44Z",
+  "中聯油脂": "2026-12-08T00:04:44Z",
+  "陳歐珀": "2026-12-08T00:04:44Z",
+  "黃呂錦茹": "2026-12-08T00:04:44Z",
+  "國民黨台中市黨部": "2026-12-08T00:04:44Z"
  }
 }
