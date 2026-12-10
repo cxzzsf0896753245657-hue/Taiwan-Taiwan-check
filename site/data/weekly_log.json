@@ -717,6 +717,167 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-10T01:09:26Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 3,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "陳歐珀",
+     "tag": "貪污",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "杜秉澄",
+     "tag": "詐騙",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "融琦國際（蒙特樂橄欖油）",
+     "tag": "食安",
+     "status": "guilty",
+     "verified": false
+    },
+    {
+     "name": "常如山",
+     "tag": "性犯罪",
+     "status": "trial",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "無黨籍與其他政黨",
+     "name": "李昀靜",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "李南慶",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "劉向婕",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "鄭天財",
+     "accepted": 0
+    },
+    {
+     "name": "鄭文燦",
+     "accepted": 0
+    },
+    {
+     "name": "莊占魁",
+     "accepted": 0
+    },
+    {
+     "name": "朱珍瑤",
+     "accepted": 0
+    },
+    {
+     "name": "常如山",
+     "accepted": 1
+    },
+    {
+     "name": "光澤醫美集團",
+     "accepted": 0
+    },
+    {
+     "name": "王朝輝",
+     "accepted": 0
+    },
+    {
+     "name": "光聖診所",
+     "accepted": 0
+    },
+    {
+     "name": "聖宜診所",
+     "accepted": 0
+    },
+    {
+     "name": "研醫明診所",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -753,6 +914,16 @@
   "林宜瑾": "2026-12-08T22:06:43Z",
   "林益世": "2026-12-08T22:06:43Z",
   "顏寬恒": "2026-12-08T22:06:43Z",
-  "曾麗燕": "2026-12-08T22:06:43Z"
+  "曾麗燕": "2026-12-08T22:06:43Z",
+  "鄭天財": "2026-12-10T01:09:26Z",
+  "鄭文燦": "2026-12-10T01:09:26Z",
+  "莊占魁": "2026-12-10T01:09:26Z",
+  "朱珍瑤": "2026-12-10T01:09:26Z",
+  "常如山": "2026-12-10T01:09:26Z",
+  "光澤醫美集團": "2026-12-10T01:09:26Z",
+  "王朝輝": "2026-12-10T01:09:26Z",
+  "光聖診所": "2026-12-10T01:09:26Z",
+  "聖宜診所": "2026-12-10T01:09:26Z",
+  "研醫明診所": "2026-12-10T01:09:26Z"
  }
 }
