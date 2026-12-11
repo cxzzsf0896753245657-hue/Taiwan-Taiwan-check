@@ -878,6 +878,186 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-11T03:56:02Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "王宥升",
+     "tag": "犯罪/司法",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "夏復翔",
+     "tag": "涉中",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "張茂鈺",
+     "tag": "涉中",
+     "status": "invest",
+     "verified": false
+    },
+    {
+     "name": "陳冠良",
+     "tag": "貪污",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "李南慶",
+     "tag": "詐騙",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "李梓澫",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "國民黨籍民意代表與政治人物",
+     "name": "忠仁‧達祿斯",
+     "reason": "來源網址讀不到或沒提到對象"
+    },
+    {
+     "topic": "民進黨籍民意代表與政治人物",
+     "name": "陳歐珀",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "無黨籍與其他政黨",
+     "name": "忠仁‧達祿斯",
+     "reason": "來源網址讀不到或沒提到對象"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "杜秉澄",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "樂菲時尚診所",
+     "accepted": 0
+    },
+    {
+     "name": "創意私房論壇",
+     "accepted": 0
+    },
+    {
+     "name": "高群荐",
+     "accepted": 0
+    },
+    {
+     "name": "謝春敏",
+     "accepted": 0
+    },
+    {
+     "name": "謝龍介",
+     "accepted": 0
+    },
+    {
+     "name": "王鴻薇",
+     "accepted": 0
+    },
+    {
+     "name": "陳玉珍",
+     "accepted": 0
+    },
+    {
+     "name": "廖偉翔",
+     "accepted": 0
+    },
+    {
+     "name": "邱鎮軍",
+     "accepted": 0
+    },
+    {
+     "name": "黃健豪",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -924,6 +1104,16 @@
   "王朝輝": "2026-12-10T01:09:26Z",
   "光聖診所": "2026-12-10T01:09:26Z",
   "聖宜診所": "2026-12-10T01:09:26Z",
-  "研醫明診所": "2026-12-10T01:09:26Z"
+  "研醫明診所": "2026-12-10T01:09:26Z",
+  "樂菲時尚診所": "2026-12-11T03:56:02Z",
+  "創意私房論壇": "2026-12-11T03:56:02Z",
+  "高群荐": "2026-12-11T03:56:02Z",
+  "謝春敏": "2026-12-11T03:56:02Z",
+  "謝龍介": "2026-12-11T03:56:02Z",
+  "王鴻薇": "2026-12-11T03:56:02Z",
+  "陳玉珍": "2026-12-11T03:56:02Z",
+  "廖偉翔": "2026-12-11T03:56:02Z",
+  "邱鎮軍": "2026-12-11T03:56:02Z",
+  "黃健豪": "2026-12-11T03:56:02Z"
  }
 }
