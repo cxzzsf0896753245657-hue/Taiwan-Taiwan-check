@@ -1058,6 +1058,183 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-12T03:47:27Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 3,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 1,
+     "accepted": 1
+    }
+   ],
+   "accepted": [
+    {
+     "name": "忠仁·達祿斯",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "聯嘉國際投資股份有限公司",
+     "tag": "詐騙",
+     "status": "warn",
+     "verified": false
+    },
+    {
+     "name": "龔益霆",
+     "tag": "性犯罪",
+     "status": "trial",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "民進黨籍民意代表與政治人物",
+     "name": "陳歐珀",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "民眾黨籍民意代表與政治人物",
+     "name": "王宥升",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "無黨籍與其他政黨",
+     "name": "忠仁‧達祿斯",
+     "reason": "來源網址讀不到或沒提到對象"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "夏復翔",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "李南慶",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "杜秉澄",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "李梓澫",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "黃仁",
+     "accepted": 0
+    },
+    {
+     "name": "柯建銘",
+     "accepted": 0
+    },
+    {
+     "name": "林楚茵",
+     "accepted": 0
+    },
+    {
+     "name": "林淑芬",
+     "accepted": 0
+    },
+    {
+     "name": "謝典霖",
+     "accepted": 0
+    },
+    {
+     "name": "謝新隆",
+     "accepted": 0
+    },
+    {
+     "name": "鄭汝芬",
+     "accepted": 0
+    },
+    {
+     "name": "文雅畜牧場",
+     "accepted": 0
+    },
+    {
+     "name": "袁昶平",
+     "accepted": 0
+    },
+    {
+     "name": "邱翰林",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -1114,6 +1291,16 @@
   "陳玉珍": "2026-12-11T03:56:02Z",
   "廖偉翔": "2026-12-11T03:56:02Z",
   "邱鎮軍": "2026-12-11T03:56:02Z",
-  "黃健豪": "2026-12-11T03:56:02Z"
+  "黃健豪": "2026-12-11T03:56:02Z",
+  "黃仁": "2026-12-12T03:47:27Z",
+  "柯建銘": "2026-12-12T03:47:27Z",
+  "林楚茵": "2026-12-12T03:47:27Z",
+  "林淑芬": "2026-12-12T03:47:27Z",
+  "謝典霖": "2026-12-12T03:47:27Z",
+  "謝新隆": "2026-12-12T03:47:27Z",
+  "鄭汝芬": "2026-12-12T03:47:27Z",
+  "文雅畜牧場": "2026-12-12T03:47:27Z",
+  "袁昶平": "2026-12-12T03:47:27Z",
+  "邱翰林": "2026-12-12T03:47:27Z"
  }
 }
