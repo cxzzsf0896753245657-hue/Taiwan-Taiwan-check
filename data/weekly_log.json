@@ -1,0 +1,1306 @@
+{
+ "runs": [
+  {
+   "at": "2026-12-06T04:33:59Z",
+   "model": "gemini-2.5-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "food-poison",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "kmt",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "dpp",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "tpp",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "indep",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "china",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "cyber",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "fraud",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "harass",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "sexcrime",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "gender",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "corp",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "id": "celeb",
+     "error": "HTTP Error 404: Not Found"
+    }
+   ],
+   "accepted": [],
+   "rejected": [],
+   "tracked": [],
+   "holdings": []
+  },
+  {
+   "at": "2026-12-06T04:38:43Z",
+   "model": "gemini-3.8-flash",
+   "topics": [],
+   "accepted": [],
+   "rejected": [],
+   "tracked": [],
+   "note": "免費額度用完，下週（或手動再執行）繼續"
+  },
+  {
+   "at": "2026-12-06T04:39:48Z",
+   "model": "gemini-3.8-flash",
+   "topics": [],
+   "accepted": [],
+   "rejected": [],
+   "tracked": [],
+   "note": "免費額度用完，下週（或手動再執行）繼續"
+  },
+  {
+   "at": "2026-12-06T04:40:40Z",
+   "model": "gemini-3.8-flash",
+   "topics": [],
+   "accepted": [],
+   "rejected": [],
+   "tracked": [],
+   "note": "免費額度用完，下週（或手動再執行）繼續"
+  },
+  {
+   "at": "2026-12-06T04:42:40Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [],
+   "rejected": [],
+   "tracked": [
+    {
+     "name": "寶林茶室",
+     "accepted": 0
+    },
+    {
+     "name": "賓漢香料",
+     "accepted": 0
+    },
+    {
+     "name": "陳超明",
+     "accepted": 0
+    },
+    {
+     "name": "DeepSeek",
+     "accepted": 0
+    },
+    {
+     "name": "福懋油脂",
+     "accepted": 0
+    },
+    {
+     "name": "福壽實業",
+     "accepted": 0
+    },
+    {
+     "name": "侯佩岑",
+     "accepted": 0
+    },
+    {
+     "name": "黃取榮",
+     "accepted": 0
+    },
+    {
+     "name": "柯文哲",
+     "accepted": 0
+    },
+    {
+     "name": "廖國棟",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
+  },
+  {
+   "at": "2026-12-06T04:52:38Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [],
+   "rejected": [],
+   "tracked": [],
+   "mode": "news",
+   "note": "免費額度用完，下週（或手動再執行）繼續"
+  },
+  {
+   "at": "2026-12-06T18:54:26Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "kmt",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "indep",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "董家瑋",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "鄭天財",
+     "tag": "貪污",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "台灣人壽",
+     "tag": "資安",
+     "status": "report",
+     "verified": true
+    },
+    {
+     "name": "NONO",
+     "tag": "性犯罪",
+     "status": "clear",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "性犯罪起訴與判決",
+     "name": "陳喆軒",
+     "reason": "性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "NONO",
+     "accepted": 1
+    },
+    {
+     "name": "歐陽娜娜",
+     "accepted": 0
+    },
+    {
+     "name": "沈慶京",
+     "accepted": 0
+    },
+    {
+     "name": "蘇震清",
+     "accepted": 0
+    },
+    {
+     "name": "泰山企業",
+     "accepted": 0
+    },
+    {
+     "name": "中華統一促進黨",
+     "accepted": 0
+    },
+    {
+     "name": "源春製油廠",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
+  },
+  {
+   "at": "2026-12-08T00:04:44Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 5,
+     "accepted": 1
+    },
+    {
+     "id": "food-poison",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "kmt",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "dpp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "tpp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "indep",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "china",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "gender",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "corp",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "celeb",
+     "error": "HTTP Error 503: Service Unavailable"
+    }
+   ],
+   "accepted": [
+    {
+     "name": "口福美鐵板燒",
+     "tag": "食安",
+     "status": "admin",
+     "verified": false
+    },
+    {
+     "name": "黃呂錦茹",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "國民黨台中市黨部",
+     "tag": "其他",
+     "status": "guilty",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "食安下架回收",
+     "name": "桂林鐵板燒",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "食安下架回收",
+     "name": "京讚蚵仔煎",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "食安下架回收",
+     "name": "明川蛋品行",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "食安下架回收",
+     "name": "富有蛋行",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "資安與 App",
+     "name": "台灣人壽",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "徐永明",
+     "accepted": 0
+    },
+    {
+     "name": "應曉薇",
+     "accepted": 0
+    },
+    {
+     "name": "正義油品",
+     "accepted": 0
+    },
+    {
+     "name": "中聯油脂",
+     "accepted": 0
+    },
+    {
+     "name": "陳歐珀",
+     "accepted": 0
+    },
+    {
+     "name": "黃呂錦茹",
+     "accepted": 1
+    },
+    {
+     "name": "國民黨台中市黨部",
+     "accepted": 1
+    }
+   ],
+   "mode": "news",
+   "holdings": []
+  },
+  {
+   "at": "2026-12-08T22:06:43Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 3,
+     "accepted": 2
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "Tapioca B.粉圓臀",
+     "tag": "食安",
+     "status": "admin",
+     "verified": true
+    },
+    {
+     "name": "和新生鮮有限公司",
+     "tag": "食安",
+     "status": "admin",
+     "verified": false
+    },
+    {
+     "name": "鄭天財",
+     "tag": "貪污",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "李昀靜",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "台灣人壽",
+     "tag": "資安",
+     "status": "invest",
+     "verified": true
+    },
+    {
+     "name": "李南慶",
+     "tag": "詐騙",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "郭建鑫",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "廣獲公司",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "高金素梅",
+     "tag": "涉中",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "曾麗燕",
+     "tag": "貪污",
+     "status": "trial",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "食安下架回收",
+     "name": "UNIQUE獨特市集",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "蔡志偉",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "陳怡君",
+     "accepted": 0
+    },
+    {
+     "name": "高虹安",
+     "accepted": 0
+    },
+    {
+     "name": "高金素梅",
+     "accepted": 1
+    },
+    {
+     "name": "林明昌",
+     "accepted": 0
+    },
+    {
+     "name": "林銘仁",
+     "accepted": 0
+    },
+    {
+     "name": "林岱樺",
+     "accepted": 0
+    },
+    {
+     "name": "林宜瑾",
+     "accepted": 0
+    },
+    {
+     "name": "林益世",
+     "accepted": 0
+    },
+    {
+     "name": "顏寬恒",
+     "accepted": 0
+    },
+    {
+     "name": "曾麗燕",
+     "accepted": 1
+    }
+   ],
+   "mode": "news",
+   "holdings": []
+  },
+  {
+   "at": "2026-12-10T01:09:26Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 3,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "陳歐珀",
+     "tag": "貪污",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "杜秉澄",
+     "tag": "詐騙",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "融琦國際（蒙特樂橄欖油）",
+     "tag": "食安",
+     "status": "guilty",
+     "verified": false
+    },
+    {
+     "name": "常如山",
+     "tag": "性犯罪",
+     "status": "trial",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "無黨籍與其他政黨",
+     "name": "李昀靜",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "李南慶",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "劉向婕",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "鄭天財",
+     "accepted": 0
+    },
+    {
+     "name": "鄭文燦",
+     "accepted": 0
+    },
+    {
+     "name": "莊占魁",
+     "accepted": 0
+    },
+    {
+     "name": "朱珍瑤",
+     "accepted": 0
+    },
+    {
+     "name": "常如山",
+     "accepted": 1
+    },
+    {
+     "name": "光澤醫美集團",
+     "accepted": 0
+    },
+    {
+     "name": "王朝輝",
+     "accepted": 0
+    },
+    {
+     "name": "光聖診所",
+     "accepted": 0
+    },
+    {
+     "name": "聖宜診所",
+     "accepted": 0
+    },
+    {
+     "name": "研醫明診所",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
+  },
+  {
+   "at": "2026-12-11T03:56:02Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "王宥升",
+     "tag": "犯罪/司法",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "夏復翔",
+     "tag": "涉中",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "張茂鈺",
+     "tag": "涉中",
+     "status": "invest",
+     "verified": false
+    },
+    {
+     "name": "陳冠良",
+     "tag": "貪污",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "李南慶",
+     "tag": "詐騙",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "李梓澫",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "國民黨籍民意代表與政治人物",
+     "name": "忠仁‧達祿斯",
+     "reason": "來源網址讀不到或沒提到對象"
+    },
+    {
+     "topic": "民進黨籍民意代表與政治人物",
+     "name": "陳歐珀",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "無黨籍與其他政黨",
+     "name": "忠仁‧達祿斯",
+     "reason": "來源網址讀不到或沒提到對象"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "杜秉澄",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "樂菲時尚診所",
+     "accepted": 0
+    },
+    {
+     "name": "創意私房論壇",
+     "accepted": 0
+    },
+    {
+     "name": "高群荐",
+     "accepted": 0
+    },
+    {
+     "name": "謝春敏",
+     "accepted": 0
+    },
+    {
+     "name": "謝龍介",
+     "accepted": 0
+    },
+    {
+     "name": "王鴻薇",
+     "accepted": 0
+    },
+    {
+     "name": "陳玉珍",
+     "accepted": 0
+    },
+    {
+     "name": "廖偉翔",
+     "accepted": 0
+    },
+    {
+     "name": "邱鎮軍",
+     "accepted": 0
+    },
+    {
+     "name": "黃健豪",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
+  },
+  {
+   "at": "2026-12-12T03:47:27Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 3,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 1,
+     "accepted": 1
+    }
+   ],
+   "accepted": [
+    {
+     "name": "忠仁·達祿斯",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "聯嘉國際投資股份有限公司",
+     "tag": "詐騙",
+     "status": "warn",
+     "verified": false
+    },
+    {
+     "name": "龔益霆",
+     "tag": "性犯罪",
+     "status": "trial",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "民進黨籍民意代表與政治人物",
+     "name": "陳歐珀",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "民眾黨籍民意代表與政治人物",
+     "name": "王宥升",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "無黨籍與其他政黨",
+     "name": "忠仁‧達祿斯",
+     "reason": "來源網址讀不到或沒提到對象"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "夏復翔",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "李南慶",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "杜秉澄",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "李梓澫",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "黃仁",
+     "accepted": 0
+    },
+    {
+     "name": "柯建銘",
+     "accepted": 0
+    },
+    {
+     "name": "林楚茵",
+     "accepted": 0
+    },
+    {
+     "name": "林淑芬",
+     "accepted": 0
+    },
+    {
+     "name": "謝典霖",
+     "accepted": 0
+    },
+    {
+     "name": "謝新隆",
+     "accepted": 0
+    },
+    {
+     "name": "鄭汝芬",
+     "accepted": 0
+    },
+    {
+     "name": "文雅畜牧場",
+     "accepted": 0
+    },
+    {
+     "name": "袁昶平",
+     "accepted": 0
+    },
+    {
+     "name": "邱翰林",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
+  }
+ ],
+ "checked": {
+  "寶林茶室": "2026-12-06T04:42:40Z",
+  "賓漢香料": "2026-12-06T04:42:40Z",
+  "陳超明": "2026-12-06T04:42:40Z",
+  "DeepSeek": "2026-12-06T04:42:40Z",
+  "福懋油脂": "2026-12-06T04:42:40Z",
+  "福壽實業": "2026-12-06T04:42:40Z",
+  "侯佩岑": "2026-12-06T04:42:40Z",
+  "黃取榮": "2026-12-06T04:42:40Z",
+  "柯文哲": "2026-12-06T04:42:40Z",
+  "廖國棟": "2026-12-06T04:42:40Z",
+  "NONO": "2026-12-06T18:54:26Z",
+  "歐陽娜娜": "2026-12-06T18:54:26Z",
+  "沈慶京": "2026-12-06T18:54:26Z",
+  "蘇震清": "2026-12-06T18:54:26Z",
+  "泰山企業": "2026-12-06T18:54:26Z",
+  "中華統一促進黨": "2026-12-06T18:54:26Z",
+  "源春製油廠": "2026-12-06T18:54:26Z",
+  "徐永明": "2026-12-08T00:04:44Z",
+  "應曉薇": "2026-12-08T00:04:44Z",
+  "正義油品": "2026-12-08T00:04:44Z",
+  "中聯油脂": "2026-12-08T00:04:44Z",
+  "陳歐珀": "2026-12-08T00:04:44Z",
+  "黃呂錦茹": "2026-12-08T00:04:44Z",
+  "國民黨台中市黨部": "2026-12-08T00:04:44Z",
+  "陳怡君": "2026-12-08T22:06:43Z",
+  "高虹安": "2026-12-08T22:06:43Z",
+  "高金素梅": "2026-12-08T22:06:43Z",
+  "林明昌": "2026-12-08T22:06:43Z",
+  "林銘仁": "2026-12-08T22:06:43Z",
+  "林岱樺": "2026-12-08T22:06:43Z",
+  "林宜瑾": "2026-12-08T22:06:43Z",
+  "林益世": "2026-12-08T22:06:43Z",
+  "顏寬恒": "2026-12-08T22:06:43Z",
+  "曾麗燕": "2026-12-08T22:06:43Z",
+  "鄭天財": "2026-12-10T01:09:26Z",
+  "鄭文燦": "2026-12-10T01:09:26Z",
+  "莊占魁": "2026-12-10T01:09:26Z",
+  "朱珍瑤": "2026-12-10T01:09:26Z",
+  "常如山": "2026-12-10T01:09:26Z",
+  "光澤醫美集團": "2026-12-10T01:09:26Z",
+  "王朝輝": "2026-12-10T01:09:26Z",
+  "光聖診所": "2026-12-10T01:09:26Z",
+  "聖宜診所": "2026-12-10T01:09:26Z",
+  "研醫明診所": "2026-12-10T01:09:26Z",
+  "樂菲時尚診所": "2026-12-11T03:56:02Z",
+  "創意私房論壇": "2026-12-11T03:56:02Z",
+  "高群荐": "2026-12-11T03:56:02Z",
+  "謝春敏": "2026-12-11T03:56:02Z",
+  "謝龍介": "2026-12-11T03:56:02Z",
+  "王鴻薇": "2026-12-11T03:56:02Z",
+  "陳玉珍": "2026-12-11T03:56:02Z",
+  "廖偉翔": "2026-12-11T03:56:02Z",
+  "邱鎮軍": "2026-12-11T03:56:02Z",
+  "黃健豪": "2026-12-11T03:56:02Z",
+  "黃仁": "2026-12-12T03:47:27Z",
+  "柯建銘": "2026-12-12T03:47:27Z",
+  "林楚茵": "2026-12-12T03:47:27Z",
+  "林淑芬": "2026-12-12T03:47:27Z",
+  "謝典霖": "2026-12-12T03:47:27Z",
+  "謝新隆": "2026-12-12T03:47:27Z",
+  "鄭汝芬": "2026-12-12T03:47:27Z",
+  "文雅畜牧場": "2026-12-12T03:47:27Z",
+  "袁昶平": "2026-12-12T03:47:27Z",
+  "邱翰林": "2026-12-12T03:47:27Z"
+ }
+}
