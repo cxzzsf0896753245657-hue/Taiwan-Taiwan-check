@@ -590,5 +590,71 @@
    "updated": "2026-11-26T04:26:27Z"
   },
   "source": "council2026.taiwangogo.tw / guilty.policy2026.workers.dev"
+ },
+ {
+  "entryId": "p-xiedl",
+  "name": "謝典霖",
+  "at": "2026-12-14T14:45:00Z",
+  "reason": "附加延長羈押事件並更新摘要（舊事件不改；保留修改前完整內容）",
+  "by": "Claude 建檔",
+  "before": {
+   "id": "p-xiedl",
+   "name": "謝典霖",
+   "category": "民意代表",
+   "aliases": [],
+   "related": [
+    "謝新隆",
+    "鄭汝芬"
+   ],
+   "tags": [
+    "貪污"
+   ],
+   "party": "國民黨",
+   "summary": "彰化縣議長。2026年因議會宴客案涉嫌投票行賄及詐取公款，遭羈押禁見（尚未判決）。",
+   "origin": "auto",
+   "updated": "2026-11-27T13:51:08Z",
+   "events": [
+    {
+     "date": "2026-09-17",
+     "case": "議會宴客賄選案",
+     "tag": "貪污",
+     "party": "國民黨",
+     "status": "invest",
+     "text": "彰化地檢署認其涉犯選罷法投票行賄及貪污治罪條例等罪嫌重大，當庭逮捕，彰化地院裁定羈押禁見；台中高分院9月24日駁回抗告。本人與國民黨表示尊重司法並強調無罪推定。",
+     "sources": [
+      {
+       "pub": "聯合新聞網",
+       "t": "謝典霖涉賄遭聲押",
+       "url": "https://udn.com/news/story/6656/9760452",
+       "kind": "news"
+      },
+      {
+       "pub": "自由時報",
+       "t": "謝典霖等人遭聲押 彰化地院裁定羈押",
+       "url": "https://news.ltn.com.tw/news/politics/paper/1771065",
+       "kind": "news"
+      },
+      {
+       "pub": "公視新聞",
+       "t": "蘇震清兒媳涉賄選遭羈押禁見（含謝典霖延押）",
+       "url": "https://news.pts.org.tw/article/835328",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "changes": [
+   {
+    "field": "summary",
+    "from": "彰化縣議長。2026年因議會宴客案涉嫌投票行賄及詐取公款，遭羈押禁見（尚未判決）。",
+    "to": "彰化縣議長。2026年因議會宴客案涉嫌投票行賄及詐取公款，9月起遭羈押禁見，11月延押，尚未起訴。"
+   },
+   {
+    "field": "events",
+    "from": "1 筆",
+    "to": "2 筆（新增 2026-11-12 延押）"
+   }
+  ]
  }
 ]
