@@ -1202,7 +1202,77 @@
    "created": "2026-12-13T02:23:51Z",
    "stage": "ai",
    "origin": "weekly"
+  },
+  {
+   "name": "AI影院",
+   "aliases": [],
+   "category": "App/科技",
+   "related": [],
+   "summary": "刑事警察局公布新型詐騙手法，指出惡意程式「AI影院」以免費影音為餌，誘騙民眾安裝並取得存取權限後，暗中竊取手機照片與通訊錄進行恐嚇取財。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-13",
+    "tag": "詐騙",
+    "status": "warn",
+    "text": "刑事警察局公布新型詐騙手法，指出惡意程式「AI影院」以免費影音為餌，誘騙民眾安裝並取得存取權限後，暗中竊取手機照片與通訊錄進行恐嚇取財。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "沒裸聊也遭勒索！下載惡意影音App 全家合照成詐團籌碼失血120萬元",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5671519",
+      "kind": "news"
+     },
+     {
+      "pub": "自由時報",
+      "t": "自由日日Shoot》全家合照成詐團籌碼 下載惡意影音App 沒裸聊也被勒索120萬",
+      "url": "https://news.ltn.com.tw/news/society/paper/1782162",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "惡意App竊資恐嚇案",
+    "inbox": "wk-20261214-1"
+   },
+   "id": "wk-20261214-1",
+   "created": "2026-12-14T02:13:18Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "松志彬",
+   "aliases": [],
+   "category": "藝人/公眾人物",
+   "related": [],
+   "summary": "台中某國小棒球隊前教練松志彬被控在任教期間，對多名學童涉嫌強制性交、強制猥褻並拍攝性影像。台中地方法院於2026年12月就第三波起訴宣判，認定其涉犯19罪，合併",
+   "verified": true,
+   "event": {
+    "date": "2026-12-12",
+    "tag": "性犯罪",
+    "status": "guilty",
+    "text": "台中某國小棒球隊前教練松志彬被控在任教期間，對多名學童涉嫌強制性交、強制猥褻並拍攝性影像。台中地方法院於2026年12月就第三波起訴宣判，認定其涉犯19罪，合併判處有期徒刑30年，全案仍可上訴，尚未確定。",
+    "sources": [
+     {
+      "pub": "ETtoday新聞雲",
+      "t": "淫魔教練松志彬再判30年！法官斥令人髮指 判到刑度天花板也嫌輕",
+      "url": "https://www.ettoday.net/news/20261212/3287569.htm",
+      "kind": "news"
+     },
+     {
+      "pub": "TVBS新聞網",
+      "t": "虐侵53名小球員！台中狼教練松志彬再判30年 法官斥：判滿仍過輕",
+      "url": "https://news.tvbs.com.tw/local/4064287",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "國小棒球隊教練性侵害案",
+    "inbox": "wk-20261214-2"
+   },
+   "id": "wk-20261214-2",
+   "created": "2026-12-14T02:13:18Z",
+   "stage": "ai",
+   "origin": "weekly"
   }
  ],
- "updated": "2026-12-13T21:50:20Z"
+ "updated": "2026-12-14T02:13:18Z"
 }

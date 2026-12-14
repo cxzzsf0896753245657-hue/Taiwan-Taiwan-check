@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-06T04:38:43Z",
-   "model": "gemini-3.8-flash",
-   "topics": [],
-   "accepted": [],
-   "rejected": [],
-   "tracked": [],
-   "note": "免費額度用完，下週（或手動再執行）繼續"
-  },
-  {
    "at": "2026-12-06T04:39:48Z",
    "model": "gemini-3.8-flash",
    "topics": [],
@@ -1342,6 +1333,157 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-14T02:13:18Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "AI影院",
+     "tag": "詐騙",
+     "status": "warn",
+     "verified": false
+    },
+    {
+     "name": "松志彬",
+     "tag": "性犯罪",
+     "status": "guilty",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "國民黨籍民意代表與政治人物",
+     "name": "忠仁·達祿斯",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "無黨籍與其他政黨",
+     "name": "忠仁·達祿斯",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "林宸佑",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "王詩媛",
+     "accepted": 0
+    },
+    {
+     "name": "邱瑞蓮",
+     "accepted": 0
+    },
+    {
+     "name": "陳文中（邱瑞蓮丈夫）",
+     "accepted": 0
+    },
+    {
+     "name": "陳賴素美",
+     "accepted": 0
+    },
+    {
+     "name": "黃俊哲",
+     "accepted": 0
+    },
+    {
+     "name": "林世宗",
+     "accepted": 0
+    },
+    {
+     "name": "劉韋呈",
+     "accepted": 0
+    },
+    {
+     "name": "謝清炎",
+     "accepted": 0
+    },
+    {
+     "name": "葉宜秀",
+     "accepted": 0
+    },
+    {
+     "name": "成吉思汗健身房（館長陳之漢）",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -1417,6 +1559,16 @@
   "好菌好俊康普茶": "2026-12-13T02:23:51Z",
   "陳敏政": "2026-12-13T02:23:51Z",
   "胡繼堯": "2026-12-13T02:23:51Z",
-  "王文宗": "2026-12-13T02:23:51Z"
+  "王文宗": "2026-12-13T02:23:51Z",
+  "王詩媛": "2026-12-14T02:13:18Z",
+  "邱瑞蓮": "2026-12-14T02:13:18Z",
+  "陳文中（邱瑞蓮丈夫）": "2026-12-14T02:13:18Z",
+  "陳賴素美": "2026-12-14T02:13:18Z",
+  "黃俊哲": "2026-12-14T02:13:18Z",
+  "林世宗": "2026-12-14T02:13:18Z",
+  "劉韋呈": "2026-12-14T02:13:18Z",
+  "謝清炎": "2026-12-14T02:13:18Z",
+  "葉宜秀": "2026-12-14T02:13:18Z",
+  "成吉思汗健身房（館長陳之漢）": "2026-12-14T02:13:18Z"
  }
 }
