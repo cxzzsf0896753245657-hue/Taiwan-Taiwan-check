@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-06T04:39:48Z",
-   "model": "gemini-3.8-flash",
-   "topics": [],
-   "accepted": [],
-   "rejected": [],
-   "tracked": [],
-   "note": "免費額度用完，下週（或手動再執行）繼續"
-  },
-  {
    "at": "2026-12-06T04:40:40Z",
    "model": "gemini-3.8-flash",
    "topics": [],
@@ -1484,12 +1475,158 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-15T08:00:52Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "dpp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "china",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "cyber",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "sexcrime",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "gender",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "corp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "陳力新",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "林宸佑",
+     "tag": "涉中",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "徐春鶯",
+     "tag": "涉中",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "邱薏瑄",
+     "tag": "貪污",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "蕭宇成",
+     "tag": "性騷擾",
+     "status": "admin",
+     "verified": true
+    },
+    {
+     "name": "寶林茶室",
+     "tag": "食安",
+     "status": "guilty",
+     "verified": true
+    }
+   ],
+   "rejected": [],
+   "tracked": [
+    {
+     "name": "楊重源",
+     "accepted": 0
+    },
+    {
+     "name": "絕對能源集團",
+     "accepted": 0
+    },
+    {
+     "name": "鴻翰創意（曾鴻益）",
+     "accepted": 0
+    },
+    {
+     "name": "賴柏宇",
+     "accepted": 0
+    },
+    {
+     "name": "何金松",
+     "accepted": 0
+    },
+    {
+     "name": "寶林茶室",
+     "accepted": 1
+    },
+    {
+     "name": "賓漢香料",
+     "accepted": 0
+    },
+    {
+     "name": "陳超明",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
-  "寶林茶室": "2026-12-06T04:42:40Z",
-  "賓漢香料": "2026-12-06T04:42:40Z",
-  "陳超明": "2026-12-06T04:42:40Z",
+  "寶林茶室": "2026-12-15T08:00:52Z",
+  "賓漢香料": "2026-12-15T08:00:52Z",
+  "陳超明": "2026-12-15T08:00:52Z",
   "DeepSeek": "2026-12-06T04:42:40Z",
   "福懋油脂": "2026-12-06T04:42:40Z",
   "福壽實業": "2026-12-06T04:42:40Z",
@@ -1569,6 +1706,11 @@
   "劉韋呈": "2026-12-14T02:13:18Z",
   "謝清炎": "2026-12-14T02:13:18Z",
   "葉宜秀": "2026-12-14T02:13:18Z",
-  "成吉思汗健身房（館長陳之漢）": "2026-12-14T02:13:18Z"
+  "成吉思汗健身房（館長陳之漢）": "2026-12-14T02:13:18Z",
+  "楊重源": "2026-12-15T08:00:52Z",
+  "絕對能源集團": "2026-12-15T08:00:52Z",
+  "鴻翰創意（曾鴻益）": "2026-12-15T08:00:52Z",
+  "賴柏宇": "2026-12-15T08:00:52Z",
+  "何金松": "2026-12-15T08:00:52Z"
  }
 }
