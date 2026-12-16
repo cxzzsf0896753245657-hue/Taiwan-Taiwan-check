@@ -1,128 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-06T04:42:40Z",
-   "model": "gemini-3.8-flash",
-   "topics": [
-    {
-     "id": "food-recall",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "food-poison",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "kmt",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "dpp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "tpp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "indep",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "china",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "cyber",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "fraud",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "harass",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "sexcrime",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "gender",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "corp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "celeb",
-     "found": 0,
-     "accepted": 0
-    }
-   ],
-   "accepted": [],
-   "rejected": [],
-   "tracked": [
-    {
-     "name": "寶林茶室",
-     "accepted": 0
-    },
-    {
-     "name": "賓漢香料",
-     "accepted": 0
-    },
-    {
-     "name": "陳超明",
-     "accepted": 0
-    },
-    {
-     "name": "DeepSeek",
-     "accepted": 0
-    },
-    {
-     "name": "福懋油脂",
-     "accepted": 0
-    },
-    {
-     "name": "福壽實業",
-     "accepted": 0
-    },
-    {
-     "name": "侯佩岑",
-     "accepted": 0
-    },
-    {
-     "name": "黃取榮",
-     "accepted": 0
-    },
-    {
-     "name": "柯文哲",
-     "accepted": 0
-    },
-    {
-     "name": "廖國棟",
-     "accepted": 0
-    }
-   ],
-   "mode": "news",
-   "holdings": []
-  },
-  {
    "at": "2026-12-06T04:52:38Z",
    "model": "gemini-3.8-flash",
    "topics": [
@@ -1824,6 +1702,172 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-16T20:04:00Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "cyber",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "fraud",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "gender",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "corp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 2,
+     "accepted": 1
+    }
+   ],
+   "accepted": [
+    {
+     "name": "汪志冰",
+     "tag": "貪污",
+     "status": "invest",
+     "verified": true
+    },
+    {
+     "name": "吳克群",
+     "tag": "涉中",
+     "status": "invest",
+     "verified": true
+    },
+    {
+     "name": "施允澤",
+     "tag": "犯罪/司法",
+     "status": "guilty",
+     "verified": false
+    },
+    {
+     "name": "四叉貓",
+     "tag": "其他",
+     "status": "civil",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "無黨籍與其他政黨",
+     "name": "陳力新",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "林宸佑",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "嘉虹公司",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "性騷擾申訴成立與判決",
+     "name": "蕭宇成",
+     "reason": "性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控"
+    },
+    {
+     "topic": "藝人與公眾人物",
+     "name": "姚中仁",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "沈慶京",
+     "accepted": 0
+    },
+    {
+     "name": "蘇震清",
+     "accepted": 0
+    },
+    {
+     "name": "泰山企業",
+     "accepted": 0
+    },
+    {
+     "name": "中華統一促進黨",
+     "accepted": 0
+    },
+    {
+     "name": "源春製油廠",
+     "accepted": 0
+    },
+    {
+     "name": "徐永明",
+     "accepted": 0
+    },
+    {
+     "name": "應曉薇",
+     "accepted": 0
+    },
+    {
+     "name": "正義油品",
+     "accepted": 0
+    },
+    {
+     "name": "中聯油脂",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -1839,15 +1883,15 @@
   "廖國棟": "2026-12-16T04:52:39Z",
   "NONO": "2026-12-16T04:52:39Z",
   "歐陽娜娜": "2026-12-06T18:54:26Z",
-  "沈慶京": "2026-12-06T18:54:26Z",
-  "蘇震清": "2026-12-06T18:54:26Z",
-  "泰山企業": "2026-12-06T18:54:26Z",
-  "中華統一促進黨": "2026-12-06T18:54:26Z",
-  "源春製油廠": "2026-12-06T18:54:26Z",
-  "徐永明": "2026-12-08T00:04:44Z",
-  "應曉薇": "2026-12-08T00:04:44Z",
-  "正義油品": "2026-12-08T00:04:44Z",
-  "中聯油脂": "2026-12-08T00:04:44Z",
+  "沈慶京": "2026-12-16T20:04:00Z",
+  "蘇震清": "2026-12-16T20:04:00Z",
+  "泰山企業": "2026-12-16T20:04:00Z",
+  "中華統一促進黨": "2026-12-16T20:04:00Z",
+  "源春製油廠": "2026-12-16T20:04:00Z",
+  "徐永明": "2026-12-16T20:04:00Z",
+  "應曉薇": "2026-12-16T20:04:00Z",
+  "正義油品": "2026-12-16T20:04:00Z",
+  "中聯油脂": "2026-12-16T20:04:00Z",
   "陳歐珀": "2026-12-08T00:04:44Z",
   "黃呂錦茹": "2026-12-08T00:04:44Z",
   "國民黨台中市黨部": "2026-12-08T00:04:44Z",
