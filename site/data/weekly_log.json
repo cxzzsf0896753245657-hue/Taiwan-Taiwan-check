@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-06T04:40:40Z",
-   "model": "gemini-3.8-flash",
-   "topics": [],
-   "accepted": [],
-   "rejected": [],
-   "tracked": [],
-   "note": "免費額度用完，下週（或手動再執行）繼續"
-  },
-  {
    "at": "2026-12-06T04:42:40Z",
    "model": "gemini-3.8-flash",
    "topics": [
@@ -1621,20 +1612,232 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-16T04:52:39Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "indep",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "china",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "cyber",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "fraud",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "harass",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 2,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "corp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 1,
+     "accepted": 1
+    }
+   ],
+   "accepted": [
+    {
+     "name": "早安香禾蛋",
+     "tag": "食安",
+     "status": "admin",
+     "verified": false
+    },
+    {
+     "name": "林宸佑",
+     "tag": "涉中",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "黃果短劇",
+     "tag": "資安",
+     "status": "warn",
+     "verified": false
+    },
+    {
+     "name": "惠民實業",
+     "tag": "資安",
+     "status": "warn",
+     "verified": false
+    },
+    {
+     "name": "嘉虹公司",
+     "tag": "詐騙",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "諷林火衫設計公司",
+     "tag": "詐騙",
+     "status": "guilty",
+     "verified": false
+    },
+    {
+     "name": "永豐金證券",
+     "tag": "性別歧視",
+     "status": "admin",
+     "verified": false
+    },
+    {
+     "name": "SHOPLINE",
+     "tag": "涉中",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "姚中仁",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "吳思蓉",
+     "tag": "犯罪/司法",
+     "status": "invest",
+     "verified": false
+    },
+    {
+     "name": "NONO",
+     "tag": "性犯罪",
+     "status": "guilty",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "涉中與國安",
+     "name": "徐春鶯",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "性騷擾申訴成立與判決",
+     "name": "蕭宇成",
+     "reason": "性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控"
+    },
+    {
+     "topic": "性犯罪起訴與判決",
+     "name": "鄭文芳",
+     "reason": "性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控"
+    },
+    {
+     "topic": "性犯罪起訴與判決",
+     "name": "蔡明宏",
+     "reason": "性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控"
+    },
+    {
+     "topic": "追蹤：黃取榮",
+     "name": "黃取榮",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "孫生",
+     "accepted": 0
+    },
+    {
+     "name": "吳思蓉",
+     "accepted": 1
+    },
+    {
+     "name": "DeepSeek",
+     "accepted": 0
+    },
+    {
+     "name": "福懋油脂",
+     "accepted": 0
+    },
+    {
+     "name": "福壽實業",
+     "accepted": 0
+    },
+    {
+     "name": "侯佩岑",
+     "accepted": 0
+    },
+    {
+     "name": "黃取榮",
+     "accepted": 0
+    },
+    {
+     "name": "柯文哲",
+     "accepted": 0
+    },
+    {
+     "name": "廖國棟",
+     "accepted": 0
+    },
+    {
+     "name": "NONO",
+     "accepted": 1
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
   "寶林茶室": "2026-12-15T08:00:52Z",
   "賓漢香料": "2026-12-15T08:00:52Z",
   "陳超明": "2026-12-15T08:00:52Z",
-  "DeepSeek": "2026-12-06T04:42:40Z",
-  "福懋油脂": "2026-12-06T04:42:40Z",
-  "福壽實業": "2026-12-06T04:42:40Z",
-  "侯佩岑": "2026-12-06T04:42:40Z",
-  "黃取榮": "2026-12-06T04:42:40Z",
-  "柯文哲": "2026-12-06T04:42:40Z",
-  "廖國棟": "2026-12-06T04:42:40Z",
-  "NONO": "2026-12-06T18:54:26Z",
+  "DeepSeek": "2026-12-16T04:52:39Z",
+  "福懋油脂": "2026-12-16T04:52:39Z",
+  "福壽實業": "2026-12-16T04:52:39Z",
+  "侯佩岑": "2026-12-16T04:52:39Z",
+  "黃取榮": "2026-12-16T04:52:39Z",
+  "柯文哲": "2026-12-16T04:52:39Z",
+  "廖國棟": "2026-12-16T04:52:39Z",
+  "NONO": "2026-12-16T04:52:39Z",
   "歐陽娜娜": "2026-12-06T18:54:26Z",
   "沈慶京": "2026-12-06T18:54:26Z",
   "蘇震清": "2026-12-06T18:54:26Z",
@@ -1711,6 +1914,8 @@
   "絕對能源集團": "2026-12-15T08:00:52Z",
   "鴻翰創意（曾鴻益）": "2026-12-15T08:00:52Z",
   "賴柏宇": "2026-12-15T08:00:52Z",
-  "何金松": "2026-12-15T08:00:52Z"
+  "何金松": "2026-12-15T08:00:52Z",
+  "孫生": "2026-12-16T04:52:39Z",
+  "吳思蓉": "2026-12-16T04:52:39Z"
  }
 }

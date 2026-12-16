@@ -1505,7 +1505,397 @@
    "created": "2026-12-15T08:00:52Z",
    "stage": "ai",
    "origin": "weekly"
+  },
+  {
+   "name": "早安香禾蛋",
+   "aliases": [],
+   "category": "食品/產品",
+   "related": [
+    "台美畜牧場官田場"
+   ],
+   "summary": "台北市衛生局抽驗生鮮禽畜肉品，查出超市販售的早安香禾蛋檢出動物用藥林可黴素0.08 ppm，不符動物用藥殘留標準的0.05 ppm。衛生局已通知業者立即下架，並",
+   "verified": false,
+   "event": {
+    "date": "2026-12-16",
+    "tag": "食安",
+    "status": "admin",
+    "text": "台北市衛生局抽驗生鮮禽畜肉品，查出超市販售的早安香禾蛋檢出動物用藥林可黴素0.08 ppm，不符動物用藥殘留標準的0.05 ppm。衛生局已通知業者立即下架，並移請來源主管機關台南市衛生局依法裁處。",
+    "sources": [
+     {
+      "pub": "鏡週刊",
+      "t": "買蛋注意！北市抽驗49件生鮮禽畜肉品 「早安香禾蛋」動物用藥超標緊急下架",
+      "url": "https://www.mirrormedia.mg/story/20261216edi027",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "早安香禾蛋動物用藥超標案",
+    "inbox": "wk-20261216-1"
+   },
+   "id": "wk-20261216-1",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "林宸佑",
+   "aliases": [
+    "馬德"
+   ],
+   "category": "藝人/公眾人物",
+   "related": [],
+   "summary": "前電視台主播林宸佑（馬德）因涉嫌收受中國資金及違反反滲透法等罪遭起訴，高雄高分院撤銷原50萬元交保裁定後，橋頭地方法院於2026年12月15日更裁將交保金額提高",
+   "verified": true,
+   "event": {
+    "date": "2026-12-15",
+    "tag": "涉中",
+    "status": "trial",
+    "text": "前電視台主播林宸佑（馬德）因涉嫌收受中國資金及違反反滲透法等罪遭起訴，高雄高分院撤銷原50萬元交保裁定後，橋頭地方法院於2026年12月15日更裁將交保金額提高至70萬元，並增加定期報到與配戴電子腳鐶等處分。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "林宸佑涉共諜案更裁70萬交保科技監控 檢提抗告",
+      "url": "https://www.cna.com.tw/news/asoc/202612150219.aspx",
+      "kind": "news"
+     },
+     {
+      "pub": "台視新聞",
+      "t": "前主播林宸佑涉共諜案剛改70萬交保... 橋檢1小時內再提抗告",
+      "url": "https://news.ttv.com.tw/news/11512150030300N",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "馬德共諜案",
+    "inbox": "wk-20261216-2"
+   },
+   "id": "wk-20261216-2",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "黃果短劇",
+   "aliases": [
+    "黃果"
+   ],
+   "category": "App/科技",
+   "related": [],
+   "summary": "數位發展部於2026年12月15日發布警示，指出「黃果短劇」非合法上架應用程式，民眾透過APK檔下載安裝後遭植入木馬程式，並導致網路銀行存款被盜領，呼籲民眾勿下",
+   "verified": false,
+   "event": {
+    "date": "2026-12-15",
+    "tag": "資安",
+    "status": "warn",
+    "text": "數位發展部於2026年12月15日發布警示，指出「黃果短劇」非合法上架應用程式，民眾透過APK檔下載安裝後遭植入木馬程式，並導致網路銀行存款被盜領，呼籲民眾勿下載不明來源程式。",
+    "sources": [
+     {
+      "pub": "Yahoo奇摩新聞",
+      "t": "數發部急示警！裝「黃果短劇」被植木馬 網銀恐遭盜領一空",
+      "url": "https://tw.news.yahoo.com/%E6%95%B8%E7%99%BC%E9%83%A8%E6%80%A5%E7%A4%BA%E8%AD%A6-%E8%A3%9D-%E9%BB%83%E6%9E%9C%E7%9F%AD%E5%8A%87-%E8%A2%AB%E6%A4%8D%E6%9C%A8%E9%A6%AC-%E7%B6%B2%E9%8A%80%E6%81%90%E9%81%AD%E7%9B%9C%E9%A0%98-094443113.html",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "黃果短劇木馬程式案",
+    "inbox": "wk-20261216-3"
+   },
+   "id": "wk-20261216-3",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "惠民實業",
+   "aliases": [],
+   "category": "企業/品牌",
+   "related": [],
+   "summary": "惠民實業於2026年12月14日公告，公司資訊系統遭受駭客網路攻擊，部分主機與電腦遭受病毒攻擊，隨即啟動資安防禦機制與備援作業，經檢視評估未發現資料外洩且對營運",
+   "verified": false,
+   "event": {
+    "date": "2026-12-14",
+    "tag": "資安",
+    "status": "warn",
+    "text": "惠民實業於2026年12月14日公告，公司資訊系統遭受駭客網路攻擊，部分主機與電腦遭受病毒攻擊，隨即啟動資安防禦機制與備援作業，經檢視評估未發現資料外洩且對營運無重大影響。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "【公告】惠民實業網路資安事件說明",
+      "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%83%A0%E6%B0%91%E5%AF%A6%E6%A5%AD%E7%B6%B2%E8%B7%AF%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6%E8%AA%AA%E6%98%8E-095222904.html",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "惠民實業資安事件",
+    "inbox": "wk-20261216-4"
+   },
+   "id": "wk-20261216-4",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "嘉虹公司",
+   "aliases": [],
+   "category": "企業/品牌",
+   "related": [],
+   "summary": "台中地檢署偵辦廢五金假退稅洗錢案，查出嘉虹公司等38家公司涉嫌虛構廢五金買賣、開立不實發票詐領退稅並洗錢逾109億元，於2026年12月14日依詐欺取財、洗錢等",
+   "verified": false,
+   "event": {
+    "date": "2026-12-14",
+    "tag": "詐騙",
+    "status": "trial",
+    "text": "台中地檢署偵辦廢五金假退稅洗錢案，查出嘉虹公司等38家公司涉嫌虛構廢五金買賣、開立不實發票詐領退稅並洗錢逾109億元，於2026年12月14日依詐欺取財、洗錢等罪嫌起訴58人。",
+    "sources": [
+     {
+      "pub": "TVBS新聞網",
+      "t": "廢五金集團洗錢109億「爽開勞斯萊斯」 檢扣押6億財產起訴58人",
+      "url": "https://news.tvbs.com.tw/local/4065209",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "廢五金假退稅洗錢案",
+    "inbox": "wk-20261216-5"
+   },
+   "id": "wk-20261216-5",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "諷林火衫設計公司",
+   "aliases": [],
+   "category": "企業/品牌",
+   "related": [],
+   "summary": "諷林火衫設計公司黃姓負責人於合作尚未確定前，冒用網紅Toyz與「拾汣茶屋」聯名名義向投資人宣稱高額獲利，詐取1750萬元，台北地院依詐欺取財罪判處黃姓負責人有期",
+   "verified": false,
+   "event": {
+    "date": "2026-12-15",
+    "tag": "詐騙",
+    "status": "guilty",
+    "text": "諷林火衫設計公司黃姓負責人於合作尚未確定前，冒用網紅Toyz與「拾汣茶屋」聯名名義向投資人宣稱高額獲利，詐取1750萬元，台北地院依詐欺取財罪判處黃姓負責人有期徒刑2年8月。",
+    "sources": [
+     {
+      "pub": "鏡週刊",
+      "t": "打Toyz名號！服飾公司負責人保證2個月賺40％「詐走1750萬」 林襄也成招牌",
+      "url": "https://www.mirrormedia.mg/external/mirrordaily_104169",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "Toyz聯名服飾詐騙案",
+    "inbox": "wk-20261216-6"
+   },
+   "holdings": [
+    {
+     "name": "ANYBEAR",
+     "kind": "品牌",
+     "note": "旗下品牌",
+     "src": {
+      "pub": "鏡週刊",
+      "t": "打Toyz名號！服飾公司負責人保證2個月賺40％「詐走1750萬」 林襄也成招牌",
+      "url": "https://www.mirrormedia.mg/external/mirrordaily_104169",
+      "kind": "news"
+     },
+     "manual": true
+    }
+   ],
+   "id": "wk-20261216-6",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "永豐金證券",
+   "aliases": [
+    "永豐金證券股份有限公司"
+   ],
+   "category": "企業/品牌",
+   "related": [],
+   "summary": "台中市勞工局認定永豐金證券將員工依法申請安胎假、產假與育嬰留職停薪期間納入年度考績不利計算，違反《性別平等工作法》第21條，裁處20萬元罰鍰並公告處分結果。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-14",
+    "tag": "性別歧視",
+    "status": "admin",
+    "text": "台中市勞工局認定永豐金證券將員工依法申請安胎假、產假與育嬰留職停薪期間納入年度考績不利計算，違反《性別平等工作法》第21條，裁處20萬元罰鍰並公告處分結果。",
+    "sources": [
+     {
+      "pub": "TVBS新聞網",
+      "t": "券商爆歧視！女副理產假遭打零分、考績乙等 中市勞工局說話了",
+      "url": "https://news.tvbs.com.tw/local/4065210",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "懷孕及育嬰留停考績歧視案",
+    "inbox": "wk-20261216-7"
+   },
+   "id": "wk-20261216-7",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "SHOPLINE",
+   "aliases": [
+    "商線公司",
+    "商線科技"
+   ],
+   "category": "企業/品牌",
+   "related": [
+    "徐向緯",
+    "葉力維"
+   ],
+   "summary": "台北地檢署查出網路開店平台 SHOPLINE（商線公司）涉嫌隱匿中資背景，由中國廣州華多網絡科技公司透過多層境外公司包裝假冒外資入主。檢方於2026年12月16",
+   "verified": false,
+   "event": {
+    "date": "2026-12-16",
+    "tag": "涉中",
+    "status": "trial",
+    "text": "台北地檢署查出網路開店平台 SHOPLINE（商線公司）涉嫌隱匿中資背景，由中國廣州華多網絡科技公司透過多層境外公司包裝假冒外資入主。檢方於2026年12月16日依違反兩岸人民關係條例，起訴總經理徐向緯、前總經理葉力維及商線公司等3家公司。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "中資繞道入主！SHOPLINE涉小米創辦人雷軍投資 2總經理遭訴",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674228",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "SHOPLINE違法中資案",
+    "inbox": "wk-20261216-8"
+   },
+   "holdings": [
+    {
+     "name": "先科技公司",
+     "kind": "關係企業",
+     "note": "同案涉案關聯公司",
+     "src": {
+      "pub": "自由時報",
+      "t": "中資繞道入主！SHOPLINE涉小米創辦人雷軍投資 2總經理遭訴",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674228",
+      "kind": "news"
+     },
+     "manual": true
+    }
+   ],
+   "id": "wk-20261216-8",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "姚中仁",
+   "aliases": [
+    "MC HotDog",
+    "熱狗"
+   ],
+   "category": "藝人/公眾人物",
+   "related": [
+    "朱德庸"
+   ],
+   "summary": "姚中仁（MC HotDog熱狗）因單曲《樓下的房客》歌詞涉嫌抄襲漫畫家朱德庸作品《跳樓》，遭台北地檢署依違反著作權法起訴。台北地方法院於2026年12月15日首",
+   "verified": true,
+   "event": {
+    "date": "2026-12-15",
+    "tag": "犯罪/司法",
+    "status": "trial",
+    "text": "姚中仁（MC HotDog熱狗）因單曲《樓下的房客》歌詞涉嫌抄襲漫畫家朱德庸作品《跳樓》，遭台北地檢署依違反著作權法起訴。台北地方法院於2026年12月15日首度開庭，姚中仁出庭應訊並否認犯罪。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "歌詞涉抄襲朱德庸作品遭起訴 熱狗北院出庭否認犯罪",
+      "url": "https://www.cna.com.tw/news/asoc/202612150276.aspx",
+      "kind": "news"
+     },
+     {
+      "pub": "三立新聞網",
+      "t": "搬泰勒絲當擋箭牌！熱狗出庭否認抄襲 朱德庸嘆對抗大鯨魚",
+      "url": "https://star.setn.com/news/1956268",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "樓下的房客歌詞抄襲案",
+    "inbox": "wk-20261216-9"
+   },
+   "id": "wk-20261216-9",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "吳思蓉",
+   "aliases": [],
+   "category": "民意代表",
+   "related": [
+    "蘇姓男子",
+    "吳姓樁腳"
+   ],
+   "summary": "嘉義縣議員吳思蓉涉嫌現金賄選案持續擴大，其蘇姓丈夫於案發前出境中國，於12月11日返台時遭檢警拘提，經檢察官複訊後向法院聲請羈押禁見，嘉義地方法院於同日深夜裁准",
+   "verified": false,
+   "event": {
+    "date": "2026-12-11",
+    "tag": "犯罪/司法",
+    "status": "invest",
+    "text": "嘉義縣議員吳思蓉涉嫌現金賄選案持續擴大，其蘇姓丈夫於案發前出境中國，於12月11日返台時遭檢警拘提，經檢察官複訊後向法院聲請羈押禁見，嘉義地方法院於同日深夜裁准羈押禁見，全案仍在檢方偵辦中。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "嘉義縣七連霸議員吳思蓉涉千元買票 丈夫自陸返台遭拘提收押禁見",
+      "url": "https://udn.com/news/story/7321/9936118",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "2026年嘉義縣議員選舉賄選案",
+    "party": "國民黨",
+    "inbox": "wk-20261216-10"
+   },
+   "id": "wk-20261216-10",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "NONO",
+   "aliases": [
+    "陳宣裕"
+   ],
+   "category": "藝人/公眾人物",
+   "related": [],
+   "summary": "藝人NONO被控涉嫌強制性交未遂，最高法院於2026年11月26日駁回上訴，維持一、二審判決，依強制性交未遂罪處有期徒刑2年6月定讞，並已於同年12月1日發監執",
+   "verified": true,
+   "event": {
+    "date": "2026-11-26",
+    "tag": "性犯罪",
+    "status": "guilty",
+    "text": "藝人NONO被控涉嫌強制性交未遂，最高法院於2026年11月26日駁回上訴，維持一、二審判決，依強制性交未遂罪處有期徒刑2年6月定讞，並已於同年12月1日發監執行。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "NONO要入獄！陳宣裕被控性侵猥褻6女 法院只認定一罪判關2年半定讞",
+      "url": "https://udn.com/news/story/7317/9903791",
+      "kind": "news"
+     },
+     {
+      "pub": "自由娛樂",
+      "t": "NONO車內性侵女藝人未遂判2年半定讞 今報到發監執行",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5659116",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "強制性交未遂案",
+    "inbox": "wk-20261216-11"
+   },
+   "id": "wk-20261216-11",
+   "created": "2026-12-16T04:52:39Z",
+   "stage": "ai",
+   "origin": "weekly"
   }
  ],
- "updated": "2026-12-15T14:04:02Z"
+ "updated": "2026-12-16T04:52:39Z"
 }
