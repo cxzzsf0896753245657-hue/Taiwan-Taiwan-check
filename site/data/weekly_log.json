@@ -1,32 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-06T04:52:38Z",
-   "model": "gemini-3.8-flash",
-   "topics": [
-    {
-     "id": "food-recall",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "food-poison",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "kmt",
-     "found": 0,
-     "accepted": 0
-    }
-   ],
-   "accepted": [],
-   "rejected": [],
-   "tracked": [],
-   "mode": "news",
-   "note": "免費額度用完，下週（或手動再執行）繼續"
-  },
-  {
    "at": "2026-12-06T18:54:26Z",
    "model": "gemini-3.8-flash",
    "topics": [
@@ -1868,6 +1842,152 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-17T16:57:54Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "food-poison",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "kmt",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "tpp",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "indep",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "china",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "cyber",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "fraud",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "harass",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "id": "sexcrime",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "celeb",
+     "found": 2,
+     "accepted": 1
+    }
+   ],
+   "accepted": [
+    {
+     "name": "黃取榮",
+     "tag": "涉中",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "香港鎔耀資訊顧問公司",
+     "tag": "詐騙",
+     "status": "invest",
+     "verified": true
+    },
+    {
+     "name": "藍海饌",
+     "tag": "其他",
+     "status": "warn",
+     "verified": true
+    },
+    {
+     "name": "孫安佐",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "性犯罪起訴與判決",
+     "name": "鄭文芳",
+     "reason": "性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控"
+    },
+    {
+     "topic": "藝人與公眾人物",
+     "name": "四叉貓",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "追蹤：高金素梅",
+     "name": "高金素梅",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "陳歐珀",
+     "accepted": 0
+    },
+    {
+     "name": "國民黨台中市黨部",
+     "accepted": 0
+    },
+    {
+     "name": "陳怡君",
+     "accepted": 0
+    },
+    {
+     "name": "高虹安",
+     "accepted": 0
+    },
+    {
+     "name": "高金素梅",
+     "accepted": 0
+    },
+    {
+     "name": "林明昌",
+     "accepted": 0
+    },
+    {
+     "name": "林銘仁",
+     "accepted": 0
+    },
+    {
+     "name": "林岱樺",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -1892,15 +2012,15 @@
   "應曉薇": "2026-12-16T20:04:00Z",
   "正義油品": "2026-12-16T20:04:00Z",
   "中聯油脂": "2026-12-16T20:04:00Z",
-  "陳歐珀": "2026-12-08T00:04:44Z",
+  "陳歐珀": "2026-12-17T16:57:54Z",
   "黃呂錦茹": "2026-12-08T00:04:44Z",
-  "國民黨台中市黨部": "2026-12-08T00:04:44Z",
-  "陳怡君": "2026-12-08T22:06:43Z",
-  "高虹安": "2026-12-08T22:06:43Z",
-  "高金素梅": "2026-12-08T22:06:43Z",
-  "林明昌": "2026-12-08T22:06:43Z",
-  "林銘仁": "2026-12-08T22:06:43Z",
-  "林岱樺": "2026-12-08T22:06:43Z",
+  "國民黨台中市黨部": "2026-12-17T16:57:54Z",
+  "陳怡君": "2026-12-17T16:57:54Z",
+  "高虹安": "2026-12-17T16:57:54Z",
+  "高金素梅": "2026-12-17T16:57:54Z",
+  "林明昌": "2026-12-17T16:57:54Z",
+  "林銘仁": "2026-12-17T16:57:54Z",
+  "林岱樺": "2026-12-17T16:57:54Z",
   "林宜瑾": "2026-12-08T22:06:43Z",
   "林益世": "2026-12-08T22:06:43Z",
   "顏寬恒": "2026-12-08T22:06:43Z",
