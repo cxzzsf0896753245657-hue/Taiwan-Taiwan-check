@@ -78,7 +78,7 @@ base64 -w0 bilei.jks   # 複製輸出貼到 ANDROID_KEYSTORE_B64
 `.github/workflows/weekly.yml` 每天 18:50（台灣時間）執行 `tools/weekly_update.py`，也能在 Actions 頁面手動執行（Run workflow）。需要 Secret `GEMINI_API_KEY`，沒有時直接略過。
 
 - **給 Gemini 的完整規格**在 `tools/weekly_prompt.md`（收錄標準、欄位格式、所有列舉值的定義、status 怎麼選、寫作規則、正反範例）。要調整收錄標準直接改這個檔。
-- **搜尋主題**在 `tools/weekly_topics.json`（食安、各黨民意代表、涉中、資安、詐騙、性騷擾、性犯罪、性別歧視、企業刑案、藝人），可自行增減。
+- **搜尋主題**在 `tools/weekly_topics.json`（食安、各黨民意代表、涉中、赴中出席活動、資安、詐騙、性騷擾、性犯罪、性別歧視、企業刑案、藝人），可自行增減。
 - **每日流程**：每個主題搜尋近 3 天新事件；另外輪流追蹤 10 件「起訴／審理中／有罪未確定／調查中」的既有案件有沒有新進度。
 - **程式把關**（不信任 AI 的回答）：欄位與列舉值必須合法、日期不能在未來；每個來源網址都會實際打開，讀不到或頁面沒提到對象就丟棄；與既有資料來源相同或同日同案同狀態的視為重複；性犯罪／性騷擾沒有官方文件或兩家媒體者不收；`final` 沒有官方或法院來源時降為 `guilty`。
 - **寫入方式**：結果寫進 `site/data/inbox.json`（stage `ai`，origin `weekly`），APP 與網站會合併顯示；沒有官方文件、也不到兩家媒體的標示「待查證」。不會修改 `entries.json`，原始資料不會被 AI 改動。被丟棄的候選與原因記在 `site/data/weekly_log.json`（保留最近 12 次）。

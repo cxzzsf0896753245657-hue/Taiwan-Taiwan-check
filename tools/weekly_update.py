@@ -106,8 +106,21 @@ def ask(prompt, key, model):
                     waited = False
                     continue
                 raise RateLimited()
-            if e.code >= 500 and attempt < 2:
-                time.sleep(10)
+            if e.code >= 500:
+                # Gemini 忙線（503）常見：逐步拉長等待再試；仍失敗就換備用模型
+                if attempt < 4:
+                    time.sleep(15 * (attempt + 1))
+                    continue
+                if FALLBACK:
+                    model = MODEL['use'] = FALLBACK.pop(0)
+                    print('switch model (5xx) ->', model)
+                    continue
+            raise
+        except (TimeoutError, urllib.error.URLError) as e:
+            # 讀取逾時或連線中斷：等一下再試
+            if attempt < 3:
+                print('retry after', str(e)[:80])
+                time.sleep(15 * (attempt + 1))
                 continue
             raise
     cand = (r.get('candidates') or [{}])[0]
