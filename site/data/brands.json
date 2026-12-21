@@ -1403,6 +1403,39 @@
  ],
  "c-guangze": [
   {
+   "name": "光澤診所（宜蘭羅東）",
+   "kind": "分店",
+   "note": "宜蘭縣羅東鎮，衛福部裁罰名單 6/10 新增",
+   "src": {
+    "pub": "衛生福利部醫事司",
+    "t": "侵害病人隱私遭裁罰醫療機構名單（更新至115年6月10日）",
+    "url": "https://ma.mohw.gov.tw/Accessibility/Downloads/近期侵害病人隱私遭裁罰醫療機構名單.pdf",
+    "kind": "gov"
+   }
+  },
+  {
+   "name": "新莊光澤診所",
+   "kind": "分店",
+   "note": "新北市新莊區，衛福部裁罰名單",
+   "src": {
+    "pub": "衛生福利部醫事司",
+    "t": "侵害病人隱私遭裁罰醫療機構名單（更新至115年6月10日）",
+    "url": "https://ma.mohw.gov.tw/Accessibility/Downloads/近期侵害病人隱私遭裁罰醫療機構名單.pdf",
+    "kind": "gov"
+   }
+  },
+  {
+   "name": "板橋光澤診所",
+   "kind": "分店",
+   "note": "新北市板橋區，衛福部裁罰名單",
+   "src": {
+    "pub": "衛生福利部醫事司",
+    "t": "侵害病人隱私遭裁罰醫療機構名單（更新至115年6月10日）",
+    "url": "https://ma.mohw.gov.tw/Accessibility/Downloads/近期侵害病人隱私遭裁罰醫療機構名單.pdf",
+    "kind": "gov"
+   }
+  },
+  {
    "name": "光澤診所板橋中山店",
    "kind": "分店",
    "note": "新北市板橋區｜起訴書列入",
