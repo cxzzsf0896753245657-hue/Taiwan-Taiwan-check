@@ -1,167 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T01:09:26Z",
-   "model": "gemini-3.8-flash",
-   "topics": [
-    {
-     "id": "food-recall",
-     "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-     "id": "food-poison",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "kmt",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "dpp",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "tpp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "indep",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "china",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "cyber",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "fraud",
-     "found": 3,
-     "accepted": 1
-    },
-    {
-     "id": "harass",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "sexcrime",
-     "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-     "id": "gender",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "corp",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "celeb",
-     "found": 0,
-     "accepted": 0
-    }
-   ],
-   "accepted": [
-    {
-     "name": "陳歐珀",
-     "tag": "貪污",
-     "status": "guilty",
-     "verified": true
-    },
-    {
-     "name": "杜秉澄",
-     "tag": "詐騙",
-     "status": "trial",
-     "verified": true
-    },
-    {
-     "name": "融琦國際（蒙特樂橄欖油）",
-     "tag": "食安",
-     "status": "guilty",
-     "verified": false
-    },
-    {
-     "name": "常如山",
-     "tag": "性犯罪",
-     "status": "trial",
-     "verified": true
-    }
-   ],
-   "rejected": [
-    {
-     "topic": "無黨籍與其他政黨",
-     "name": "李昀靜",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "詐騙列管",
-     "name": "李南慶",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "詐騙列管",
-     "name": "劉向婕",
-     "reason": "重複（已有相同來源或事件）"
-    }
-   ],
-   "tracked": [
-    {
-     "name": "鄭天財",
-     "accepted": 0
-    },
-    {
-     "name": "鄭文燦",
-     "accepted": 0
-    },
-    {
-     "name": "莊占魁",
-     "accepted": 0
-    },
-    {
-     "name": "朱珍瑤",
-     "accepted": 0
-    },
-    {
-     "name": "常如山",
-     "accepted": 1
-    },
-    {
-     "name": "光澤醫美集團",
-     "accepted": 0
-    },
-    {
-     "name": "王朝輝",
-     "accepted": 0
-    },
-    {
-     "name": "光聖診所",
-     "accepted": 0
-    },
-    {
-     "name": "聖宜診所",
-     "accepted": 0
-    },
-    {
-     "name": "研醫明診所",
-     "accepted": 0
-    }
-   ],
-   "mode": "news",
-   "holdings": []
-  },
-  {
    "at": "2026-12-11T03:56:02Z",
    "model": "gemini-3.8-flash",
    "topics": [
@@ -2189,6 +2028,191 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-21T19:58:08Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "dpp",
+     "error": "Remote end closed connection without response"
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "china-trip",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "fraud",
+     "found": 4,
+     "accepted": 2
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 1,
+     "accepted": 1
+    }
+   ],
+   "accepted": [
+    {
+     "name": "吳克群",
+     "tag": "涉中",
+     "status": "invest",
+     "verified": false
+    },
+    {
+     "name": "國泰世華銀行",
+     "tag": "資安",
+     "status": "admin",
+     "verified": false
+    },
+    {
+     "name": "同致",
+     "tag": "資安",
+     "status": "admin",
+     "verified": false
+    },
+    {
+     "name": "蔡東航",
+     "tag": "詐騙",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "魏辰洋",
+     "tag": "詐騙",
+     "status": "guilty",
+     "verified": false
+    },
+    {
+     "name": "大根",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "謝春敏",
+     "tag": "性騷擾",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "黃仁",
+     "tag": "涉中",
+     "status": "invest",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "詐騙列管",
+     "name": "邵煥為",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "詐騙列管",
+     "name": "奕迪科技有限公司",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "樂菲時尚診所",
+     "accepted": 0
+    },
+    {
+     "name": "創意私房論壇",
+     "accepted": 0
+    },
+    {
+     "name": "高群荐",
+     "accepted": 0
+    },
+    {
+     "name": "謝春敏",
+     "accepted": 1
+    },
+    {
+     "name": "謝龍介",
+     "accepted": 0
+    },
+    {
+     "name": "王鴻薇",
+     "accepted": 0
+    },
+    {
+     "name": "廖偉翔",
+     "accepted": 0
+    },
+    {
+     "name": "邱鎮軍",
+     "accepted": 0
+    },
+    {
+     "name": "黃健豪",
+     "accepted": 0
+    },
+    {
+     "name": "黃仁",
+     "accepted": 1
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -2236,17 +2260,17 @@
   "光聖診所": "2026-12-20T15:52:57Z",
   "聖宜診所": "2026-12-10T01:09:26Z",
   "研醫明診所": "2026-12-10T01:09:26Z",
-  "樂菲時尚診所": "2026-12-11T03:56:02Z",
-  "創意私房論壇": "2026-12-11T03:56:02Z",
-  "高群荐": "2026-12-11T03:56:02Z",
-  "謝春敏": "2026-12-11T03:56:02Z",
-  "謝龍介": "2026-12-11T03:56:02Z",
-  "王鴻薇": "2026-12-11T03:56:02Z",
+  "樂菲時尚診所": "2026-12-21T19:58:08Z",
+  "創意私房論壇": "2026-12-21T19:58:08Z",
+  "高群荐": "2026-12-21T19:58:08Z",
+  "謝春敏": "2026-12-21T19:58:08Z",
+  "謝龍介": "2026-12-21T19:58:08Z",
+  "王鴻薇": "2026-12-21T19:58:08Z",
   "陳玉珍": "2026-12-11T03:56:02Z",
-  "廖偉翔": "2026-12-11T03:56:02Z",
-  "邱鎮軍": "2026-12-11T03:56:02Z",
-  "黃健豪": "2026-12-11T03:56:02Z",
-  "黃仁": "2026-12-12T03:47:27Z",
+  "廖偉翔": "2026-12-21T19:58:08Z",
+  "邱鎮軍": "2026-12-21T19:58:08Z",
+  "黃健豪": "2026-12-21T19:58:08Z",
+  "黃仁": "2026-12-21T19:58:08Z",
   "柯建銘": "2026-12-12T03:47:27Z",
   "林楚茵": "2026-12-12T03:47:27Z",
   "林淑芬": "2026-12-12T03:47:27Z",
