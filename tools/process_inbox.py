@@ -31,7 +31,8 @@ def save(name, obj):
 
 
 def norm(s):
-    return re.sub(r'[\s・·．.\-（）()「」『』]', '', str(s or '')).lower()
+    # 與 index.html 的 norm() 一致（臺／台視為相同），兩邊才會認得同一個對象
+    return re.sub(r'[\s・·．.\-_,，、。（）()「」『』]', '', str(s or '').lower().replace('臺', '台'))
 
 
 def known_names():

@@ -247,6 +247,17 @@ def news_block(arts):
             '文章不符合收錄標準就不要收，沒有就輸出空清單。\n\n' + '\n\n'.join(arts))
 
 
+def mentions(key, page):
+    """頁面是否真的提到 key（兩者都已 norm）。兩個字的名字若每次出現後面都接同一個字，
+    就是另一個更長的名字（例：立委「黃仁」與「黃仁勳」），不算提到。"""
+    if not key:
+        return False
+    if not re.fullmatch(r'[\u4e00-\u9fff]{2}', key):
+        return key in page
+    nxt = [page[m.end():m.end() + 1] for m in re.finditer(re.escape(key), page)]
+    return bool(nxt) and not (len(nxt) >= 3 and len(set(nxt)) == 1 and re.match(r'[\u4e00-\u9fff]', nxt[0]))
+
+
 def canon_names():
     """所有已知名稱 -> 正式名稱（含別名），用正規化字串比對。"""
     m = {}
@@ -301,7 +312,8 @@ def validate(c, canon, forced_name=None):
         return None, '事件說明長度不合'
     if not isinstance(c.get('sources'), list) or not c['sources']:
         return None, '沒有來源'
-    keys = {P.norm(name)} | {P.norm(a) for a in (c.get('aliases') or []) if isinstance(a, str) and len(a) >= 2}
+    # 追蹤既有對象時不採用 AI 新給的別名，避免把別人的新聞掛上來
+    keys = {P.norm(name)} | {P.norm(a) for a in ([] if forced_name else c.get('aliases') or []) if isinstance(a, str) and len(a) >= 2}
     keys |= {P.norm(a) for a, cn in P.known_names() if cn == name and len(a) >= 2}
     verified, seen = [], set()
     for s in c['sources'][:5]:
@@ -316,7 +328,7 @@ def validate(c, canon, forced_name=None):
         if urllib.parse.urlparse(final).hostname and 'google' in urllib.parse.urlparse(final).hostname:
             continue        # 還在搜尋轉址頁，不算數
         np = P.norm(page)
-        if not any(k and k in np for k in keys):
+        if not any(mentions(k, np) for k in keys):
             continue        # 網頁沒有提到對象
         verified.append({'pub': str(s.get('pub') or urllib.parse.urlparse(final).hostname)[:40],
                          't': str(s.get('t') or '')[:100], 'url': final, 'kind': P.kind_of(final)})
@@ -329,8 +341,6 @@ def validate(c, canon, forced_name=None):
         return None, '性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控'
     if st == 'final' and not official:
         st = 'guilty'
-    if st in ('final', 'guilty', 'trial', 'admin', 'civil', 'clear') and not strong:
-        pass                    # 保留狀態，但標示待查證
     ev = {'date': d, 'tag': tag, 'status': st, 'text': text, 'sources': verified, 'manual': not strong}
     if isinstance(c.get('case'), str) and c['case'].strip():
         ev['case'] = c['case'].strip()[:40]
@@ -424,7 +434,8 @@ def main():
     since = (TODAY - datetime.timedelta(days=days)).isoformat()
     run = {'at': P.NOW, 'model': model, 'topics': [], 'accepted': [], 'rejected': [], 'tracked': []}
     n_new = 0
-    seq = 0
+    # 同一天重跑時接續編號，避免兩筆不同事件共用同一個 id
+    seq = max([int(m.group(1)) for it in inbox['items'] if (m := re.fullmatch(rf'wk-{TODAY:%Y%m%d}-(\d+)', str(it.get('id'))))] or [0])
 
     def prompt_for(task, since_d, context=''):
         return (template.replace('{{TODAY}}', TODAY.isoformat()).replace('{{SINCE}}', since_d)
@@ -547,7 +558,7 @@ def main():
         if not dry:
             P.save('brands_auto.json', auto)
     except RateLimited:
-        run['note'] = '免費額度用完，下週（或手動再執行）繼續'
+        run['note'] = '免費額度用完，明天（或手動再執行）繼續'
         print('rate limited; stopping early')
 
     run['rejected'] = run['rejected'][:60]

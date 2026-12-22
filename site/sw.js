@@ -1,6 +1,6 @@
 // 避雷查 service worker: always try the network first so new data and new
 // versions of the page appear right away; fall back to the cache when offline.
-const CACHE = "bilei-v6";
+const CACHE = "bilei-v7";
 const CORE = ["./", "index.html", "manifest.webmanifest", "data/entries.json", "icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
@@ -27,6 +27,6 @@ self.addEventListener("fetch", (e) => {
         }
         return res;
       })
-      .catch(() => caches.match(req).then((r) => r || caches.match("index.html")))
+      .catch(() => caches.match(req).then((r) => r || (req.mode === "navigate" ? caches.match("index.html") : Response.error())))
   );
 });

@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 一律部署最新的 main，避免用較舊的 commit 蓋掉機器人剛更新的資料
       - name: 檢查資料格式
         run: python3 -c "import json;d=json.load(open('site/data/entries.json'));assert isinstance(d,list) and d;print(len(d),'entries')"
       - uses: peaceiris/actions-gh-pages@v4

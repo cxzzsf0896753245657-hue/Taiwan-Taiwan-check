@@ -71,7 +71,7 @@ main{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 64px}
 .ev .d{font-size:20px;line-height:1.2;color:var(--ink)}
 .ev .d small{display:block;font-family:"Noto Sans TC";font-weight:400;font-size:12px;color:var(--mut)}
 .ev p{margin:6px 0;max-width:70ch}
-.shots{display:flex;gap:8px;overflow-x:auto;margin:6px 0}.shots img{height:220px;border-radius:8px;border:1px solid var(--line,#ccc)}
+.shots{display:flex;gap:8px;overflow-x:auto;margin:6px 0}.shot{padding:0;border:0;background:none;flex:none;cursor:zoom-in}.shots img{display:block;height:220px;border-radius:8px;border:1px solid var(--line,#ccc)}
 .src{list-style:none;padding:0;margin:4px 0 0;font-size:14px}
 .src li{margin:3px 0;display:flex;gap:8px;align-items:baseline}
 .kind{font-size:12px;font-weight:700;padding:0 6px;border:1px solid var(--mut);color:var(--mut);white-space:nowrap}
@@ -98,16 +98,11 @@ textarea{min-height:130px;resize:vertical}
 .msg{padding:10px 14px;border-inline-start:6px solid var(--red);background:var(--soft);font-size:15px}
 .msg.ok{border-color:var(--ok)}
 .drop{margin-top:22px;max-width:860px;border:3px solid var(--ink);padding:18px;display:grid;gap:12px}
-.drop.over{border-color:var(--red);background:var(--soft)}
 .dh{margin:0;font-size:clamp(22px,3vw,30px);line-height:1.15;font-weight:900}
 .drop textarea{min-height:120px;font-size:17px}
 .thumbs{display:flex;gap:8px;flex-wrap:wrap}.thumbs:empty{display:none}
 .thumbs figure{margin:0;position:relative}.thumbs img{width:96px;height:96px;object-fit:cover;border:2px solid var(--line);display:block}
 .thumbs button{position:absolute;top:2px;right:2px;font:inherit;font-size:12px;background:var(--ink);color:var(--bg);border:0;min-width:28px;min-height:28px;cursor:pointer}
-.qh{margin:30px 0 6px;font-size:20px;border-top:3px solid var(--ink);padding-top:10px;max-width:860px}
-.queue{list-style:none;padding:0;margin:0;max-width:860px}
-.queue li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:14px}
-.queue .u{overflow-wrap:anywhere;flex:1 1 260px}
 .manual{margin-top:30px;max-width:860px}.manual summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .orig{color:var(--mut)}.orig small{font-size:12px}
 .corr{border-inline-start:4px solid var(--red);padding:2px 0 2px 12px;margin:8px 0}
@@ -119,7 +114,6 @@ textarea{min-height:130px;resize:vertical}
 .cbar[hidden]{display:none}
 .prose{max-width:70ch}
 .prose h2{font-size:24px;margin:28px 0 6px;border-top:3px solid var(--ink);padding-top:12px}
-.banner{margin:16px 0 0;font-size:14px;color:var(--mut)}
 .skeleton{color:var(--mut);padding:30px 0}
 @media(max-width:600px){.brand{font-size:32px}.ev{grid-template-columns:1fr}.q button{padding:0 14px}}
 @media(prefers-reduced-motion:no-preference){.card{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
@@ -181,7 +175,6 @@ main{max-width:960px;padding:0 16px 24px}
 .grp li{min-height:48px}
 .drop{border-width:2px;border-radius:14px;padding:16px}
 .dh{font-size:22px}
-.qh{font-size:18px}
 .prose h2{font-size:20px}
 /* scan */
 .sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
@@ -461,11 +454,9 @@ html.web .ptr{display:none}
     <h2>如何閱讀狀態</h2>
     <p>「判決確定」與「一審有罪」意義不同，未確定的判決仍可能改判；「受影響」代表該業者是被上游波及的下游，不代表其為責任方；「改判無罪」也會保留紀錄，讓你看到完整經過。「涉中」只記錄有政府調查、處分或判決依據的具體行為，不做立場標籤。</p>
     <h2>網站與 APP</h2>
-    <p>公開網站：<a href="https://cxzzsf0896753245657-hue.github.io/Taiwan-Taiwan-check/" target="_blank" rel="noopener">GitHub Pages</a>；Android APP：<a href="https://github.com/cxzzsf0896753245657-hue/Taiwan-Taiwan-check/releases/latest" target="_blank" rel="noopener">GitHub Releases</a>（安裝一次即可，內容自動更新）。資料每次更新後同步到 GitHub。</p>
-    <h2>網站與 APP</h2>
     <p>網站：<a href="https://cxzzsf0896753245657-hue.github.io/Taiwan-Taiwan-check/">GitHub Pages</a>；Android APP 從 <a href="https://github.com/cxzzsf0896753245657-hue/Taiwan-Taiwan-check/releases/latest">GitHub Releases</a> 下載一次即可，APP 直接讀取線上網站，內容與功能更新都會自動套用，不需要重新安裝。iPhone 可用 Safari 開啟網站後「加入主畫面」。資料與原始碼：<a href="https://github.com/cxzzsf0896753245657-hue/Taiwan-Taiwan-check">GitHub</a>。</p>
     <h2>自動更新</h2>
-    <p>每天自動從主流媒體新聞找食藥署公告、檢調起訴、法院判決、性騷擾與性別歧視裁罰等新事件，並追蹤既有案件進度；自動找到的事件會標示來源強度，只有一家媒體報導的標「待查證」。每週另有一次完整搜尋補漏。APP 上傳的網址與截圖每 6 小時自動整理一次。最上方會顯示上次自動更新時間。</p>
+    <p>每天自動從主流媒體新聞找食藥署公告、檢調起訴、法院判決、性騷擾與性別歧視裁罰等新事件，並追蹤既有案件進度；自動找到的事件會標示來源強度，只有一家媒體報導的標「待查證」。每週另有一次完整搜尋補漏。APP 上傳的網址與截圖約 1～2 分鐘內整理，沒處理完的每 6 小時再試一次。最上方會顯示上次自動更新時間。</p>
     <h2>私人資料</h2>
     <p>部分案件只供私人查閱，資料以加密檔放在網站上，輸入密語才會解開；密語只存在這台裝置。</p>
     <p id="pv-state" class="meta"></p>
@@ -476,10 +467,8 @@ html.web .ptr{display:none}
     <p id="tk-state" class="meta"></p>
     <form id="tk-form" class="q" style="display:flex;max-width:none;position:static"><input id="tk-key" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub 權杖"><button type="submit" id="tk-go" class="btn" style="margin:5px;border-radius:999px">儲存</button></form>
     <button type="button" id="tk-off" class="btn alt" hidden>移除權杖</button>
-    <h2>帳號方案</h2>
-    <p>公開網站與 Android APP 由 GitHub 提供，跟 Claude 帳號方案無關，免費也能一直使用。本頁（Claude 版）在免費帳號也能開啟、查詢；貼截圖或內文的 AI 建檔會用到開啟者自己的 Claude 用量。定期自動更新與網址佇列需要付費方案的排程任務，回到免費帳號後會暫停，此時請改貼截圖或內文。</p>
     <h2>更正</h2>
-    <p>任何紀錄如有錯誤或後續進度（例如改判、撤銷處分），在該卡片按「補充／更正」貼上網址或截圖即可，系統會自動查證並更正。更正不會刪除原始內容：原本的文字與來源仍顯示在卡片上（標示「原始紀錄」），每次修改前的完整資料都保存在「修訂紀錄」。本站為資訊整理，非法律意見。</p>
+    <p>任何紀錄如有錯誤或後續進度（例如改判、撤銷處分），在該卡片按「補充／更正」貼上網址或截圖即可，會以「待查證」附加一筆補充事件，原紀錄由站長確認後更正。更正不會刪除原始內容：原本的文字與來源仍顯示在卡片上（標示「原始紀錄」），每次修改前的完整資料都保存在「修訂紀錄」。本站為資訊整理，非法律意見。</p>
   </section>
 </main>
 <nav class="tabbar" role="tablist" aria-label="功能"><button role="tab" data-v="search" aria-selected="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>查詢</span></button><button role="tab" data-v="scan" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M7 9v6M10 9v6M13 9v6M17 9v6"/></svg><span>掃描</span></button><button role="tab" data-v="list" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span>清單</span></button><button role="tab" data-v="add" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span>新增</span></button><button role="tab" data-v="about" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>說明</span></button></nav>
@@ -496,7 +485,7 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=s=>String(s||"").toLowerCase().replace(/臺/g,"台").replace(/[\s·・\-_.,，、。()（）「」『』]/g,"");
 const safeUrl=u=>/^https:\/\//.test(String(u||""))?String(u):"";
-let EXT=[],PRIV=[],dbEntries=[],dbLoaded=false,dataVer=0,listVer=-1;const mergeE=()=>{const ids=new Set(dbEntries.map(e=>e.id));entries=dbEntries.concat(EXT.filter(e=>!ids.has(e.id)),PRIV.filter(e=>!ids.has(e.id)));dataVer++;};
+let dataVer=0,listVer=-1;
 let BRANDS={},BRANDS_BASE={},BRANDS_X={};
 /* 名下事業 = brands.json（人工整理）＋ brands_auto.json（每日自動補）＋ 收件匣事件附帶的 holdings；同名只留第一筆 */
 function brandsMerge(){const out={};const add=(id,list,auto)=>{if(!Array.isArray(list))return;const cur=out[id]||(out[id]=[]);const seen=new Set(cur.map(b=>norm(b.name)));for(const b of list){if(!b||!b.name||seen.has(norm(b.name)))continue;seen.add(norm(b.name));cur.push(auto&&!b.auto?Object.assign({},b,{auto:true}):b);}};
@@ -504,7 +493,7 @@ function brandsMerge(){const out={};const add=(id,list,auto)=>{if(!Array.isArray
 fetchJSON("data/brands_auto.json").then(b=>{if(b&&typeof b==="object"&&!Array.isArray(b))for(const k in b)BRANDS_X[k]=[...(BRANDS_X[k]||[]),...b[k]];brandsMerge();dataVer++;if(entries.length)renderResults();}).catch(()=>{});
 fetchJSON("data/brands.json").then(b=>{BRANDS_BASE=b&&typeof b==="object"&&!Array.isArray(b)?b:{};brandsMerge();dataVer++;if(entries.length){renderResults();}}).catch(()=>{});
 function fetchJSON(u){return fetch(u,{cache:"no-cache"}).then(r=>r.ok?r.json():null);}
-let entries=[],meta=null,db=null,canWrite=true,fCat="",fTag="",fParty="";
+let entries=[],meta=null,db=null,fCat="",fTag="",fParty="";
 
 /* tabs */
 const views=["search","scan","list","add","about","detail"];
@@ -574,8 +563,8 @@ function search(q){
 }
 function srcList(list){return '<ul class="src">'+(list||[]).map(x=>{const u=safeUrl(x.url);const k=KIND[x.kind]?x.kind:"news";return '<li><span class="kind '+(k!=="news"?"gov":"")+'">'+KIND[k]+'</span>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(x.pub||"來源")+(x.t?"｜"+esc(x.t):"")+'</a>':esc(x.pub||"")+(x.t?"｜"+esc(x.t):""))+'</li>';}).join("")+'</ul>';}
 function brandBlock(e){const bs=BRANDS[e.id];if(!bs||!bs.length)return "";const srcs=[];const seen=new Set();for(const b of bs)if(b.src&&!seen.has(b.src.url)){seen.add(b.src.url);srcs.push(b.src);}return '<div class="brands"><b>名下事業／分店／品牌（'+bs.length+'）</b><div class="bl">'+bs.map(b=>'<button type="button" data-q="'+esc(b.name)+'">'+esc(b.name)+(b.kind?'<small>'+esc(b.kind)+'</small>':'')+(b.auto||b.manual?'<small>待查證</small>':'')+'</button>').join("")+'</div>'+(bs.some(b=>b.note)?'<details><summary>各據點說明</summary><ul style="margin:6px 0;padding-inline-start:18px;font-size:14px;line-height:1.6">'+bs.filter(b=>b.note).map(b=>'<li><b>'+esc(b.name)+'</b>：'+esc(b.note)+'</li>').join("")+'</ul></details>':"")+'<details><summary>對照來源（'+srcs.length+'）</summary>'+srcList(srcs)+'</details></div>';}
-function evShots(a){if(!Array.isArray(a)||!a.length)return"";return '<div class="shots">'+a.filter(u=>/^data:image\/(jpeg|png|webp);base64,/.test(u)).map(u=>'<a href="'+u+'" target="_blank"><img src="'+u+'" alt="截圖" loading="lazy"></a>').join("")+'</div>';}
-function evHTML(e,v){const st=ST[v.status]||ST.report;const d=String(v.date||"");return '<div class="ev"><div class="d num">'+esc(d.slice(0,4)||"—")+'<small>'+esc(d.slice(5)||"")+'</small></div><div><span class="st '+st[1]+'">'+esc(st[0])+'</span>'+(v.tag?' <span class="tag">'+esc(v.tag)+'</span>':"")+(v.case?' <span class="kind">'+esc(v.case)+'</span>':"")+(v.party?' <span class="tag pty">當時：'+esc(v.party)+'</span>':e.party?' <span class="tag pty" title="犯案當時政黨未逐案核實">所屬（未核實當時）：'+esc(e.party)+'</span>':"")+(v.manual?' <span class="kind">手動新增·待查證</span>':"")+(v.retracted?' <span class="kind">已撤回</span>':"")+(v.correction?' <span class="kind gov">已更正</span>':"")+'<p'+(v.retracted||v.correction?' class="orig"':"")+'>'+(v.retracted||v.correction?'<small>原始紀錄：</small>':"")+esc(v.text)+'</p>'+evShots(v.images)+srcList(v.sources)+(v.correction?'<div class="corr"><p><b>更正（'+esc(String(v.correction.date||"").slice(0,10))+'）：</b>'+esc(v.correction.text)+'</p>'+srcList(v.correction.sources)+'</div>':"")+(v.retracted?'<div class="corr"><p><b>撤回原因：</b>'+esc(v.retracted.reason||"")+'</p>'+srcList(v.retracted.sources)+'</div>':"")+'</div></div>';}
+function evShots(a){if(!Array.isArray(a)||!a.length)return"";return '<div class="shots">'+a.filter(u=>/^data:image\/(jpeg|png|webp);base64,/.test(u)).map(u=>'<button type="button" class="shot" aria-label="放大截圖"><img src="'+u+'" alt="截圖" loading="lazy"></button>').join("")+'</div>';}
+function evHTML(e,v){const st=ST[v.status]||ST.report;const d=String(v.date||"");return '<div class="ev"><div class="d num">'+esc(d.slice(0,4)||"—")+'<small>'+esc(d.slice(5)||"")+'</small></div><div><span class="st '+st[1]+'">'+esc(st[0])+'</span>'+(v.tag?' <span class="tag">'+esc(v.tag)+'</span>':"")+(v.case?' <span class="kind">'+esc(v.case)+'</span>':"")+(v.party?' <span class="tag pty">當時：'+esc(v.party)+'</span>':e.party?' <span class="tag pty" title="犯案當時政黨未逐案核實">所屬（未核實當時）：'+esc(e.party)+'</span>':"")+(v.manual?' <span class="kind">待查證</span>':"")+(v.retracted?' <span class="kind">已撤回</span>':"")+(v.correction?' <span class="kind gov">已更正</span>':"")+'<p'+(v.retracted||v.correction?' class="orig"':"")+'>'+(v.retracted||v.correction?'<small>原始紀錄：</small>':"")+esc(v.text)+'</p>'+evShots(v.images)+srcList(v.sources)+(v.correction?'<div class="corr"><p><b>更正（'+esc(String(v.correction.date||"").slice(0,10))+'）：</b>'+esc(v.correction.text)+'</p>'+srcList(v.correction.sources)+'</div>':"")+(v.retracted?'<div class="corr"><p><b>撤回原因：</b>'+esc(v.retracted.reason||"")+'</p>'+srcList(v.retracted.sources)+'</div>':"")+'</div></div>';}
 function row(e,why){const w=worst(e),st=ST[w]||ST.report;const sub=[e.category,...(e.tags||[]),...partiesOf(e)].filter(Boolean).join("・");
   return '<button type="button" class="row-btn res" data-detail="'+esc(e.id)+'"><span class="tile t-'+w+'" aria-hidden="true">'+esc(String(e.name||"?").trim().charAt(0))+'</span><span class="rt"><b>'+esc(e.name)+'</b><small>'+esc(sub)+'</small>'+(why?'<small class="why">'+esc(why)+'</small>':'')+'</span><span class="st '+st[1]+'">'+esc(st[0])+'</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>';}
 function card(e,why){
@@ -595,7 +584,7 @@ function pump(){const box=$("#results");const old=box.querySelector(".sentinel")
 function renderResults(){drawRail();
   if(curView==="detail"&&dId)renderDetail(dId);
   const q=$("#q").value.trim(),r=search(q),box=$("#results");
-  if(!entries.length){box.innerHTML='<p class="skeleton">'+(db?"資料庫目前沒有紀錄，可到「新增」加入第一筆。":"目前無法連上資料庫，請確認已登入後重新開啟。")+'</p>';return;}
+  if(!entries.length){box.innerHTML='<p class="skeleton">'+(db?"讀不到資料，請確認網路後重新整理。":"資料載入中…")+'</p>';return;}
   RQ=[];RN=0;
   if(q){const all=r.direct.length+r.brand.length+r.related.length+r.text.length;
     RQ.push(all?'<p class="verdict">「'+esc(q)+'」有 <span class="num" style="color:var(--red)">'+all+'</span> 筆相關紀錄</p>':'<p class="verdict clear">「'+esc(q)+'」目前沒有收錄紀錄</p><p class="hint" style="white-space:normal;flex-wrap:wrap">沒有收錄不代表沒有問題。若你有新聞或官方來源，可以<button type="button" data-fix="'+esc(q)+'">新增一筆</button>。</p>');}
@@ -609,6 +598,7 @@ function renderResults(){drawRail();
 $("#qf").addEventListener("submit",e=>{e.preventDefault();if(!$("#q").value.trim()){shake($("#qf"));return;}renderResults();});
 $("#q").addEventListener("input",()=>{clearTimeout(window.__t);window.__t=setTimeout(renderResults,150);});
 document.addEventListener("click",e=>{
+  const sh=e.target.closest(".shot");if(sh){const im=document.createElement("img");im.src=sh.querySelector("img").src;im.alt="截圖";im.style.cssText="display:block;width:100%;height:auto;border-radius:8px";openSheet("截圖",im);return;}
   if(e.target.closest(".sentinel")){pump();return;}
   const dt=e.target.closest("[data-detail]");if(dt){openDetail(dt.dataset.detail);return;}
   const g=e.target.closest("[data-go]");if(g){go(g.dataset.go);return;}
@@ -805,7 +795,7 @@ async function addShots(files){
       const txt=String(data.text||"").replace(/([一-鿿])\s+(?=[一-鿿])/g,"$1").replace(/\n{3,}/g,"\n\n").trim();
       const ta=$("#in-url");ta.value=(ta.value.trim()?ta.value.trim()+"\n\n":"")+"【截圖"+(shots.length)+"文字】\n"+(txt||"（沒有辨識到文字）");
     }
-    if(aiKey()){shots.forEach(u=>URL.revokeObjectURL(u));shots=[];drawShots();const out=[];if(aiDone.length)out.push("已建檔（存在這台裝置，待查證）："+[...new Set(aiDone)].join("、"));if(aiSkip)out.push(aiSkip+" 張讀不到可收錄的事件");if(aiErr)out.push("AI 失敗："+aiErr);ocrMsg(out.join("；")||"沒有可收錄的內容");if(aiDone.length){toast("AI 已建檔 "+aiDone.length+" 筆");await window.__refresh();}return;}
+    if(aiKey()){shots.forEach(u=>URL.revokeObjectURL(u));shots=[];shotFiles=[];drawShots();const out=[];if(aiDone.length)out.push("已建檔（存在這台裝置，待查證）："+[...new Set(aiDone)].join("、"));if(aiSkip)out.push(aiSkip+" 張讀不到可收錄的事件");if(aiErr)out.push("AI 失敗："+aiErr);ocrMsg(out.join("；")||"沒有可收錄的內容");if(aiDone.length){toast("AI 已建檔 "+aiDone.length+" 筆");await window.__refresh();}return;}
     ocrMsg("辨識完成，文字已填入上方。確認後按「上傳並整理」。");toast("截圖文字已辨識");
   }catch(err){ocrMsg("辨識失敗："+(err&&err.message||"未知錯誤")+"。可以改用 Claude 版讓 AI 讀圖，或手動輸入。");shake(btn);}
   finally{btn.classList.remove("busy");}
@@ -879,7 +869,7 @@ const getPending=()=>{try{return JSON.parse(localStorage.getItem(PENDKEY)||"[]")
 function mergeInbox(list,items){for(const it of items){if(!it||it.stage==="rejected")continue;const n=norm(it.name);
   let e=list.find(x=>norm(x.name)===n||(x.aliases||[]).some(a=>norm(a)===n));const ev=Object.assign({},it.event,{inbox:it.id});
   if(e){if(!(e.events||[]).some(v=>v.inbox===it.id)){e.events=[...(e.events||[]),ev];e.tags=[...new Set([...(e.tags||[]),ev.tag])];if(String(it.created)>String(e.updated||""))e.updated=it.created;}}
-  else{e={id:"ib-"+it.id,name:it.name,aliases:it.aliases||[],category:it.category||"其他",tags:[ev.tag],related:it.related||[],summary:it.summary||"",origin:"inbox",updated:it.created,events:[ev]};list.push(e);}
+  else{e={id:"ib-"+it.id,name:it.name,aliases:it.aliases||[],category:it.category||"其他",tags:[ev.tag],related:it.related||[],summary:it.summary||"",origin:it.origin==="weekly"?"auto":"inbox",updated:it.created,events:[ev]};list.push(e);}
   if(Array.isArray(it.holdings)&&it.holdings.length){BRANDS_X[e.id]=[...(BRANDS_X[e.id]||[]),...it.holdings];brandsMerge();}}}
 $("#in-up").addEventListener("click",async()=>{
   const raw=$("#in-url").value.trim(),name=$("#a-name").value.trim(),btn=$("#in-up");

@@ -45,7 +45,9 @@ jobs:
           git add -A site/data
           if git diff --cached --quiet; then echo "changed=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           git commit -m "每日自動更新（Gemini）"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          ok=0
+          for i in 1 2 3; do if git pull --rebase -q && git push -q; then ok=1; break; fi; git rebase --abort 2>/dev/null || true; sleep 5; done
+          if [ $ok -eq 0 ]; then echo "::error::推送失敗，這次的資料沒有存回 repo"; exit 1; fi
           echo "changed=1" >> "$GITHUB_OUTPUT"
       - if: steps.commit.outputs.changed == '1'
         uses: peaceiris/actions-gh-pages@v4
