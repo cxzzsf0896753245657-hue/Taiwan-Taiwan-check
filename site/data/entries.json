@@ -11036,18 +11036,6 @@
   "events": [
    {
     "case": "基隆市議員選舉賄選案",
-    "correction": {
-     "date": "2026-12-22",
-     "sources": [
-      {
-       "kind": "news",
-       "pub": "中國時報",
-       "t": "代夫出征選基隆市議員涉賄！張秉鈞父子、李昀靜均遭起訴",
-       "url": "https://www.chinatimes.com/realtimenews/20261207003402-260402"
-      }
-     ],
-     "text": "原文「偵結」為錯字，應為「偵結」；其餘內容不變。"
-    },
     "date": "2026-12-07",
     "party": "無黨籍",
     "sources": [
