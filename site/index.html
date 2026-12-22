@@ -439,7 +439,7 @@ html.web .ptr{display:none}
       <label>對象名稱（選填）<input id="a-name" placeholder="例：某公司、某人"></label>
       <textarea id="in-url" aria-label="新聞網址、內文或截圖文字" placeholder="貼上新聞／公告網址或內文；也可以上傳截圖，手機會自動辨識圖中文字填進這裡"></textarea>
       <div class="thumbs" id="thumbs"></div>
-      <div class="btns"><label class="btn alt" for="in-shot">上傳截圖</label><input type="file" id="in-shot" accept="image/*" multiple hidden><button type="button" class="btn" id="in-up">上傳並整理</button><button type="button" id="in-local" hidden></button><button type="button" id="in-go" hidden></button></div>
+      <div class="btns"><label class="btn alt" for="in-shot">上傳截圖</label><input type="file" id="in-shot" accept="image/*" multiple hidden><button type="button" class="btn" id="in-up">上傳並整理</button><button type="button" id="in-local" hidden></button></div>
       <p id="ocr-msg" class="meta" aria-live="polite"></p>
       <p id="in-msg" class="meta" aria-live="polite"></p>
       <p class="meta">可以貼網址、文字或上傳截圖（可多張）。上傳後先用關鍵字自動分類，約 1～2 分鐘後所有裝置都看得到；設定 Gemini 金鑰後，GitHub 會再自動查證、整理並修正分類，修改前的版本會保留。截圖與全文會加密上傳，整理完就刪除，其他人只看得到整理後的結果。</p>
@@ -456,7 +456,7 @@ html.web .ptr{display:none}
     <h2>網站與 APP</h2>
     <p>網站：<a href="https://cxzzsf0896753245657-hue.github.io/Taiwan-Taiwan-check/">GitHub Pages</a>；Android APP 從 <a href="https://github.com/cxzzsf0896753245657-hue/Taiwan-Taiwan-check/releases/latest">GitHub Releases</a> 下載一次即可，APP 直接讀取線上網站，內容與功能更新都會自動套用，不需要重新安裝。iPhone 可用 Safari 開啟網站後「加入主畫面」。資料與原始碼：<a href="https://github.com/cxzzsf0896753245657-hue/Taiwan-Taiwan-check">GitHub</a>。</p>
     <h2>自動更新</h2>
-    <p>每天自動從主流媒體新聞找食藥署公告、檢調起訴、法院判決、性騷擾與性別歧視裁罰等新事件，並追蹤既有案件進度；自動找到的事件會標示來源強度，只有一家媒體報導的標「待查證」。每週另有一次完整搜尋補漏。APP 上傳的網址與截圖約 1～2 分鐘內整理，沒處理完的每 6 小時再試一次。最上方會顯示上次自動更新時間。</p>
+    <p>每天自動從主流媒體新聞找食藥署公告、檢調起訴、法院判決、性騷擾與性別歧視裁罰等新事件，並追蹤既有案件進度；自動找到的事件會標示來源強度，只有一家媒體報導的標「待查證」；每週整理一次，來源足夠的轉為正式紀錄，30 天仍無第二來源的不再顯示。每週另有一次完整搜尋補漏。APP 上傳的網址與截圖約 1～2 分鐘內整理，沒處理完的每 6 小時再試一次。最上方會顯示上次自動更新時間。</p>
     <h2>私人資料</h2>
     <p>部分案件只供私人查閱，資料以加密檔放在網站上，輸入密語才會解開；密語只存在這台裝置。</p>
     <p id="pv-state" class="meta"></p>
@@ -754,7 +754,7 @@ for(const id of ["s-cam","s-pic"])$("#"+id).addEventListener("change",e=>{const 
 $("#s-codef").addEventListener("submit",e=>{e.preventDefault();if(!$("#s-code").value.trim()){shake($("#s-codef"));return;}handleCode($("#s-code").value);});
 addEventListener("visibilitychange",()=>{if(document.hidden)stopLive();});
 
-/* GitHub version: reports become issues; history comes from data/history.json */
+/* history comes from data/history.json */
 const REPO="cxzzsf0896753245657-hue/Taiwan-Taiwan-check";
 let history=null,corr=null;
 async function loadHistory(){if(history)return history;try{const r=await fetch("data/history.json",{cache:"no-cache"});history=r.ok?await r.json():[];}catch(_){history=[];}return history;}
@@ -901,18 +901,6 @@ $("#in-up").addEventListener("click",async()=>{
   finally{btn.disabled=false;}
 });
 
-$("#in-go").addEventListener("click",()=>{
-  const raw=$("#in-url").value.trim(),name=$("#a-name").value.trim();
-  const urls=[...new Set(raw.match(/https:\/\/[^\s"'<>，。]+/g)||[])];
-  if(!raw){$("#in-msg").textContent="請貼上網址、內文或上傳截圖。";shake($("#in-url"));return;}
-  const kind=corr?"更正":"新增";
-  const title="【"+kind+"】"+(name||urls[0]||"回報");
-  const body=["type: "+(corr?"correction":"url"),corr?"entryId: "+corr.id:"","name: "+name,"","urls:",...urls.map(u=>"- "+u),"","note:",raw.replace(/https:\/\/[^\s"'<>，。]+/g,"").trim().slice(0,3000)].filter(x=>x!=="").join("\n");
-  const href="https://github.com/"+REPO+"/issues/new?labels=report&title="+encodeURIComponent(title)+"&body="+encodeURIComponent(body);
-  window.open(href,"_blank","noopener");
-  $("#in-msg").textContent="已開啟 GitHub Issue，送出後排程會自動處理。若沒有跳出新頁，請允許彈出視窗。";
-  const a=document.createElement("a");a.href=href;a.target="_blank";a.rel="noopener";a.textContent="　手動開啟";$("#in-msg").append(a);
-});
 
 /* data */
 function drawMeta(){const m=$("#meta");const last=meta&&meta.lastAuto?String(meta.lastAuto).slice(0,10):"";m.innerHTML="";m.append((entries.length?"收錄 "+entries.length+" 個對象":"")+(last?"　更新："+last:""));const a=document.createElement("a");a.href="https://github.com/"+REPO+"/releases/latest/download/bilei.apk";a.textContent="　下載 Android APP";a.style.fontWeight="700";if(!/Android/i.test(navigator.userAgent)||window.Capacitor)a.hidden=!/Android/i.test(navigator.userAgent)||!!window.Capacitor;m.append(a);}
