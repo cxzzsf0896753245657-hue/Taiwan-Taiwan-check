@@ -1,186 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T03:56:02Z",
-   "model": "gemini-3.8-flash",
-   "topics": [
-    {
-     "id": "food-recall",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "food-poison",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "kmt",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "dpp",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "tpp",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "indep",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "china",
-     "found": 2,
-     "accepted": 2
-    },
-    {
-     "id": "cyber",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "fraud",
-     "found": 2,
-     "accepted": 1
-    },
-    {
-     "id": "harass",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "sexcrime",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "gender",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "corp",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "celeb",
-     "found": 0,
-     "accepted": 0
-    }
-   ],
-   "accepted": [
-    {
-     "name": "王宥升",
-     "tag": "犯罪/司法",
-     "status": "guilty",
-     "verified": true
-    },
-    {
-     "name": "夏復翔",
-     "tag": "涉中",
-     "status": "guilty",
-     "verified": true
-    },
-    {
-     "name": "張茂鈺",
-     "tag": "涉中",
-     "status": "invest",
-     "verified": false
-    },
-    {
-     "name": "陳冠良",
-     "tag": "貪污",
-     "status": "trial",
-     "verified": false
-    },
-    {
-     "name": "李南慶",
-     "tag": "詐騙",
-     "status": "trial",
-     "verified": true
-    },
-    {
-     "name": "李梓澫",
-     "tag": "犯罪/司法",
-     "status": "trial",
-     "verified": false
-    }
-   ],
-   "rejected": [
-    {
-     "topic": "國民黨籍民意代表與政治人物",
-     "name": "忠仁‧達祿斯",
-     "reason": "來源網址讀不到或沒提到對象"
-    },
-    {
-     "topic": "民進黨籍民意代表與政治人物",
-     "name": "陳歐珀",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "無黨籍與其他政黨",
-     "name": "忠仁‧達祿斯",
-     "reason": "來源網址讀不到或沒提到對象"
-    },
-    {
-     "topic": "詐騙列管",
-     "name": "杜秉澄",
-     "reason": "重複（已有相同來源或事件）"
-    }
-   ],
-   "tracked": [
-    {
-     "name": "樂菲時尚診所",
-     "accepted": 0
-    },
-    {
-     "name": "創意私房論壇",
-     "accepted": 0
-    },
-    {
-     "name": "高群荐",
-     "accepted": 0
-    },
-    {
-     "name": "謝春敏",
-     "accepted": 0
-    },
-    {
-     "name": "謝龍介",
-     "accepted": 0
-    },
-    {
-     "name": "王鴻薇",
-     "accepted": 0
-    },
-    {
-     "name": "陳玉珍",
-     "accepted": 0
-    },
-    {
-     "name": "廖偉翔",
-     "accepted": 0
-    },
-    {
-     "name": "邱鎮軍",
-     "accepted": 0
-    },
-    {
-     "name": "黃健豪",
-     "accepted": 0
-    }
-   ],
-   "mode": "news",
-   "holdings": []
-  },
-  {
    "at": "2026-12-12T03:47:27Z",
    "model": "gemini-3.8-flash",
    "topics": [
@@ -2213,6 +2033,200 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-22T17:43:49Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 3,
+     "accepted": 1
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china-trip",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 5,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 1,
+     "accepted": 1
+    }
+   ],
+   "accepted": [
+    {
+     "name": "涮乃葉竹北遠百店",
+     "tag": "食安",
+     "status": "admin",
+     "verified": true
+    },
+    {
+     "name": "黃俊哲",
+     "tag": "貪污",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "國巨",
+     "tag": "資安",
+     "status": "report",
+     "verified": true
+    },
+    {
+     "name": "包效禹",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "楊博儒",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "食安下架回收",
+     "name": "東和蔬果行",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "食安下架回收",
+     "name": "黑美林",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "性騷擾申訴成立與判決",
+     "name": "廖志杰",
+     "reason": "性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "立德電子",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "薛佳慧",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "吳敏娟",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "包忠詒",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "譚俊明",
+     "accepted": 0
+    },
+    {
+     "name": "葉秀宜",
+     "accepted": 0
+    },
+    {
+     "name": "董家瑋",
+     "accepted": 0
+    },
+    {
+     "name": "李昀靜",
+     "accepted": 0
+    },
+    {
+     "name": "SHOPLINE（商線科技）",
+     "accepted": 0
+    },
+    {
+     "name": "汪志冰",
+     "accepted": 0
+    },
+    {
+     "name": "威加公司",
+     "accepted": 0
+    },
+    {
+     "name": "忠仁·達祿斯",
+     "accepted": 0
+    },
+    {
+     "name": "台灣人壽",
+     "accepted": 0
+    },
+    {
+     "name": "杜秉澄",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -2322,6 +2336,16 @@
   "李瑞章": "2026-12-19T15:37:16Z",
   "王國信": "2026-12-19T15:37:16Z",
   "鄭文芳": "2026-12-19T15:37:16Z",
-  "蔡明宏": "2026-12-19T15:37:16Z"
+  "蔡明宏": "2026-12-19T15:37:16Z",
+  "譚俊明": "2026-12-22T17:43:49Z",
+  "葉秀宜": "2026-12-22T17:43:49Z",
+  "董家瑋": "2026-12-22T17:43:49Z",
+  "李昀靜": "2026-12-22T17:43:49Z",
+  "SHOPLINE（商線科技）": "2026-12-22T17:43:49Z",
+  "汪志冰": "2026-12-22T17:43:49Z",
+  "威加公司": "2026-12-22T17:43:49Z",
+  "忠仁·達祿斯": "2026-12-22T17:43:49Z",
+  "台灣人壽": "2026-12-22T17:43:49Z",
+  "杜秉澄": "2026-12-22T17:43:49Z"
  }
 }
