@@ -31,21 +31,9 @@ APP 是一個很薄的外殼，打開後直接載入上面的網站。資料或�
 
 在網站「新增紀錄」貼上新聞網址，或直接[開一則 Issue](https://github.com/cxzzsf0896753245657-hue/Taiwan-Taiwan-check/issues/new?template=report.md)。排程會讀取網址、查證後自動建檔或更正。
 
-## （選用）固定 APK 簽章
+## APK 簽章
 
-目前 APK 用 debug 簽章打包，日常使用沒有影響。若之後想讓新版 APK 能直接覆蓋安裝舊版，請在 repo 的 Settings → Secrets and variables → Actions 新增：
-
-- `ANDROID_KEYSTORE_B64`：keystore 檔的 base64 內容（別名需為 `bilei`）
-- `ANDROID_KEYSTORE_PASSWORD`：keystore 與金鑰密碼
-
-產生方式：
-
-```bash
-keytool -genkeypair -keystore bilei.jks -alias bilei -keyalg RSA -keysize 2048 -validity 36500
-base64 -w0 bilei.jks   # 複製輸出貼到 ANDROID_KEYSTORE_B64
-```
-
-設定後，下一次 APK 會改用這把金鑰簽章；請把 bilei.jks 自行妥善保存，不要上傳到 repo。
+APK 固定用 `app/bilei.jks` 簽章（別名 `bilei`，金鑰本身以密碼保護），密碼放在 repo 的 secret `ANDROID_KEYSTORE_PASSWORD`。簽章固定，新版 APK 才能直接覆蓋安裝舊版。沒有這個 secret 時打包會停止，不會產出無法覆蓋安裝的版本。詳見 `app/SIGNING.md`。
 
 本站為資訊整理，非法律意見。
 
@@ -70,7 +58,7 @@ base64 -w0 bilei.jks   # 複製輸出貼到 ANDROID_KEYSTORE_B64
 1. APP「新增」可以貼網址、文字或上傳截圖，按「上傳並整理」。原始資料（含截圖）用私人資料密語加密後存到 `inbox/*.enc`，另存一份關鍵字初判草稿 `inbox/*.json`（不含截圖）。
 2. `.github/workflows/inbox.yml` 會自動執行 `tools/process_inbox.py`：
    - 第一階段（免費、免金鑰）：讀連結標題摘要，依 `site/data/rules.json` 分類，寫進 `site/data/inbox.json`，所有裝置重新整理就看得到（標示待查證）。
-   - 第二階段（設定 `GEMINI_API_KEY` 後）：解密原始資料，交給 Gemini 免費額度看圖、讀連結並用 Google 搜尋查證，覆蓋初判；修改前版本存在 `site/data/inbox_history.json`；完成後刪除 `inbox/` 的原始檔。
+   - 第二階段（設定 `GEMINI_API_KEY` 後）：解密原始資料，交給 Gemini 看圖、讀連結並查證（免費方案沒有 Google 搜尋時只讀附上的資料），覆蓋初判；修改前版本存在 `site/data/inbox_history.json`；完成後刪除 `inbox/` 的原始檔。
 3. 需要的 GitHub Secrets（Settings → Secrets and variables → Actions）：`BILEI_PASSPHRASE`（私人資料密語）、`GEMINI_API_KEY`（之後補上即可，沒有時只做第一階段）。可選的 Variable：`GEMINI_MODEL`（不填會自動選目前可用的最新 Gemini Flash 模型）。
 
 ## 每日自動更新（Gemini，免費）
@@ -79,10 +67,12 @@ base64 -w0 bilei.jks   # 複製輸出貼到 ANDROID_KEYSTORE_B64
 
 - **給 Gemini 的完整規格**在 `tools/weekly_prompt.md`（收錄標準、欄位格式、所有列舉值的定義、status 怎麼選、寫作規則、正反範例）。要調整收錄標準直接改這個檔。
 - **搜尋主題**在 `tools/weekly_topics.json`（食安、各黨民意代表、涉中、赴中出席活動、資安、詐騙、性騷擾、性犯罪、性別歧視、企業刑案、藝人），可自行增減。
-- **每日流程**：每個主題搜尋近 3 天新事件；另外輪流追蹤 10 件「起訴／審理中／有罪未確定／調查中」的既有案件有沒有新進度。
+- **怎麼找新聞**：Gemini 免費方案（Gemini 3 以後）不提供 Google 搜尋，程式會自動改用「新聞模式」：先抓中央社、自由、公視 RSS 與 Bing 新聞的全文，Gemini 只讀這些文章判斷。若替金鑰綁定付款方式，程式偵測到搜尋可用就自動改回 Gemini 自己搜尋。
+- **每日流程**：每個主題找近 3 天新事件；另外輪流追蹤 10 件「起訴／審理中／有罪未確定／調查中」的既有案件有沒有新進度。
 - **程式把關**（不信任 AI 的回答）：欄位與列舉值必須合法、日期不能在未來；每個來源網址都會實際打開，讀不到或頁面沒提到對象就丟棄；與既有資料來源相同或同日同案同狀態的視為重複；性犯罪／性騷擾沒有官方文件或兩家媒體者不收；`final` 沒有官方或法院來源時降為 `guilty`。
 - **寫入方式**：結果寫進 `site/data/inbox.json`（stage `ai`，origin `weekly`），APP 與網站會合併顯示；沒有官方文件、也不到兩家媒體的標示「待查證」。不會修改 `entries.json`，原始資料不會被 AI 改動。被丟棄的候選與原因記在 `site/data/weekly_log.json`（保留最近 12 次）。
-- 環境變數可調：`WEEKLY_DAYS`（搜尋天數，預設 10）、`WEEKLY_TRACK`（每次追蹤件數，預設 10）、`GEMINI_MODEL`。
+- 環境變數可調：`WEEKLY_DAYS`（搜尋天數，預設 10，workflow 設 3）、`WEEKLY_TRACK`（每次追蹤件數，預設 10）、`WEEKLY_SLEEP`（每次呼叫間隔秒數，預設 13）、`GEMINI_MODEL`（不填自動選）。
+- 每個主題做完就存檔；超過 100 分鐘會停止並保留已完成的部分。
 
 
 ## 資料規格（唯一來源：`site/data/schema.json`）

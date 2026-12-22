@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  weekly:
+  daily:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -28,7 +28,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           WEEKLY_DAYS: "3"   # 每天跑，只看最近 3 天（重疊一點避免漏掉）
-        run: timeout 100m python3 tools/weekly_update.py || echo "time limit reached; saving what was done"
+        # 超過 100 分鐘就停（已完成的主題都存檔了）；其他錯誤照常讓這一步失敗，才看得到問題
+        run: |
+          set +e
+          timeout 100m python3 tools/weekly_update.py
+          code=$?
+          if [ $code -eq 124 ]; then echo "::warning::超過 100 分鐘，已完成的部分照常存檔"; exit 0; fi
+          exit $code
       - name: 依規格檢查資料（site/data/schema.json）
         run: python3 tools/check_schema.py
       - name: 存回 repo

@@ -1,17 +1,23 @@
-"""每週自動更新（Gemini 免費額度 + Google 搜尋）。
+"""每日自動更新（Gemini 免費額度）。
 
 流程：
- 1. 依 tools/weekly_topics.json 的每個主題，請 Gemini 搜尋最近 N 天的新事件。
- 2. 追蹤既有「起訴／審理中／有罪未確定／調查中」案件的最新進度（每週輪流檢查一批）。
+ 1. 依 tools/weekly_topics.json 的每個主題找最近 N 天的新事件：
+    - 有 Google 搜尋（付費方案）：Gemini 自己搜尋。
+    - 免費方案（Gemini 3 以後不提供搜尋）：程式自動改用「新聞模式」，先抓主流媒體 RSS 與 Bing 新聞全文，
+      Gemini 只讀這些文章判斷。第一次呼叫被拒（429）就自動切換，不用設定。
+ 2. 追蹤既有「起訴／審理中／有罪未確定／調查中」案件的最新進度（每天輪流檢查一批）。
  3. 程式逐筆檢查 Gemini 的回答（欄位、列舉值、日期、字數），並實際打開每個來源網址，
     確認網址讀得到、頁面有提到對象，才採用。查不到來源的一律丟棄，並寫進 weekly_log.json。
- 4. 採用的事件寫進 site/data/inbox.json（stage "ai"、origin "weekly"），APP 會合併顯示；
-    來源不夠強（沒有官方文件、也不到兩家媒體）的標示為「待查證」。
+ 4. 採用的事件寫進 site/data/inbox.json（stage "ai"、origin "weekly"），網站會合併顯示；
+    來源不夠強（沒有官方文件、也不到兩家媒體）的標示為「待查證」。每個主題做完就存檔。
     不會修改 entries.json，所以原始資料不會被 AI 改壞。
+模型：自動挑目前可用的最新 Gemini Flash；額度用完或忙線會換下一個模型。
 指令：本檔案讀取 tools/weekly_prompt.md 作為完整指令，可直接在 GitHub 網頁上編輯。
 規格：欄位、列舉值、名下事業（holdings）格式都由 site/data/schema.json 決定（經 tools/spec.py），改規格不用改程式。
-名下事業：新事件附帶的 holdings 寫進 inbox；另每週輪流替既有公司補名下事業，寫進 site/data/brands_auto.json（不動人工整理的 brands.json）。
-環境變數：GEMINI_API_KEY（必要）、GEMINI_MODEL、WEEKLY_DAYS（預設 10）、WEEKLY_TRACK（預設 10）、WEEKLY_HOLD（預設 6）、WEEKLY_DRY=1（只印不寫）。
+名下事業：新事件附帶的 holdings 寫進 inbox；有搜尋功能時另輪流替既有公司補名下事業，寫進 site/data/brands_auto.json
+  （新聞模式沒有搜尋，這段會略過）。
+環境變數：GEMINI_API_KEY（必要）、GEMINI_MODEL、WEEKLY_DAYS（預設 10，workflow 設 3）、WEEKLY_TRACK（預設 10）、
+  WEEKLY_HOLD（預設 6）、WEEKLY_SLEEP（預設 13 秒）、WEEKLY_DRY=1（只印不寫）。
 """
 import datetime, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 

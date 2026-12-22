@@ -6,10 +6,10 @@ inbox/<id>.enc   加密的原始資料（截圖、全文、連結），只有 BI
 第一階段（免費、免金鑰）：讀取草稿與連結頁面的標題／摘要，用 site/data/rules.json 分類，
   寫進 site/data/inbox.json，標示「待查證」。所有裝置重新整理後就看得到。
 第二階段（有 GEMINI_API_KEY 與 BILEI_PASSPHRASE 時）：解密原始資料，交給 Gemini 免費額度
-  看圖、讀連結並用 Google 搜尋查證，覆蓋初步判斷；修改前的版本保留在 site/data/inbox_history.json。
+  看圖、讀連結並查證（免費方案沒有 Google 搜尋時只讀附上的資料），覆蓋初步判斷；修改前的版本保留在 site/data/inbox_history.json。
   完成後刪除 inbox/ 裡的原始檔（截圖不會留在網站上）。
 """
-import base64, datetime, glob, html, json, os, re, sys, urllib.parse, urllib.request
+import base64, datetime, glob, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'site', 'data')
@@ -125,7 +125,7 @@ def stage1(items, done_ids):
 
 
 PROMPT = """你是台灣事實查核整理員。使用者上傳了一則可能需要「避雷」的資料（截圖、文字或連結）。
-請先看懂內容，再用 Google 搜尋查證：找出原始新聞、政府公告或判決，確認事件是否屬實、目前審級或處分狀態。
+請先看懂內容，再查證（有搜尋工具就用 Google 搜尋；沒有就只根據附上的連結內文、文字與截圖判斷，不可憑記憶）：找出原始新聞、政府公告或判決，確認事件是否屬實、目前審級或處分狀態。
 只能寫有來源支持的事實，不要推測。
 只輸出一個 JSON 物件，不要任何其他文字：
 {"ok": true/false（是否為可收錄的具體事件：食安、涉中、貪污、犯罪司法、性犯罪、性騷擾、性別歧視、資安、詐騙等）,
@@ -149,12 +149,24 @@ def decrypt(path, passphrase):
     return json.loads(AESGCM(key).decrypt(b(j['iv']), b(j['ct']), None))
 
 
+GROUNDING = {'on': True}
+
+
 def gemini(parts, key, model):
     url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(key)}'
-    body = {'contents': [{'role': 'user', 'parts': parts}], 'tools': [{'google_search': {}}],
-            'generationConfig': {'temperature': 0.2}}
+    body = {'contents': [{'role': 'user', 'parts': parts}], 'generationConfig': {'temperature': 0.2}}
+    if GROUNDING['on']:
+        body['tools'] = [{'google_search': {}}]
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'content-type': 'application/json'})
-    r = json.loads(urllib.request.urlopen(req, timeout=120).read())
+    try:
+        r = json.loads(urllib.request.urlopen(req, timeout=120).read())
+    except urllib.error.HTTPError as e:
+        if e.code == 429 and GROUNDING['on']:
+            # 免費方案的 Gemini 3 以後不提供 Google 搜尋：改成只讀使用者附的連結、文字與截圖
+            print('Google 搜尋需要付費方案，改用不搜尋模式')
+            GROUNDING['on'] = False
+            return gemini(parts, key, model)
+        raise
     cand = (r.get('candidates') or [{}])[0]
     txt = ''.join(p.get('text', '') for p in (cand.get('content') or {}).get('parts', []))
     m = re.search(r'\{[\s\S]*\}', txt)
@@ -236,9 +248,10 @@ def main():
     history = load('inbox_history.json', [])
     a = stage1(items, {i['id'] for i in items})
     b = stage2(items, history)
-    state.update({'items': items, 'updated': NOW})
-    save('inbox.json', state)
-    save('inbox_history.json', history)
+    if a or b:   # 沒有新東西就不寫檔，避免每 6 小時產生空 commit 並重新部署網站
+        state.update({'items': items, 'updated': NOW})
+        save('inbox.json', state)
+        save('inbox_history.json', history)
     print(f'drafts added: {a}, AI processed: {b}, total: {len(items)}')
 
 

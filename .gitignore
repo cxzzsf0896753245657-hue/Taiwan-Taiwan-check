@@ -1,5 +1,6 @@
 app/node_modules/
 app/android/
 *.jks
+!app/bilei.jks
 *.keystore
 __pycache__/

@@ -46,13 +46,12 @@ jobs:
       - name: 打包 APK
         working-directory: app/android
         env:
-          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
           KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           chmod +x gradlew
           # 固定簽章：repo 內的 app/bilei.jks（以密碼保護），密碼放在 secret ANDROID_KEYSTORE_PASSWORD。
           # 簽章固定，之後的新版才能直接覆蓋安裝。
-          if [ -n "$KEYSTORE_B64" ]; then echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/bilei.jks"; else cp "$GITHUB_WORKSPACE/app/bilei.jks" "$RUNNER_TEMP/bilei.jks"; fi
+          cp "$GITHUB_WORKSPACE/app/bilei.jks" "$RUNNER_TEMP/bilei.jks"
           if [ -n "$KEYSTORE_PASSWORD" ]; then
             ./gradlew assembleRelease --no-daemon \
               -Pandroid.injected.signing.store.file="$RUNNER_TEMP/bilei.jks" \

@@ -465,7 +465,7 @@ html.web .ptr{display:none}
     <h2>網站與 APP</h2>
     <p>網站：<a href="https://cxzzsf0896753245657-hue.github.io/Taiwan-Taiwan-check/">GitHub Pages</a>；Android APP 從 <a href="https://github.com/cxzzsf0896753245657-hue/Taiwan-Taiwan-check/releases/latest">GitHub Releases</a> 下載一次即可，APP 直接讀取線上網站，內容與功能更新都會自動套用，不需要重新安裝。iPhone 可用 Safari 開啟網站後「加入主畫面」。資料與原始碼：<a href="https://github.com/cxzzsf0896753245657-hue/Taiwan-Taiwan-check">GitHub</a>。</p>
     <h2>自動更新</h2>
-    <p>每週由排程任務搜尋食藥署公告、檢調起訴、法院判決、性騷擾與性別歧視裁罰等新事件，更新既有案件進度並新增對象；使用者送出的網址、截圖與更正每 6 小時自動處理一次。最上方會顯示上次自動更新時間。</p>
+    <p>每天自動從主流媒體新聞找食藥署公告、檢調起訴、法院判決、性騷擾與性別歧視裁罰等新事件，並追蹤既有案件進度；自動找到的事件會標示來源強度，只有一家媒體報導的標「待查證」。每週另有一次完整搜尋補漏。APP 上傳的網址與截圖每 6 小時自動整理一次。最上方會顯示上次自動更新時間。</p>
     <h2>私人資料</h2>
     <p>部分案件只供私人查閱，資料以加密檔放在網站上，輸入密語才會解開；密語只存在這台裝置。</p>
     <p id="pv-state" class="meta"></p>
@@ -498,7 +498,7 @@ const norm=s=>String(s||"").toLowerCase().replace(/臺/g,"台").replace(/[\s·�
 const safeUrl=u=>/^https:\/\//.test(String(u||""))?String(u):"";
 let EXT=[],PRIV=[],dbEntries=[],dbLoaded=false,dataVer=0,listVer=-1;const mergeE=()=>{const ids=new Set(dbEntries.map(e=>e.id));entries=dbEntries.concat(EXT.filter(e=>!ids.has(e.id)),PRIV.filter(e=>!ids.has(e.id)));dataVer++;};
 let BRANDS={},BRANDS_BASE={},BRANDS_X={};
-/* 名下事業 = brands.json（人工整理）＋ brands_auto.json（每週自動補）＋ 收件匣事件附帶的 holdings；同名只留第一筆 */
+/* 名下事業 = brands.json（人工整理）＋ brands_auto.json（每日自動補）＋ 收件匣事件附帶的 holdings；同名只留第一筆 */
 function brandsMerge(){const out={};const add=(id,list,auto)=>{if(!Array.isArray(list))return;const cur=out[id]||(out[id]=[]);const seen=new Set(cur.map(b=>norm(b.name)));for(const b of list){if(!b||!b.name||seen.has(norm(b.name)))continue;seen.add(norm(b.name));cur.push(auto&&!b.auto?Object.assign({},b,{auto:true}):b);}};
   for(const k in BRANDS_BASE)add(k,BRANDS_BASE[k],false);for(const k in BRANDS_X)add(k,BRANDS_X[k],true);BRANDS=out;}
 fetchJSON("data/brands_auto.json").then(b=>{if(b&&typeof b==="object"&&!Array.isArray(b))for(const k in b)BRANDS_X[k]=[...(BRANDS_X[k]||[]),...b[k]];brandsMerge();dataVer++;if(entries.length)renderResults();}).catch(()=>{});

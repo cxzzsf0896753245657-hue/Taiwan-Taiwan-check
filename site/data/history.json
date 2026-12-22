@@ -656,5 +656,206 @@
     "to": "2 筆（新增 2026-11-12 延押）"
    }
   ]
+ },
+ {
+  "entryId": "p-xiecm",
+  "name": "謝春敏",
+  "at": "2026-12-22T02:35:34Z",
+  "reason": "併入外部彙整（ext.json x-3dfcfd9038）的司法紀錄，移除重複的同名卡片",
+  "by": "Claude 整理",
+  "before": {
+   "name": "謝春敏",
+   "category": "民意代表",
+   "aliases": [
+    "鵝鑾里長"
+   ],
+   "related": [
+    "屏東縣恆春鎮鵝鑾里"
+   ],
+   "summary": "屏東縣恆春鎮鵝鑾里里長（2026年參選連任）。對3名男童性騷擾，一審判10月（可上訴）。",
+   "tags": [
+    "性騷擾"
+   ],
+   "origin": "auto",
+   "updated": "2026-11-26T11:00:00Z",
+   "events": [
+    {
+     "date": "2026-09-18",
+     "case": "性騷擾案",
+     "tag": "性騷擾",
+     "status": "guilty",
+     "text": "屏東地院依性騷擾防治法判10月、得易科罰金：2022年至2025年1月間對3名男童13次觸碰，另2名男童未遂；可上訴。〔線索來自 metawilo.com（台灣罪犯圖鑑），內容依所附判決與新聞核對〕",
+     "sources": [
+      {
+       "pub": "自由時報",
+       "t": "屏縣里長摸男童遭判刑10月",
+       "url": "https://news.ltn.com.tw/news/Pingtung/breakingnews/5578531",
+       "kind": "news"
+      },
+      {
+       "pub": "聯合報",
+       "t": "屏東里長觸碰3男童13次 法官判刑10月",
+       "url": "https://udn.com/news/story/7321/9763706",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PTDM%2C115%2C%E7%B0%A1%2C1458%2C20260909%2C1",
+   "https://news.ltn.com.tw/news/society/breakingnews/5578531"
+  ]
+ },
+ {
+  "entryId": "p-xielj",
+  "name": "謝龍介",
+  "at": "2026-12-22T02:35:34Z",
+  "reason": "併入外部彙整（ext.json x-0cbb456e48）的司法紀錄，移除重複的同名卡片",
+  "by": "Claude 整理",
+  "before": {
+   "name": "謝龍介",
+   "category": "民意代表",
+   "aliases": [],
+   "related": [],
+   "tags": [
+    "犯罪/司法"
+   ],
+   "party": "國民黨",
+   "summary": "立法委員。2024至2025年立法院議事衝突，台北地檢署2026年2月依傷害罪等起訴（尚未判決，互有提告）。",
+   "origin": "auto",
+   "updated": "2026-11-27T13:51:08Z",
+   "events": [
+    {
+     "date": "2026-02-12",
+     "case": "立法院肢體衝突傷害案",
+     "tag": "犯罪/司法",
+     "party": "國民黨",
+     "status": "trial",
+     "text": "北檢依傷害罪起訴，指2024年5月17日議場衝突中將民進黨立委邱志偉拽落致傷；案件尚在審理，無罪推定。",
+     "sources": [
+      {
+       "pub": "中央社",
+       "t": "北檢偵結 起訴10名立委",
+       "url": "https://www.cna.com.tw/news/asoc/202602120058.aspx",
+       "kind": "news"
+      },
+      {
+       "pub": "公視新聞",
+       "t": "立委議場內肢體衝突互告 北檢依傷害等罪起訴10人",
+       "url": "https://news.pts.org.tw/article/795174",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://www.storm.mg/article/11102906",
+   "https://udn.com/news/story/7321/9585327",
+   "https://www.setn.com/News.aspx?NewsID=1861489"
+  ]
+ },
+ {
+  "entryId": "p-chenyz",
+  "name": "陳玉珍",
+  "at": "2026-12-22T02:35:34Z",
+  "reason": "併入外部彙整（ext.json x-56b04e26e3）的司法紀錄，移除重複的同名卡片",
+  "by": "Claude 整理",
+  "before": {
+   "name": "陳玉珍",
+   "category": "民意代表",
+   "aliases": [],
+   "related": [],
+   "tags": [
+    "犯罪/司法",
+    "涉中"
+   ],
+   "party": "國民黨",
+   "summary": "立法委員。2024至2025年立法院議事衝突，台北地檢署2026年2月依傷害罪等起訴（尚未判決，互有提告）。",
+   "origin": "auto",
+   "updated": "2026-12-17T12:42:37Z",
+   "events": [
+    {
+     "date": "2026-02-12",
+     "case": "立法院肢體衝突傷害案",
+     "tag": "犯罪/司法",
+     "party": "國民黨",
+     "status": "trial",
+     "text": "北檢依傷害等罪起訴，涉2024年12月6日議場衝突中環抱並摔倒民進黨立委林月琴；案件尚在審理，無罪推定。",
+     "sources": [
+      {
+       "pub": "中央社",
+       "t": "北檢偵結 起訴10名立委",
+       "url": "https://www.cna.com.tw/news/asoc/202602120058.aspx",
+       "kind": "news"
+      },
+      {
+       "pub": "公視新聞",
+       "t": "立委議場內肢體衝突互告 北檢依傷害等罪起訴10人",
+       "url": "https://news.pts.org.tw/article/795174",
+       "kind": "news"
+      }
+     ]
+    },
+    {
+     "date": "2026-06-13",
+     "case": "2026海峽論壇",
+     "tag": "涉中",
+     "status": "report",
+     "text": "立委陳玉珍2026年6月13日赴廈門出席第18屆海峽論壇，會前與王滬寧會面。陸委會今年禁止中央與地方政府人員參加。",
+     "sources": [
+      {
+       "pub": "聯合新聞網",
+       "t": "海峽論壇大會 張榮恭：尊重「一中」現實 兩岸對話協商就有政治基礎",
+       "url": "https://udn.com/news/story/7331/9564320",
+       "kind": "news"
+      },
+      {
+       "pub": "公視新聞網",
+       "t": "國民黨張榮恭率團赴海峽論壇 陸委會批附和中共敘事",
+       "url": "https://news.pts.org.tw/article/812893",
+       "kind": "news"
+      }
+     ],
+     "party": "國民黨"
+    },
+    {
+     "date": "2026-11-30",
+     "case": "2026台企聯換屆會見宋濤",
+     "tag": "涉中",
+     "status": "report",
+     "text": "金門縣長當選人陳玉珍隨國民黨副主席張榮恭赴北京出席全國台企聯換屆活動，11月30日一同與國台辦主任宋濤會面。",
+     "sources": [
+      {
+       "pub": "聯合新聞網",
+       "t": "張榮恭會見宋濤 強調和平興台、兩岸共榮",
+       "url": "https://udn.com/news/story/6656/9911503",
+       "kind": "news"
+      },
+      {
+       "pub": "中時新聞網",
+       "t": "九合一後首團！宋濤會見張榮恭、陳玉珍 握手直接賀「縣長好」",
+       "url": "https://www.chinatimes.com/realtimenews/20261130003752-260409",
+       "kind": "news"
+      }
+     ],
+     "party": "國民黨"
+    }
+   ]
+  },
+  "source": [
+   "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2C100%2C%E5%8F%B0%E4%B8%8A%2C6899%2C20111208",
+   "https://news.ltn.com.tw/news/society/breakingnews/5233063",
+   "https://www.ettoday.net/news/20251103/3061285.htm",
+   "https://news.ltn.com.tw/news/society/breakingnews/5315077",
+   "https://www.nownews.com/news/6777449",
+   "https://www.ettoday.net/news/20260119/3103884.htm",
+   "https://www.storm.mg/article/11102906",
+   "https://news.ltn.com.tw/news/politics/breakingnews/5341348",
+   "https://www.ettoday.net/news/20260212/3117985.htm",
+   "https://tw.news.yahoo.com/%E9%99%B3%E7%8E%89%E7%8F%8D%E9%87%8D%E6%91%94%E6%9E%97%E6%9C%88%E7%90%B4%E9%81%AD%E8%B5%B7%E8%A8%B4-%E6%9E%97-%E6%88%91%E8%A2%AB%E8%B8%B9%E5%88%B0%E5%87%BA%E8%A1%80-%E7%B5%95%E4%B8%8D%E5%92%8C%E8%A7%A3-063314373.html",
+   "https://news.ltn.com.tw/topic/%E6%9E%97%E6%9C%88%E7%90%B4"
+  ]
  }
 ]
