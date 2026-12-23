@@ -1,183 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T03:47:27Z",
-   "model": "gemini-3.8-flash",
-   "topics": [
-    {
-     "id": "food-recall",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "food-poison",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "kmt",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "dpp",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "tpp",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "indep",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "china",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "cyber",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "fraud",
-     "found": 3,
-     "accepted": 1
-    },
-    {
-     "id": "harass",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "sexcrime",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "gender",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "corp",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "celeb",
-     "found": 1,
-     "accepted": 1
-    }
-   ],
-   "accepted": [
-    {
-     "name": "忠仁·達祿斯",
-     "tag": "犯罪/司法",
-     "status": "trial",
-     "verified": true
-    },
-    {
-     "name": "聯嘉國際投資股份有限公司",
-     "tag": "詐騙",
-     "status": "warn",
-     "verified": false
-    },
-    {
-     "name": "龔益霆",
-     "tag": "性犯罪",
-     "status": "trial",
-     "verified": true
-    }
-   ],
-   "rejected": [
-    {
-     "topic": "民進黨籍民意代表與政治人物",
-     "name": "陳歐珀",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "民眾黨籍民意代表與政治人物",
-     "name": "王宥升",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "無黨籍與其他政黨",
-     "name": "忠仁‧達祿斯",
-     "reason": "來源網址讀不到或沒提到對象"
-    },
-    {
-     "topic": "涉中與國安",
-     "name": "夏復翔",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "詐騙列管",
-     "name": "李南慶",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "詐騙列管",
-     "name": "杜秉澄",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "企業與負責人刑案",
-     "name": "李梓澫",
-     "reason": "重複（已有相同來源或事件）"
-    }
-   ],
-   "tracked": [
-    {
-     "name": "黃仁",
-     "accepted": 0
-    },
-    {
-     "name": "柯建銘",
-     "accepted": 0
-    },
-    {
-     "name": "林楚茵",
-     "accepted": 0
-    },
-    {
-     "name": "林淑芬",
-     "accepted": 0
-    },
-    {
-     "name": "謝典霖",
-     "accepted": 0
-    },
-    {
-     "name": "謝新隆",
-     "accepted": 0
-    },
-    {
-     "name": "鄭汝芬",
-     "accepted": 0
-    },
-    {
-     "name": "文雅畜牧場",
-     "accepted": 0
-    },
-    {
-     "name": "袁昶平",
-     "accepted": 0
-    },
-    {
-     "name": "邱翰林",
-     "accepted": 0
-    }
-   ],
-   "mode": "news",
-   "holdings": []
-  },
-  {
    "at": "2026-12-13T02:23:51Z",
    "model": "gemini-3.8-flash",
    "topics": [
@@ -2227,6 +2050,209 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-23T17:37:20Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 3,
+     "accepted": 0
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "indep",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china-trip",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 4,
+     "accepted": 2
+    },
+    {
+     "id": "fraud",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 2,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 1,
+     "accepted": 1
+    }
+   ],
+   "accepted": [
+    {
+     "name": "研華",
+     "tag": "資安",
+     "status": "report",
+     "verified": false
+    },
+    {
+     "name": "揚秦國際企業",
+     "tag": "資安",
+     "status": "report",
+     "verified": true
+    },
+    {
+     "name": "侯俊吉",
+     "tag": "詐騙",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "王大陸",
+     "tag": "犯罪/司法",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "香港鎔耀資訊顧問公司",
+     "tag": "詐騙",
+     "status": "invest",
+     "verified": true
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "食安下架回收",
+     "name": "涮乃葉忠孝明曜店",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "食安下架回收",
+     "name": "東和蔬果行",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "食安下架回收",
+     "name": "黑美林－傳統台南小吃",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "民進黨籍民意代表與政治人物",
+     "name": "黃俊哲",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "資安與 App",
+     "name": "國巨",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "資安與 App",
+     "name": "宜鼎",
+     "reason": "來源網址讀不到或沒提到對象"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "包效禹",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "企業與負責人刑案",
+     "name": "林宜弘",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "追蹤：姚中仁",
+     "name": "姚中仁",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "王宥升",
+     "accepted": 0
+    },
+    {
+     "name": "李南慶",
+     "accepted": 0
+    },
+    {
+     "name": "龔益霆",
+     "accepted": 0
+    },
+    {
+     "name": "林宸佑",
+     "accepted": 0
+    },
+    {
+     "name": "松志彬",
+     "accepted": 0
+    },
+    {
+     "name": "陳力新",
+     "accepted": 0
+    },
+    {
+     "name": "徐春鶯",
+     "accepted": 0
+    },
+    {
+     "name": "邱薏瑄",
+     "accepted": 0
+    },
+    {
+     "name": "姚中仁",
+     "accepted": 0
+    },
+    {
+     "name": "香港鎔耀資訊顧問公司",
+     "accepted": 1
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -2346,6 +2372,16 @@
   "威加公司": "2026-12-22T17:43:49Z",
   "忠仁·達祿斯": "2026-12-22T17:43:49Z",
   "台灣人壽": "2026-12-22T17:43:49Z",
-  "杜秉澄": "2026-12-22T17:43:49Z"
+  "杜秉澄": "2026-12-22T17:43:49Z",
+  "王宥升": "2026-12-23T17:37:20Z",
+  "李南慶": "2026-12-23T17:37:20Z",
+  "龔益霆": "2026-12-23T17:37:20Z",
+  "林宸佑": "2026-12-23T17:37:20Z",
+  "松志彬": "2026-12-23T17:37:20Z",
+  "陳力新": "2026-12-23T17:37:20Z",
+  "徐春鶯": "2026-12-23T17:37:20Z",
+  "邱薏瑄": "2026-12-23T17:37:20Z",
+  "姚中仁": "2026-12-23T17:37:20Z",
+  "香港鎔耀資訊顧問公司": "2026-12-23T17:37:20Z"
  }
 }
