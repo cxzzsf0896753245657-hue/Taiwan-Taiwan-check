@@ -1,179 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T02:23:51Z",
-   "model": "gemini-3.8-flash",
-   "topics": [
-    {
-     "id": "food-recall",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "food-poison",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "kmt",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "dpp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "tpp",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "indep",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "china",
-     "found": 2,
-     "accepted": 1
-    },
-    {
-     "id": "cyber",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "fraud",
-     "found": 2,
-     "accepted": 1
-    },
-    {
-     "id": "harass",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "sexcrime",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "gender",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "corp",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "celeb",
-     "found": 2,
-     "accepted": 1
-    }
-   ],
-   "accepted": [
-    {
-     "name": "林宸佑",
-     "tag": "涉中",
-     "status": "trial",
-     "verified": true
-    },
-    {
-     "name": "許存翔",
-     "tag": "詐騙",
-     "status": "trial",
-     "verified": false
-    },
-    {
-     "name": "四叉貓",
-     "tag": "犯罪/司法",
-     "status": "trial",
-     "verified": false
-    }
-   ],
-   "rejected": [
-    {
-     "topic": "國民黨籍民意代表與政治人物",
-     "name": "忠仁·達祿斯",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "民眾黨籍民意代表與政治人物",
-     "name": "王宥升",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "無黨籍與其他政黨",
-     "name": "忠仁·達祿斯",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "涉中與國安",
-     "name": "夏復翔",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "詐騙列管",
-     "name": "李南慶",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "企業與負責人刑案",
-     "name": "李梓澫",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "藝人與公眾人物",
-     "name": "龔益霆",
-     "reason": "性犯罪／性騷擾需官方文件或兩家媒體，且不收單純指控"
-    }
-   ],
-   "tracked": [
-    {
-     "name": "楊千慧",
-     "accepted": 0
-    },
-    {
-     "name": "楊博智",
-     "accepted": 0
-    },
-    {
-     "name": "白珮茹",
-     "accepted": 0
-    },
-    {
-     "name": "長谷農產有限公司（三英朝天椒辣椒粉）",
-     "accepted": 0
-    },
-    {
-     "name": "清六食堂",
-     "accepted": 0
-    },
-    {
-     "name": "好菌好俊康普茶",
-     "accepted": 0
-    },
-    {
-     "name": "陳敏政",
-     "accepted": 0
-    },
-    {
-     "name": "胡繼堯",
-     "accepted": 0
-    },
-    {
-     "name": "王文宗",
-     "accepted": 0
-    }
-   ],
-   "mode": "news",
-   "holdings": []
-  },
-  {
    "at": "2026-12-14T02:13:18Z",
    "model": "gemini-3.8-flash",
    "topics": [
@@ -2253,6 +2080,181 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-24T17:28:00Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "dpp",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "china-trip",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "celeb",
+     "found": 1,
+     "accepted": 1
+    }
+   ],
+   "accepted": [
+    {
+     "name": "古秀英",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "鄭明嘉",
+     "tag": "涉中",
+     "status": "guilty",
+     "verified": true
+    },
+    {
+     "name": "瑞興銀行",
+     "tag": "資安",
+     "status": "report",
+     "verified": true
+    },
+    {
+     "name": "大撈家娛樂城",
+     "tag": "詐騙",
+     "status": "invest",
+     "verified": false
+    },
+    {
+     "name": "黃俐甄",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": false
+    },
+    {
+     "name": "蔣政",
+     "tag": "犯罪/司法",
+     "status": "guilty",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "民進黨籍民意代表與政治人物",
+     "name": "黃俊哲",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "胡鵬年",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "資安與 App",
+     "name": "國巨",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "藍海饌",
+     "accepted": 0
+    },
+    {
+     "name": "徐開喜",
+     "accepted": 0
+    },
+    {
+     "name": "通博娛樂城",
+     "accepted": 0
+    },
+    {
+     "name": "楊恭林",
+     "accepted": 0
+    },
+    {
+     "name": "柯建銘",
+     "accepted": 0
+    },
+    {
+     "name": "林楚茵",
+     "accepted": 0
+    },
+    {
+     "name": "林淑芬",
+     "accepted": 0
+    },
+    {
+     "name": "謝典霖",
+     "accepted": 0
+    },
+    {
+     "name": "謝新隆",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -2311,11 +2313,11 @@
   "邱鎮軍": "2026-12-21T19:58:08Z",
   "黃健豪": "2026-12-21T19:58:08Z",
   "黃仁": "2026-12-21T19:58:08Z",
-  "柯建銘": "2026-12-12T03:47:27Z",
-  "林楚茵": "2026-12-12T03:47:27Z",
-  "林淑芬": "2026-12-12T03:47:27Z",
-  "謝典霖": "2026-12-12T03:47:27Z",
-  "謝新隆": "2026-12-12T03:47:27Z",
+  "柯建銘": "2026-12-24T17:28:00Z",
+  "林楚茵": "2026-12-24T17:28:00Z",
+  "林淑芬": "2026-12-24T17:28:00Z",
+  "謝典霖": "2026-12-24T17:28:00Z",
+  "謝新隆": "2026-12-24T17:28:00Z",
   "鄭汝芬": "2026-12-12T03:47:27Z",
   "文雅畜牧場": "2026-12-12T03:47:27Z",
   "袁昶平": "2026-12-12T03:47:27Z",
@@ -2382,6 +2384,10 @@
   "徐春鶯": "2026-12-23T17:37:20Z",
   "邱薏瑄": "2026-12-23T17:37:20Z",
   "姚中仁": "2026-12-23T17:37:20Z",
-  "香港鎔耀資訊顧問公司": "2026-12-23T17:37:20Z"
+  "香港鎔耀資訊顧問公司": "2026-12-23T17:37:20Z",
+  "藍海饌": "2026-12-24T17:28:00Z",
+  "徐開喜": "2026-12-24T17:28:00Z",
+  "通博娛樂城": "2026-12-24T17:28:00Z",
+  "楊恭林": "2026-12-24T17:28:00Z"
  }
 }
