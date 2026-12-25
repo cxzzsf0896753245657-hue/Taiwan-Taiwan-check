@@ -1,157 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T02:13:18Z",
-   "model": "gemini-3.8-flash",
-   "topics": [
-    {
-     "id": "food-recall",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "food-poison",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "kmt",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "dpp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "tpp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "indep",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "china",
-     "found": 1,
-     "accepted": 0
-    },
-    {
-     "id": "cyber",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "fraud",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "harass",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "sexcrime",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "gender",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "corp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "celeb",
-     "found": 0,
-     "accepted": 0
-    }
-   ],
-   "accepted": [
-    {
-     "name": "AI影院",
-     "tag": "詐騙",
-     "status": "warn",
-     "verified": false
-    },
-    {
-     "name": "松志彬",
-     "tag": "性犯罪",
-     "status": "guilty",
-     "verified": true
-    }
-   ],
-   "rejected": [
-    {
-     "topic": "國民黨籍民意代表與政治人物",
-     "name": "忠仁·達祿斯",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "無黨籍與其他政黨",
-     "name": "忠仁·達祿斯",
-     "reason": "重複（已有相同來源或事件）"
-    },
-    {
-     "topic": "涉中與國安",
-     "name": "林宸佑",
-     "reason": "重複（已有相同來源或事件）"
-    }
-   ],
-   "tracked": [
-    {
-     "name": "王詩媛",
-     "accepted": 0
-    },
-    {
-     "name": "邱瑞蓮",
-     "accepted": 0
-    },
-    {
-     "name": "陳文中（邱瑞蓮丈夫）",
-     "accepted": 0
-    },
-    {
-     "name": "陳賴素美",
-     "accepted": 0
-    },
-    {
-     "name": "黃俊哲",
-     "accepted": 0
-    },
-    {
-     "name": "林世宗",
-     "accepted": 0
-    },
-    {
-     "name": "劉韋呈",
-     "accepted": 0
-    },
-    {
-     "name": "謝清炎",
-     "accepted": 0
-    },
-    {
-     "name": "葉宜秀",
-     "accepted": 0
-    },
-    {
-     "name": "成吉思汗健身房（館長陳之漢）",
-     "accepted": 0
-    }
-   ],
-   "mode": "news",
-   "holdings": []
-  },
-  {
    "at": "2026-12-15T08:00:52Z",
    "model": "gemini-3.8-flash",
    "topics": [
@@ -2255,6 +2104,185 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-25T17:24:48Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 3,
+     "accepted": 3
+    },
+    {
+     "id": "china",
+     "found": 2,
+     "accepted": 0
+    },
+    {
+     "id": "china-trip",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "fraud",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "DANI綜合胡椒粒鹽",
+     "tag": "食安",
+     "status": "admin",
+     "verified": true
+    },
+    {
+     "name": "楊恭林",
+     "tag": "犯罪/司法",
+     "status": "invest",
+     "verified": false
+    },
+    {
+     "name": "黃永光",
+     "tag": "犯罪/司法",
+     "status": "invest",
+     "verified": false
+    },
+    {
+     "name": "何秀英",
+     "tag": "犯罪/司法",
+     "status": "invest",
+     "verified": false
+    },
+    {
+     "name": "宜鼎",
+     "tag": "資安",
+     "status": "report",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "國民黨籍民意代表與政治人物",
+     "name": "古秀英",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "鄭明嘉",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "胡鵬年",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "資安與 App",
+     "name": "瑞興銀行",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "白玉如",
+     "accepted": 0
+    },
+    {
+     "name": "鄭汝芬",
+     "accepted": 0
+    },
+    {
+     "name": "文雅畜牧場",
+     "accepted": 0
+    },
+    {
+     "name": "袁昶平",
+     "accepted": 0
+    },
+    {
+     "name": "邱翰林",
+     "accepted": 0
+    },
+    {
+     "name": "楊千慧",
+     "accepted": 0
+    },
+    {
+     "name": "楊博智",
+     "accepted": 0
+    },
+    {
+     "name": "白珮茹",
+     "accepted": 0
+    },
+    {
+     "name": "長谷農產有限公司（三英朝天椒辣椒粉）",
+     "accepted": 0
+    },
+    {
+     "name": "清六食堂",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -2318,15 +2346,15 @@
   "林淑芬": "2026-12-24T17:28:00Z",
   "謝典霖": "2026-12-24T17:28:00Z",
   "謝新隆": "2026-12-24T17:28:00Z",
-  "鄭汝芬": "2026-12-12T03:47:27Z",
-  "文雅畜牧場": "2026-12-12T03:47:27Z",
-  "袁昶平": "2026-12-12T03:47:27Z",
-  "邱翰林": "2026-12-12T03:47:27Z",
-  "楊千慧": "2026-12-13T02:23:51Z",
-  "楊博智": "2026-12-13T02:23:51Z",
-  "白珮茹": "2026-12-13T02:23:51Z",
-  "長谷農產有限公司（三英朝天椒辣椒粉）": "2026-12-13T02:23:51Z",
-  "清六食堂": "2026-12-13T02:23:51Z",
+  "鄭汝芬": "2026-12-25T17:24:48Z",
+  "文雅畜牧場": "2026-12-25T17:24:48Z",
+  "袁昶平": "2026-12-25T17:24:48Z",
+  "邱翰林": "2026-12-25T17:24:48Z",
+  "楊千慧": "2026-12-25T17:24:48Z",
+  "楊博智": "2026-12-25T17:24:48Z",
+  "白珮茹": "2026-12-25T17:24:48Z",
+  "長谷農產有限公司（三英朝天椒辣椒粉）": "2026-12-25T17:24:48Z",
+  "清六食堂": "2026-12-25T17:24:48Z",
   "好菌好俊康普茶": "2026-12-13T02:23:51Z",
   "陳敏政": "2026-12-13T02:23:51Z",
   "胡繼堯": "2026-12-13T02:23:51Z",
@@ -2388,6 +2416,7 @@
   "藍海饌": "2026-12-24T17:28:00Z",
   "徐開喜": "2026-12-24T17:28:00Z",
   "通博娛樂城": "2026-12-24T17:28:00Z",
-  "楊恭林": "2026-12-24T17:28:00Z"
+  "楊恭林": "2026-12-24T17:28:00Z",
+  "白玉如": "2026-12-25T17:24:48Z"
  }
 }

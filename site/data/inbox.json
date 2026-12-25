@@ -2394,7 +2394,161 @@
    "created": "2026-12-24T17:28:00Z",
    "stage": "ai",
    "origin": "weekly"
+  },
+  {
+   "name": "DANI綜合胡椒粒鹽",
+   "aliases": [
+    "西班牙DANI綜合胡椒粒鹽"
+   ],
+   "category": "食品/產品",
+   "related": [],
+   "summary": "衛福部食藥署接獲歐盟通報，西班牙調味料「DANI綜合胡椒粒鹽」疑混入劇毒雞母珠種子，於2026年12月24日將該產品列為國外消費紅綠燈中度風險黃燈，並要求國內輸",
+   "verified": true,
+   "event": {
+    "date": "2026-12-24",
+    "tag": "食安",
+    "status": "admin",
+    "text": "衛福部食藥署接獲歐盟通報，西班牙調味料「DANI綜合胡椒粒鹽」疑混入劇毒雞母珠種子，於2026年12月24日將該產品列為國外消費紅綠燈中度風險黃燈，並要求國內輸入業者啟動自主下架回收。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "西班牙胡椒鹽疑含劇毒雞母珠種子 食藥署示警列回收",
+      "url": "https://www.cna.com.tw/news/ahel/202612250142.aspx",
+      "kind": "news"
+     },
+     {
+      "pub": "聯合新聞網",
+      "t": "西班牙調味料摻劇毒「雞母珠種子」 食藥署曝國內產品外觀籲民眾勿買",
+      "url": "https://udn.com/news/story/7266/9962178",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "DANI綜合胡椒粒鹽混入雞母珠種子回收案",
+    "inbox": "wk-20261226-1"
+   },
+   "id": "wk-20261226-1",
+   "created": "2026-12-25T17:24:48Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "楊恭林",
+   "aliases": [],
+   "category": "民意代表",
+   "related": [],
+   "summary": "無黨籍苗栗縣議員當選人楊恭林因涉嫌現金買票賄選，經檢察官向法院聲請羈押禁見獲准，於2026年12月25日未能宣誓就職。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-25",
+    "tag": "犯罪/司法",
+    "status": "invest",
+    "text": "無黨籍苗栗縣議員當選人楊恭林因涉嫌現金買票賄選，經檢察官向法院聲請羈押禁見獲准，於2026年12月25日未能宣誓就職。",
+    "sources": [
+     {
+      "pub": "Newtalk新聞",
+      "t": "15位議員當選人未宣誓就職！14人涉案遭羈押、1人因病住院",
+      "url": "https://tw.news.yahoo.com/15%E4%BD%8D%E8%AD%B0%E5%93%A1%E7%95%B6%E9%81%B8%E4%BA%BA%E6%9C%AA%E5%AE%A3%E8%AA%93%E5%B0%B1%E8%81%B7-14%E4%BA%BA%E6%B6%89%E6%A1%88%E9%81%AD%E7%BE%88%E6%8A%BC-1%E4%BA%BA%E5%9B%A0%E7%97%85%E4%BD%8F%E9%99%A2-100505192.html",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "賄選案",
+    "party": "無黨籍",
+    "inbox": "wk-20261226-2"
+   },
+   "id": "wk-20261226-2",
+   "created": "2026-12-25T17:24:48Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "黃永光",
+   "aliases": [],
+   "category": "政治人物",
+   "related": [],
+   "summary": "台中市第16選區議員無黨籍參選人黃永光因涉嫌現金買票賄選，經檢察官向法院聲請羈押禁見獲准，截至2026年12月仍在押。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-24",
+    "tag": "犯罪/司法",
+    "status": "invest",
+    "text": "台中市第16選區議員無黨籍參選人黃永光因涉嫌現金買票賄選，經檢察官向法院聲請羈押禁見獲准，截至2026年12月仍在押。",
+    "sources": [
+     {
+      "pub": "鏡週刊",
+      "t": "就職前起訴！台中當選人「每票2000」賄選",
+      "url": "https://www.mirrormedia.mg/external/setn_1961264",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "賄選案",
+    "party": "無黨籍",
+    "inbox": "wk-20261226-3"
+   },
+   "id": "wk-20261226-3",
+   "created": "2026-12-25T17:24:48Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "何秀英",
+   "aliases": [],
+   "category": "民意代表",
+   "related": [],
+   "summary": "嘉義縣議員當選人何秀英涉嫌賄選案，經檢察官向法院聲請羈押，法院審理後裁定交保。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-25",
+    "tag": "犯罪/司法",
+    "status": "invest",
+    "text": "嘉義縣議員當選人何秀英涉嫌賄選案，經檢察官向法院聲請羈押，法院審理後裁定交保。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "嘉義縣議員當選人何秀英涉賄選遭聲押 法院裁定交保",
+      "url": "https://www.cna.com.tw/news/asoc/202612250019.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "賄選案",
+    "inbox": "wk-20261226-4"
+   },
+   "id": "wk-20261226-4",
+   "created": "2026-12-25T17:24:48Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "宜鼎",
+   "aliases": [],
+   "category": "企業/品牌",
+   "related": [],
+   "summary": "宜鼎於2026年12月23日發布重大訊息，表示公司部分資訊系統遭受外部網路攻擊，經調查部分履歷資料、員工姓名與公務電子郵箱地址遭未經授權存取，已啟動資安應變機制",
+   "verified": false,
+   "event": {
+    "date": "2026-12-23",
+    "tag": "資安",
+    "status": "report",
+    "text": "宜鼎於2026年12月23日發布重大訊息，表示公司部分資訊系統遭受外部網路攻擊，經調查部分履歷資料、員工姓名與公務電子郵箱地址遭未經授權存取，已啟動資安應變機制並限制受影響系統連線。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "【公告】宜鼎發生資通安全事件",
+      "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%AE%9C%E9%BC%8E%E7%99%BC%E7%94%9F%E8%B3%87%E9%80%9A%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6-120545912.html",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "inbox": "wk-20261226-5"
+   },
+   "id": "wk-20261226-5",
+   "created": "2026-12-25T17:24:48Z",
+   "stage": "ai",
+   "origin": "weekly"
   }
  ],
- "updated": "2026-12-24T17:28:00Z"
+ "updated": "2026-12-25T17:24:48Z"
 }
