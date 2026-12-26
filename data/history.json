@@ -1,0 +1,3009 @@
+[
+ {
+  "entryId": "e-huangqr",
+  "name": "黃取榮",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "summary",
+    "from": "前民進黨黨工、新北市議員李余典前特助。被控受中共利誘，拉攝總統府、外交部人員提供機敏情資。",
+    "to": "前民進黨黨工、新北市議員李余典前特助。被控受中共利誘，拉攏總統府、外交部人員提供機敏情資。"
+   }
+  ]
+ },
+ {
+  "entryId": "e-hzj",
+  "name": "黃子佼",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].sources[0].t",
+    "from": "黃子佼一審刡8月",
+    "to": "黃子佼一審判8月"
+   },
+   {
+    "field": "events[0].text",
+    "from": "台北地院依兒少性剝削防制條例無正當理由持有兒少性影像罪，一審刡8月、併科罰金10萬元。",
+    "to": "台北地院依兒少性剝削防制條例無正當理由持有兒少性影像罪，一審判8月、併科罰金10萬元。"
+   },
+   {
+    "field": "events[1].text",
+    "from": "二審因與被害人和解，改依個資法刡1年6月、緩刑4年，須服180小時義務勞務。",
+    "to": "二審因與被害人和解，改依個資法判1年6月、緩刑4年，須服180小時義務勞務。"
+   }
+  ]
+ },
+ {
+  "entryId": "e-kowj",
+  "name": "柯文哲",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "summary",
+    "from": "前台北市長、民眾黨前主席。京華城容積獲獎收賄、政治獻金公益侵占等案一審重判，本人否認並上訴。",
+    "to": "前台北市長、民眾黨前主席。京華城容積獎勵收賄、政治獻金公益侵占等案一審重判，本人否認並上訴。"
+   }
+  ]
+ },
+ {
+  "entryId": "e-shencj",
+  "name": "沈慶京",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "京華城案一審判刉10年、褫奪公權5年，可上訴。",
+    "to": "京華城案一審判刑10年、褫奪公權5年，可上訴。"
+   }
+  ]
+ },
+ {
+  "entryId": "e-suzq",
+  "name": "蘇震清",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "summary",
+    "from": "前立委。SOGO經營權案收賄，震稱「史上最大立委收賄案」中刑度最重者。",
+    "to": "前立委。SOGO經營權案收賄，號稱「史上最大立委收賄案」中刑度最重者。"
+   }
+  ]
+ },
+ {
+  "entryId": "e-tcpp",
+  "name": "中華統一促進黨",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[1].text",
+    "from": "內政部正式向憲法法庭聲請解散；刑事局稱2010年起141名黨員涉98起組織犯罪案。張安樂反驳。憲法法庭審理中。",
+    "to": "內政部正式向憲法法庭聲請解散；刑事局稱2010年起141名黨員涉98起組織犯罪案。張安樂反駁。憲法法庭審理中。"
+   }
+  ]
+ },
+ {
+  "entryId": "e-yingxw",
+  "name": "應曉薇",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "京華城案一審判刉15年6月，可上訴。",
+    "to": "京華城案一審判刑15年6月，可上訴。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-chenop",
+  "name": "陳歐珀",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "台北地院依不違背職務收受賄賂及不正利益、利用職務機會詐取財物等罪合併執行16年、褫奪公權6年；妻徐慧論刢4年6月。可上訴。",
+    "to": "台北地院依不違背職務收受賄賂及不正利益、利用職務機會詐取財物等罪合併執行16年、褫奪公權6年；妻徐慧諭判4年6月。可上訴。"
+   },
+   {
+    "field": "related[0]",
+    "from": "徐慧論",
+    "to": "徐慧諭"
+   }
+  ]
+ },
+ {
+  "entryId": "p-chensb",
+  "name": "陳水扁",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "龍潭購地案三審定讞，陳水扁與吳淑珍各判11年、併科1.5億元；陳敏薰買官案各刢8年。",
+    "to": "龍潭購地案三審定讞，陳水扁與吳淑珍各判11年、併科1.5億元；陳敏薰買官案各判8年。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-chenyj",
+  "name": "陳怡君",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "summary",
+    "from": "民進黨台北市議員。詐領助理費及收賄，一審刢7年10月。",
+    "to": "民進黨台北市議員。詐領助理費及收賄，一審判7年10月。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-gaoha",
+  "name": "高虹安",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "一審依利用職務機會詐取財物罪刢7年4月、褫奪公權4年。",
+    "to": "一審依利用職務機會詐取財物罪判7年4月、褫奪公權4年。"
+   },
+   {
+    "field": "events[2].text",
+    "from": "向立法院申報不實，依使公務員登載不實罪刢6月，得易科罰金；高檢署研議上訴。",
+    "to": "向立法院申報不實，依使公務員登載不實罪判6月，得易科罰金；高檢署研議上訴。"
+   },
+   {
+    "field": "summary",
+    "from": "新竹市長。立委（民眾黨籍）任內助理費案：一審依貪污刢7年4月，二審改判貪污無罪、偽造文書刢6月。",
+    "to": "新竹市長。立委（民眾黨籍）任內助理費案：一審依貪污判7年4月，二審改判貪污無罪、偽造文書判6月。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-gaojsm",
+  "name": "高金素梅",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "北檢依貪污及詐欺取財等罪起訴，求刉12年6月。",
+    "to": "北檢依貪污及詐欺取財等罪起訴，求刑12年6月。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-hlujr",
+  "name": "黃呂錦茹",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[1].text",
+    "from": "起訴指其為罷免吳思瑶、吳沛憶，于2天內以抄寫黨員名冊等方式偽造5211份提議書，偽造比率過9成；開庭時認罪，以1000萬元交保。",
+    "to": "起訴指其為罷免吳思瑤、吳沛憶，於2天內以抄寫黨員名冊等方式偽造5211份提議書，偽造比率過9成；開庭時認罪，以1000萬元交保。"
+   },
+   {
+    "field": "related[4]",
+    "from": "吳思瑶",
+    "to": "吳思瑤"
+   }
+  ]
+ },
+ {
+  "entryId": "p-kmttc",
+  "name": "國民黨台中市黨部",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "台中地院依違反個資法等罪刔34人均有罪，32人緩刑；偽造4258份名冊罷免蔡其昌、何欣純。國民黨質疑量刑失衡。",
+    "to": "台中地院依違反個資法等罪判34人均有罪，32人緩刑；偽造4258份名冊罷免蔡其昌、何欣純。國民黨質疑量刑失衡。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-linmc",
+  "name": "林明昌",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "宜蘭地院一審刢1年6月，因否認犯行未獲緩刑；其餘黨工判6月至1年不等、均緩刑。林明昌表示上訴。",
+    "to": "宜蘭地院一審判1年6月，因否認犯行未獲緩刑；其餘黨工判6月至1年不等、均緩刑。林明昌表示上訴。"
+   },
+   {
+    "field": "summary",
+    "from": "國民黨政策會副執行長、前宜蘭縣黨部主委。偽造罷免立委陳俊宇提議書，一審刢1年6月。",
+    "to": "國民黨政策會副執行長、前宜蘭縣黨部主委。偽造罷免立委陳俊宇提議書，一審判1年6月。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-linmr",
+  "name": "林銘仁",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].sources[1].t",
+    "from": "民進黨5連霸議員涉詐助理費 偽造文書刢1年",
+    "to": "民進黨5連霸議員涉詐助理費 偽造文書判1年"
+   },
+   {
+    "field": "events[0].text",
+    "from": "新北地院認定款項用於服務處與私聘助理、未中飽私囊，不構成貪污；依使公務員登載不實罪合併刢1年，得易科罰金。可上訴。",
+    "to": "新北地院認定款項用於服務處與私聘助理、未中飽私囊，不構成貪污；依使公務員登載不實罪合併判1年，得易科罰金。可上訴。"
+   },
+   {
+    "field": "summary",
+    "from": "民進黨新北市議員。被控溢領助理費681萬餘元；一審貪污不成立，偽造文書罪刢1年得易科罰金。",
+    "to": "民進黨新北市議員。被控溢領助理費681萬餘元；一審貪污不成立，偽造文書罪判1年得易科罰金。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-linyj",
+  "name": "林宜瑾",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "台南地院認定犯行橫跨6屆任期、非一時失慮，依利用職務機會詐取財物6罪合併刢7年、褫奪公權4年；她表示上訴。",
+    "to": "台南地院認定犯行橫跨6屆任期、非一時失慮，依利用職務機會詐取財物6罪合併判7年、褫奪公權4年；她表示上訴。"
+   },
+   {
+    "field": "summary",
+    "from": "民進黨籍立委。議員及立委任內以人頭助理等方式詐領助理費1412萬餘元，認罪並繳回，一審刢7年。",
+    "to": "民進黨籍立委。議員及立委任內以人頭助理等方式詐領助理費1412萬餘元，認罪並繳回，一審判7年。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-linys",
+  "name": "林益世",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[1].text",
+    "from": "收賄6300萬元部分：一審判5年6月、二審依貪污判刉12年、更一審刢4年10月，最高法院二度發回，更二審審理中。",
+    "to": "收賄6300萬元部分：一審判5年6月、二審依貪污判刑12年、更一審判4年10月，最高法院二度發回，更二審審理中。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-ranlx",
+  "name": "冉齡軒",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].text",
+    "from": "一、二審均依貪污罪刢4年，最高法院駁回上訴定讞；另以公款做法會、打掃私人佛堂。",
+    "to": "一、二審均依貪污罪判4年，最高法院駁回上訴定讞；另以公款做法會、打掃私人佛堂。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-yankh",
+  "name": "顏寬恒",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].sources[0].t",
+    "from": "顏寬恒貪污刢7年10月",
+    "to": "顏寬恒貪污判7年10月"
+   },
+   {
+    "field": "events[0].text",
+    "from": "一、二審均依共同利用職務上機會詐取財物罪刢7年10月、褫奪公權3年；豪宅假買賣偽造文書判6月得易科部分已確定。",
+    "to": "一、二審均依共同利用職務上機會詐取財物罪判7年10月、褫奪公權3年；豪宅假買賣偽造文書判6月得易科部分已確定。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-zengly",
+  "name": "曾麗燕",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "summary",
+    "from": "國民黨籍高雄市前議長。以人頭助理、低薪高報詐領助理費約1330萬元，一、二審均判刉12年，三審中。",
+    "to": "國民黨籍高雄市前議長。以人頭助理、低薪高報詐領助理費約1330萬元，一、二審均判刑12年，三審中。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-zhengtc",
+  "name": "鄭天財",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "summary",
+    "from": "國民黨立委。被控收賄711萬元，檢方起訴求刉10年以上。",
+    "to": "國民黨立委。被控收賄711萬元，檢方起訴求刑10年以上。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-zhengwc",
+  "name": "鄭文燦",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[1].text",
+    "from": "首度實質審理；關鍵汙點證人廖力廷當庭改稱500萬元為政治獻金，辨方認為無對價關係，仍在審理中。",
+    "to": "首度實質審理；關鍵汙點證人廖力廷當庭改稱500萬元為政治獻金，辯方認為無對價關係，仍在審理中。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-zhuangzk",
+  "name": "莊占魁",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].sources[0].t",
+    "from": "台南罷免綠委偽造連署案 國民黨副主委刢2年緩刑5年",
+    "to": "台南罷免綠委偽造連署案 國民黨副主委判2年緩刑5年"
+   },
+   {
+    "field": "events[0].text",
+    "from": "台南地院依個資法等罪刢2年、緩刑5年，繳公庫60萬元；同案共11人均有罪獲緩刑。",
+    "to": "台南地院依個資法等罪判2年、緩刑5年，繳公庫60萬元；同案共11人均有罪獲緩刑。"
+   },
+   {
+    "field": "summary",
+    "from": "國民黨台南市黨部副主委。盜用黨員個資偽造罷免提議書，一審刢2年、緩刑5年。",
+    "to": "國民黨台南市黨部副主委。盜用黨員個資偽造罷免提議書，一審判2年、緩刑5年。"
+   }
+  ]
+ },
+ {
+  "entryId": "p-zhuzy",
+  "name": "朱珍瑤",
+  "at": "2026-11-26T04:26:27Z",
+  "reason": "錯字修正（逐字記錄修改前後）",
+  "by": "Claude 建檔",
+  "changes": [
+   {
+    "field": "events[0].sources[0].t",
+    "from": "國民黨議員涉貪遭重刢8年",
+    "to": "國民黨議員涉貪遭重判8年"
+   },
+   {
+    "field": "events[0].text",
+    "from": "桃園地院依利用職務機會詐取財物罪刢8年、褫奪公權5年；其母、妹各刢4年6月。",
+    "to": "桃園地院依利用職務機會詐取財物罪判8年、褫奪公權5年；其母、妹各判4年6月。"
+   },
+   {
+    "field": "name",
+    "from": "朱珍瑶",
+    "to": "朱珍瑤"
+   }
+  ]
+ },
+ {
+  "id": "h-ext-p-chenyj",
+  "entryId": "p-chenyj",
+  "name": "陳怡君",
+  "at": "2026-11-26T04:55:56Z",
+  "reason": "合併外部彙整網站資料：補上司法院判決連結／新增案件",
+  "by": "auto",
+  "before": {
+   "id": "p-chenyj",
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2026-01-12",
+     "party": "民進黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "陳怡君涉賄遭判刑 民進黨：廉政會開會最重除名",
+       "url": "https://www.cna.com.tw/news/aipl/202601120183.aspx"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "士林地院依貪污等罪判應執行7年10月、褫奪公權5年；檢方認為量刑過輕上訴，民進黨送廉政會。"
+    }
+   ],
+   "name": "陳怡君",
+   "origin": "seed",
+   "party": "民進黨",
+   "related": [
+    "台北市議會"
+   ],
+   "summary": "民進黨台北市議員。詐領助理費及收賄，一審判7年10月。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "source": "council2026.taiwangogo.tw / guilty.policy2026.workers.dev"
+ },
+ {
+  "id": "h-ext-p-zhuzy",
+  "entryId": "p-zhuzy",
+  "name": "朱珍瑤",
+  "at": "2026-11-26T04:55:56Z",
+  "reason": "合併外部彙整網站資料：補上司法院判決連結／新增案件",
+  "by": "auto",
+  "before": {
+   "id": "p-zhuzy",
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2026-10",
+     "party": "國民黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "民視新聞",
+       "t": "國民黨議員涉貪遭重判8年",
+       "url": "https://www.ftvnews.com.tw/news/detail/2026A16W0245"
+      },
+      {
+       "kind": "news",
+       "pub": "Yahoo新聞",
+       "t": "桃園選情震撼彈",
+       "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B0%91%E9%BB%A8%E7%BE%8E%E5%A5%B3%E8%AD%B0%E5%93%A1%E5%87%BA%E4%BA%8B%E4%BA%86-%E6%A1%83%E5%9C%92%E9%81%B8%E6%83%85%E9%9C%87%E6%92%BC%E5%BD%88-%E5%A5%B9-%E7%AB%9F%E6%B6%89%E8%B2%AA%E9%81%AD%E9%87%8D%E5%88%A48%E5%B9%B4-032158081.html"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "桃園地院依利用職務機會詐取財物罪判8年、褫奪公權5年；其母、妹各判4年6月。"
+    }
+   ],
+   "name": "朱珍瑤",
+   "origin": "seed",
+   "party": "國民黨",
+   "related": [
+    "桃園市議會"
+   ],
+   "summary": "國民黨桃園市議員。以掛名人頭助理詐領助理費17萬餘元，一審判8年。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "source": "council2026.taiwangogo.tw / guilty.policy2026.workers.dev"
+ },
+ {
+  "id": "h-ext-p-gaoha",
+  "entryId": "p-gaoha",
+  "name": "高虹安",
+  "at": "2026-11-26T04:55:56Z",
+  "reason": "合併外部彙整網站資料：補上司法院判決連結／新增案件",
+  "by": "auto",
+  "before": {
+   "id": "p-gaoha",
+   "aliases": [],
+   "category": "政治人物",
+   "events": [
+    {
+     "date": "2024",
+     "party": "民眾黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "高虹安助理費案二審",
+       "url": "https://www.cna.com.tw/news/asoc/202512160179.aspx"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "一審依利用職務機會詐取財物罪判7年4月、褫奪公權4年。"
+    },
+    {
+     "date": "2025-12-16",
+     "party": "民眾黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "高虹安二審",
+       "url": "https://www.cna.com.tw/news/asoc/202512160179.aspx"
+      }
+     ],
+     "status": "clear",
+     "tag": "貪污",
+     "text": "高院認定助理費性質為「實質補助，彈性勻用」，貪污部分改判無罪。"
+    },
+    {
+     "case": "偽造文書",
+     "date": "2025-12-16",
+     "party": "民眾黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "台灣英文新聞（中央社）",
+       "t": "高虹安二審改判",
+       "url": "https://taiwannews.com.tw/zh/news/6265702"
+      }
+     ],
+     "status": "guilty",
+     "tag": "犯罪/司法",
+     "text": "向立法院申報不實，依使公務員登載不實罪判6月，得易科罰金；高檢署研議上訴。"
+    }
+   ],
+   "name": "高虹安",
+   "origin": "seed",
+   "party": "民眾黨",
+   "related": [
+    "新竹市政府",
+    "黃惠玟",
+    "陳奐宇",
+    "王郁文"
+   ],
+   "summary": "新竹市長。立委（民眾黨籍）任內助理費案：一審依貪污判7年4月，二審改判貪污無罪、偽造文書判6月。",
+   "tags": [
+    "貪污",
+    "犯罪/司法"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "source": "council2026.taiwangogo.tw / guilty.policy2026.workers.dev"
+ },
+ {
+  "entryId": "p-xiedl",
+  "name": "謝典霖",
+  "at": "2026-12-14T14:45:00Z",
+  "reason": "附加延長羈押事件並更新摘要（舊事件不改；保留修改前完整內容）",
+  "by": "Claude 建檔",
+  "before": {
+   "id": "p-xiedl",
+   "name": "謝典霖",
+   "category": "民意代表",
+   "aliases": [],
+   "related": [
+    "謝新隆",
+    "鄭汝芬"
+   ],
+   "tags": [
+    "貪污"
+   ],
+   "party": "國民黨",
+   "summary": "彰化縣議長。2026年因議會宴客案涉嫌投票行賄及詐取公款，遭羈押禁見（尚未判決）。",
+   "origin": "auto",
+   "updated": "2026-11-27T13:51:08Z",
+   "events": [
+    {
+     "date": "2026-09-17",
+     "case": "議會宴客賄選案",
+     "tag": "貪污",
+     "party": "國民黨",
+     "status": "invest",
+     "text": "彰化地檢署認其涉犯選罷法投票行賄及貪污治罪條例等罪嫌重大，當庭逮捕，彰化地院裁定羈押禁見；台中高分院9月24日駁回抗告。本人與國民黨表示尊重司法並強調無罪推定。",
+     "sources": [
+      {
+       "pub": "聯合新聞網",
+       "t": "謝典霖涉賄遭聲押",
+       "url": "https://udn.com/news/story/6656/9760452",
+       "kind": "news"
+      },
+      {
+       "pub": "自由時報",
+       "t": "謝典霖等人遭聲押 彰化地院裁定羈押",
+       "url": "https://news.ltn.com.tw/news/politics/paper/1771065",
+       "kind": "news"
+      },
+      {
+       "pub": "公視新聞",
+       "t": "蘇震清兒媳涉賄選遭羈押禁見（含謝典霖延押）",
+       "url": "https://news.pts.org.tw/article/835328",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "changes": [
+   {
+    "field": "summary",
+    "from": "彰化縣議長。2026年因議會宴客案涉嫌投票行賄及詐取公款，遭羈押禁見（尚未判決）。",
+    "to": "彰化縣議長。2026年因議會宴客案涉嫌投票行賄及詐取公款，9月起遭羈押禁見，11月延押，尚未起訴。"
+   },
+   {
+    "field": "events",
+    "from": "1 筆",
+    "to": "2 筆（新增 2026-11-12 延押）"
+   }
+  ]
+ },
+ {
+  "entryId": "p-xiecm",
+  "name": "謝春敏",
+  "at": "2026-12-22T02:35:34Z",
+  "reason": "併入外部彙整（ext.json x-3dfcfd9038）的司法紀錄，移除重複的同名卡片",
+  "by": "Claude 整理",
+  "before": {
+   "name": "謝春敏",
+   "category": "民意代表",
+   "aliases": [
+    "鵝鑾里長"
+   ],
+   "related": [
+    "屏東縣恆春鎮鵝鑾里"
+   ],
+   "summary": "屏東縣恆春鎮鵝鑾里里長（2026年參選連任）。對3名男童性騷擾，一審判10月（可上訴）。",
+   "tags": [
+    "性騷擾"
+   ],
+   "origin": "auto",
+   "updated": "2026-11-26T11:00:00Z",
+   "events": [
+    {
+     "date": "2026-09-18",
+     "case": "性騷擾案",
+     "tag": "性騷擾",
+     "status": "guilty",
+     "text": "屏東地院依性騷擾防治法判10月、得易科罰金：2022年至2025年1月間對3名男童13次觸碰，另2名男童未遂；可上訴。〔線索來自 metawilo.com（台灣罪犯圖鑑），內容依所附判決與新聞核對〕",
+     "sources": [
+      {
+       "pub": "自由時報",
+       "t": "屏縣里長摸男童遭判刑10月",
+       "url": "https://news.ltn.com.tw/news/Pingtung/breakingnews/5578531",
+       "kind": "news"
+      },
+      {
+       "pub": "聯合報",
+       "t": "屏東里長觸碰3男童13次 法官判刑10月",
+       "url": "https://udn.com/news/story/7321/9763706",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PTDM%2C115%2C%E7%B0%A1%2C1458%2C20260909%2C1",
+   "https://news.ltn.com.tw/news/society/breakingnews/5578531"
+  ]
+ },
+ {
+  "entryId": "p-xielj",
+  "name": "謝龍介",
+  "at": "2026-12-22T02:35:34Z",
+  "reason": "併入外部彙整（ext.json x-0cbb456e48）的司法紀錄，移除重複的同名卡片",
+  "by": "Claude 整理",
+  "before": {
+   "name": "謝龍介",
+   "category": "民意代表",
+   "aliases": [],
+   "related": [],
+   "tags": [
+    "犯罪/司法"
+   ],
+   "party": "國民黨",
+   "summary": "立法委員。2024至2025年立法院議事衝突，台北地檢署2026年2月依傷害罪等起訴（尚未判決，互有提告）。",
+   "origin": "auto",
+   "updated": "2026-11-27T13:51:08Z",
+   "events": [
+    {
+     "date": "2026-02-12",
+     "case": "立法院肢體衝突傷害案",
+     "tag": "犯罪/司法",
+     "party": "國民黨",
+     "status": "trial",
+     "text": "北檢依傷害罪起訴，指2024年5月17日議場衝突中將民進黨立委邱志偉拽落致傷；案件尚在審理，無罪推定。",
+     "sources": [
+      {
+       "pub": "中央社",
+       "t": "北檢偵結 起訴10名立委",
+       "url": "https://www.cna.com.tw/news/asoc/202602120058.aspx",
+       "kind": "news"
+      },
+      {
+       "pub": "公視新聞",
+       "t": "立委議場內肢體衝突互告 北檢依傷害等罪起訴10人",
+       "url": "https://news.pts.org.tw/article/795174",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://www.storm.mg/article/11102906",
+   "https://udn.com/news/story/7321/9585327",
+   "https://www.setn.com/News.aspx?NewsID=1861489"
+  ]
+ },
+ {
+  "entryId": "p-chenyz",
+  "name": "陳玉珍",
+  "at": "2026-12-22T02:35:34Z",
+  "reason": "併入外部彙整（ext.json x-56b04e26e3）的司法紀錄，移除重複的同名卡片",
+  "by": "Claude 整理",
+  "before": {
+   "name": "陳玉珍",
+   "category": "民意代表",
+   "aliases": [],
+   "related": [],
+   "tags": [
+    "犯罪/司法",
+    "涉中"
+   ],
+   "party": "國民黨",
+   "summary": "立法委員。2024至2025年立法院議事衝突，台北地檢署2026年2月依傷害罪等起訴（尚未判決，互有提告）。",
+   "origin": "auto",
+   "updated": "2026-12-17T12:42:37Z",
+   "events": [
+    {
+     "date": "2026-02-12",
+     "case": "立法院肢體衝突傷害案",
+     "tag": "犯罪/司法",
+     "party": "國民黨",
+     "status": "trial",
+     "text": "北檢依傷害等罪起訴，涉2024年12月6日議場衝突中環抱並摔倒民進黨立委林月琴；案件尚在審理，無罪推定。",
+     "sources": [
+      {
+       "pub": "中央社",
+       "t": "北檢偵結 起訴10名立委",
+       "url": "https://www.cna.com.tw/news/asoc/202602120058.aspx",
+       "kind": "news"
+      },
+      {
+       "pub": "公視新聞",
+       "t": "立委議場內肢體衝突互告 北檢依傷害等罪起訴10人",
+       "url": "https://news.pts.org.tw/article/795174",
+       "kind": "news"
+      }
+     ]
+    },
+    {
+     "date": "2026-06-13",
+     "case": "2026海峽論壇",
+     "tag": "涉中",
+     "status": "report",
+     "text": "立委陳玉珍2026年6月13日赴廈門出席第18屆海峽論壇，會前與王滬寧會面。陸委會今年禁止中央與地方政府人員參加。",
+     "sources": [
+      {
+       "pub": "聯合新聞網",
+       "t": "海峽論壇大會 張榮恭：尊重「一中」現實 兩岸對話協商就有政治基礎",
+       "url": "https://udn.com/news/story/7331/9564320",
+       "kind": "news"
+      },
+      {
+       "pub": "公視新聞網",
+       "t": "國民黨張榮恭率團赴海峽論壇 陸委會批附和中共敘事",
+       "url": "https://news.pts.org.tw/article/812893",
+       "kind": "news"
+      }
+     ],
+     "party": "國民黨"
+    },
+    {
+     "date": "2026-11-30",
+     "case": "2026台企聯換屆會見宋濤",
+     "tag": "涉中",
+     "status": "report",
+     "text": "金門縣長當選人陳玉珍隨國民黨副主席張榮恭赴北京出席全國台企聯換屆活動，11月30日一同與國台辦主任宋濤會面。",
+     "sources": [
+      {
+       "pub": "聯合新聞網",
+       "t": "張榮恭會見宋濤 強調和平興台、兩岸共榮",
+       "url": "https://udn.com/news/story/6656/9911503",
+       "kind": "news"
+      },
+      {
+       "pub": "中時新聞網",
+       "t": "九合一後首團！宋濤會見張榮恭、陳玉珍 握手直接賀「縣長好」",
+       "url": "https://www.chinatimes.com/realtimenews/20261130003752-260409",
+       "kind": "news"
+      }
+     ],
+     "party": "國民黨"
+    }
+   ]
+  },
+  "source": [
+   "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSM%2C100%2C%E5%8F%B0%E4%B8%8A%2C6899%2C20111208",
+   "https://news.ltn.com.tw/news/society/breakingnews/5233063",
+   "https://www.ettoday.net/news/20251103/3061285.htm",
+   "https://news.ltn.com.tw/news/society/breakingnews/5315077",
+   "https://www.nownews.com/news/6777449",
+   "https://www.ettoday.net/news/20260119/3103884.htm",
+   "https://www.storm.mg/article/11102906",
+   "https://news.ltn.com.tw/news/politics/breakingnews/5341348",
+   "https://www.ettoday.net/news/20260212/3117985.htm",
+   "https://tw.news.yahoo.com/%E9%99%B3%E7%8E%89%E7%8F%8D%E9%87%8D%E6%91%94%E6%9E%97%E6%9C%88%E7%90%B4%E9%81%AD%E8%B5%B7%E8%A8%B4-%E6%9E%97-%E6%88%91%E8%A2%AB%E8%B8%B9%E5%88%B0%E5%87%BA%E8%A1%80-%E7%B5%95%E4%B8%8D%E5%92%8C%E8%A7%A3-063314373.html",
+   "https://news.ltn.com.tw/topic/%E6%9E%97%E6%9C%88%E7%90%B4"
+  ]
+ },
+ {
+  "entryId": "p-zengly",
+  "name": "曾麗燕",
+  "at": "2026-12-22T02:43:17Z",
+  "reason": "補上事件已有但標籤漏列的議題",
+  "by": "Claude 整理",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2025-08-11",
+     "party": "國民黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "關鍵評論網",
+       "t": "曾麗燕二審維持12年",
+       "url": "https://www.thenewslens.com/article/257048"
+      },
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "曾麗燕涉詐助理費 二審仍判12年",
+       "url": "https://udn.com/news/story/7321/8932496"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "高雄高分院二審維持12年、褫奪公權6年，不法所得1053萬餘元沒收；本人否認詐領。"
+    },
+    {
+     "date": "2026-09-08",
+     "party": "國民黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "曾麗燕涉詐助理費案 雄檢查偽證起訴7人",
+       "url": "https://cna.com.tw/news/asoc/202609080253.aspx"
+      }
+     ],
+     "status": "trial",
+     "tag": "犯罪/司法",
+     "text": "雄檢以其助理等6人在審理中為使其脫罪而偽證，起訴7人（曾麗燕本人非此案被告）。"
+    }
+   ],
+   "name": "曾麗燕",
+   "origin": "seed",
+   "party": "國民黨",
+   "related": [
+    "高雄市議會",
+    "林宏宗",
+    "曾麗鴻",
+    "曹雪禎"
+   ],
+   "summary": "國民黨籍高雄市前議長。以人頭助理、低薪高報詐領助理費約1330萬元，一、二審均判刑12年，三審中。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "source": []
+ },
+ {
+  "entryId": "e-nono",
+  "name": "NONO",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "併入 Claude 版（停用前）較新的進度",
+  "by": "Claude 整理",
+  "before": {
+   "aliases": [
+    "陳宣裕"
+   ],
+   "category": "藝人/公眾人物",
+   "events": [
+    {
+     "case": "案一",
+     "date": "2025-05-13",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "三立新聞",
+       "t": "NONO一審結果",
+       "url": "https://www.setn.com/klist/558139"
+      }
+     ],
+     "status": "guilty",
+     "tag": "性犯罪",
+     "text": "士林地院一審：被控對6名女子7次強制性交、猥褻，僅認定1次強制性交未遂，判2年6月，其餘6罪無罪。"
+    },
+    {
+     "case": "案一",
+     "date": "2026-04",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "NONO二審仍判2年半",
+       "url": "https://udn.com/news/story/7317/9459836"
+      },
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "高檢署不上訴",
+       "url": "https://udn.com/news/story/7317/9516210"
+      }
+     ],
+     "status": "guilty",
+     "tag": "性犯罪",
+     "text": "高等法院二審駁回上訴，維持2年6月；高檢署決定不上訴三審。"
+    },
+    {
+     "case": "案二",
+     "date": "2025-08-05",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "NONO案二起訴經過",
+       "url": "https://udn.com/news/story/7317/9459836"
+      }
+     ],
+     "status": "trial",
+     "tag": "性犯罪",
+     "text": "另2名告訴人二度再議後，士林地檢署依強制性交、強制猥褻罪起訴。"
+    },
+    {
+     "case": "案二",
+     "date": "2026-05-13",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "新頭殼（中央社）",
+       "t": "NONO被控性侵猥褻2女 一審無罪",
+       "url": "https://newtalk.tw/news/view/2026-05-13/1034949"
+      }
+     ],
+     "status": "clear",
+     "tag": "性犯罪",
+     "text": "士林地院認定罪嫌不足，一審判決無罪。"
+    },
+    {
+     "case": "案二",
+     "date": "2026-08-18",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "NONO涉性侵猥褻案一審無罪 高院首度開庭",
+       "url": "https://cna.com.tw/news/asoc/202608180055.aspx"
+      }
+     ],
+     "status": "trial",
+     "tag": "性犯罪",
+     "text": "檢方上訴，高等法院首度開庭，二審審理中。"
+    }
+   ],
+   "name": "NONO",
+   "origin": "seed",
+   "related": [
+    "憲憲家族",
+    "小紅老師",
+    "朱海君"
+   ],
+   "summary": "藝人。被控利用知名度對多名女子性侵、猥褻，兩案分別審理：案一判強制性交未遂2年6月；案二一審無罪、檢方上訴中。",
+   "tags": [
+    "性犯罪"
+   ],
+   "updated": "2026-11-26T03:55:00Z"
+  },
+  "source": [
+   "https://www.cna.com.tw/news/asoc/202612010048.aspx",
+   "https://www.cna.com.tw/news/asoc/202612010111.aspx"
+  ]
+ },
+ {
+  "entryId": "e-huangqr",
+  "name": "黃取榮",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "併入 Claude 版（停用前）較新的進度",
+  "by": "Claude 整理",
+  "before": {
+   "aliases": [],
+   "category": "政治人物",
+   "events": [
+    {
+     "date": "2025-09",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "共諜案4人判刑",
+       "url": "https://udn.com/news/story/6656/9030350"
+      }
+     ],
+     "status": "guilty",
+     "tag": "涉中",
+     "text": "台北地院一審依國家安全法、國家機密保護法等判10年；同案邱世元6年2月、何仁傑8年2月、吳尚雨4年。"
+    },
+    {
+     "date": "2026-06-25",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "前民進黨工涉共諜案二審",
+       "url": "https://www.cna.com.tw/news/asoc/202606260135.aspx"
+      }
+     ],
+     "status": "guilty",
+     "tag": "涉中",
+     "text": "高院二審改判黃取榮6年、邱世元5年、吳尚雨3年，何仁傑無罪。"
+    },
+    {
+     "date": "2026-10-29",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "前民進黨工涉共諜案 最高法院發回更審",
+       "url": "https://www.cna.com.tw/news/asoc/202610290293.aspx"
+      }
+     ],
+     "status": "trial",
+     "tag": "涉中",
+     "text": "最高法院撤銷二審有罪與無罪部分，發回高院更審。"
+    }
+   ],
+   "name": "黃取榮",
+   "origin": "seed",
+   "party": "民進黨",
+   "related": [
+    "共諜案",
+    "李余典",
+    "邱世元",
+    "吳尚雨",
+    "何仁傑",
+    "民進黨"
+   ],
+   "summary": "前民進黨黨工、新北市議員李余典前特助。被控受中共利誘，拉攏總統府、外交部人員提供機敏情資。",
+   "tags": [
+    "涉中",
+    "犯罪/司法"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "source": [
+   "https://www.cna.com.tw/news/asoc/202612170214.aspx",
+   "https://www.ftvnews.com.tw/news/detail/2026C17W0572"
+  ]
+ },
+ {
+  "entryId": "p-gaojsm",
+  "name": "高金素梅",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "併入 Claude 版（停用前）較新的進度",
+  "by": "Claude 整理",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2026",
+     "party": "無黨籍",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "自由時報",
+       "t": "從貪污到互毆 本屆國會已22名立委涉案",
+       "url": "https://news.ltn.com.tw/news/politics/paper/1767957"
+      }
+     ],
+     "status": "trial",
+     "tag": "貪污",
+     "text": "北檢依貪污及詐欺取財等罪起訴，求刑12年6月。"
+    }
+   ],
+   "name": "高金素梅",
+   "origin": "seed",
+   "party": "無黨籍",
+   "related": [
+    "中製快篩試劑"
+   ],
+   "summary": "無黨籍立委。被控詐領助理費逾787萬元，並於疫情期間違法輸入中製快篩試劑，已起訴。",
+   "tags": [
+    "貪污",
+    "犯罪/司法"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "source": [
+   "https://news.pts.org.tw/article/834560"
+  ]
+ },
+ {
+  "entryId": "p-linth",
+  "name": "林岱樺",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "併入 Claude 版（停用前）較新的進度",
+  "by": "Claude 整理",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2026",
+     "party": "民進黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "自由時報",
+       "t": "從貪污到互毆 本屆國會已22名立委涉案",
+       "url": "https://news.ltn.com.tw/news/politics/paper/1767957"
+      },
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "林岱樺涉詐逾1400萬助理費 雄檢起訴10人",
+       "url": "https://www.cna.com.tw/news/aipl/202601120183.aspx"
+      }
+     ],
+     "status": "trial",
+     "tag": "貪污",
+     "text": "雄檢依貪污等罪嫌起訴林岱樺等10人，全案審理中。"
+    }
+   ],
+   "name": "林岱樺",
+   "origin": "seed",
+   "party": "民進黨",
+   "related": [],
+   "summary": "民進黨立委。被控以人頭助理、浮報加班費詐領近1500萬元，並涉背信、公益侵占，已被起訴。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T04:10:00Z"
+  },
+  "source": [
+   "https://udn.com/news/story/7321/9743586",
+   "https://news.nextapple.com/local/20260909/8C522C979E5B10A9F3E2BA4EBDAAEEF0"
+  ]
+ },
+ {
+  "id": "h-1213linth",
+  "at": "2026-12-13T10:53:01Z",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2026",
+     "party": "民進黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "自由時報",
+       "t": "從貪污到互毆 本屆國會已22名立委涉案",
+       "url": "https://news.ltn.com.tw/news/politics/paper/1767957"
+      },
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "林岱樺涉詐逾1400萬助理費 雄檢起訴10人",
+       "url": "https://www.cna.com.tw/news/aipl/202601120183.aspx"
+      }
+     ],
+     "status": "trial",
+     "tag": "貪污",
+     "text": "雄檢依貪污等罪嫌起訴林岱樺等10人，全案審理中。"
+    }
+   ],
+   "name": "林岱樺",
+   "origin": "seed",
+   "party": "民進黨",
+   "related": [],
+   "summary": "民進黨立委。被控以人頭助理、浮報加班費詐領近1500萬元，並涉背信、公益侵占，已被起訴。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T04:10:00Z"
+  },
+  "by": "每日自動更新",
+  "entryId": "p-linth",
+  "name": "林岱樺",
+  "reason": "附加 2026-09-09 雄檢追加起訴公益侵占政治獻金事件",
+  "source": [
+   "https://udn.com/news/story/7321/9743586",
+   "https://news.nextapple.com/local/20260909/8C522C979E5B10A9F3E2BA4EBDAAEEF0"
+  ]
+ },
+ {
+  "id": "h-gjsm1129",
+  "at": "2026-11-29T11:00:00Z",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2026",
+     "party": "無黨籍",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "自由時報",
+       "t": "從貪污到互毆 本屆國會已22名立委涉案",
+       "url": "https://news.ltn.com.tw/news/politics/paper/1767957"
+      }
+     ],
+     "status": "trial",
+     "tag": "貪污",
+     "text": "北檢依貪污及詐欺取財等罪起訴，求刑12年6月。"
+    }
+   ],
+   "name": "高金素梅",
+   "origin": "seed",
+   "party": "無黨籍",
+   "related": [
+    "中製快篩試劑"
+   ],
+   "summary": "無黨籍立委。被控詐領助理費逾787萬元，並於疫情期間違法輸入中製快篩試劑，已起訴。",
+   "tags": [
+    "貪污",
+    "犯罪/司法"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "by": "每週自動更新",
+  "entryId": "p-gaojsm",
+  "name": "高金素梅",
+  "reason": "新增2026-11-06高檢署依國安法、貪污治罪條例起訴（涉收中共資金發展組織）事件，並補 tags 涉中、更新 summary、related",
+  "source": [
+   "https://news.pts.org.tw/article/834560"
+  ]
+ },
+ {
+  "id": "h-hqr1217",
+  "at": "2026-12-17T10:58:00Z",
+  "before": {
+   "aliases": [],
+   "category": "政治人物",
+   "events": [
+    {
+     "date": "2025-09",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "共諜案4人判刑",
+       "url": "https://udn.com/news/story/6656/9030350"
+      }
+     ],
+     "status": "guilty",
+     "tag": "涉中",
+     "text": "台北地院一審依國家安全法、國家機密保護法等判10年；同案邱世元6年2月、何仁傑8年2月、吳尚雨4年。"
+    },
+    {
+     "date": "2026-06-25",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "前民進黨工涉共諜案二審",
+       "url": "https://www.cna.com.tw/news/asoc/202606260135.aspx"
+      }
+     ],
+     "status": "guilty",
+     "tag": "涉中",
+     "text": "高院二審改判黃取榮6年、邱世元5年、吳尚雨3年，何仁傑無罪。"
+    },
+    {
+     "date": "2026-10-29",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "前民進黨工涉共諜案 最高法院發回更審",
+       "url": "https://www.cna.com.tw/news/asoc/202610290293.aspx"
+      }
+     ],
+     "status": "trial",
+     "tag": "涉中",
+     "text": "最高法院撤銷二審有罪與無罪部分，發回高院更審。"
+    }
+   ],
+   "name": "黃取榮",
+   "origin": "seed",
+   "party": "民進黨",
+   "related": [
+    "共諜案",
+    "李余典",
+    "邱世元",
+    "吳尚雨",
+    "何仁傑",
+    "民進黨"
+   ],
+   "summary": "前民進黨黨工、新北市議員李余典前特助。被控受中共利誘，拉攏總統府、外交部人員提供機敏情資。",
+   "tags": [
+    "涉中",
+    "犯罪/司法"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "by": "每日自動更新",
+  "entryId": "e-huangqr",
+  "name": "黃取榮",
+  "reason": "附加國安法發展組織罪判10年定讞事件（另案），更新 updated",
+  "source": [
+   "https://www.cna.com.tw/news/asoc/202612170214.aspx",
+   "https://www.ftvnews.com.tw/news/detail/2026C17W0572"
+  ]
+ },
+ {
+  "id": "h-nono1220",
+  "at": "2026-12-20T10:53:00Z",
+  "before": {
+   "aliases": [
+    "陳宣裕"
+   ],
+   "category": "藝人/公眾人物",
+   "events": [
+    {
+     "case": "案一",
+     "date": "2025-05-13",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "三立新聞",
+       "t": "NONO一審結果",
+       "url": "https://www.setn.com/klist/558139"
+      }
+     ],
+     "status": "guilty",
+     "tag": "性犯罪",
+     "text": "士林地院一審：被控對6名女子7次強制性交、猥褻，僅認定1次強制性交未遂，判2年6月，其餘6罪無罪。"
+    },
+    {
+     "case": "案一",
+     "date": "2026-04",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "NONO二審仍判2年半",
+       "url": "https://udn.com/news/story/7317/9459836"
+      },
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "高檢署不上訴",
+       "url": "https://udn.com/news/story/7317/9516210"
+      }
+     ],
+     "status": "guilty",
+     "tag": "性犯罪",
+     "text": "高等法院二審駁回上訴，維持2年6月；高檢署決定不上訴三審。"
+    },
+    {
+     "case": "案二",
+     "date": "2025-08-05",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "NONO案二起訴經過",
+       "url": "https://udn.com/news/story/7317/9459836"
+      }
+     ],
+     "status": "trial",
+     "tag": "性犯罪",
+     "text": "另2名告訴人二度再議後，士林地檢署依強制性交、強制猥褻罪起訴。"
+    },
+    {
+     "case": "案二",
+     "date": "2026-05-13",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "新頭殼（中央社）",
+       "t": "NONO被控性侵猥褻2女 一審無罪",
+       "url": "https://newtalk.tw/news/view/2026-05-13/1034949"
+      }
+     ],
+     "status": "clear",
+     "tag": "性犯罪",
+     "text": "士林地院認定罪嫌不足，一審判決無罪。"
+    },
+    {
+     "case": "案二",
+     "date": "2026-08-18",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "NONO涉性侵猥褻案一審無罪 高院首度開庭",
+       "url": "https://cna.com.tw/news/asoc/202608180055.aspx"
+      }
+     ],
+     "status": "trial",
+     "tag": "性犯罪",
+     "text": "檢方上訴，高等法院首度開庭，二審審理中。"
+    }
+   ],
+   "name": "NONO",
+   "origin": "seed",
+   "related": [
+    "憲憲家族",
+    "小紅老師",
+    "朱海君"
+   ],
+   "summary": "藝人。被控利用知名度對多名女子性侵、猥褻，兩案分別審理：案一判強制性交未遂2年6月；案二一審無罪、檢方上訴中。",
+   "tags": [
+    "性犯罪"
+   ],
+   "updated": "2026-11-26T03:55:00Z"
+  },
+  "by": "每日自動更新",
+  "entryId": "e-nono",
+  "name": "NONO",
+  "reason": "附加案一最高法院駁回上訴確定、案二高院二審維持無罪兩個新進度，更新摘要",
+  "source": [
+   "https://www.cna.com.tw/news/asoc/202612010048.aspx",
+   "https://www.cna.com.tw/news/asoc/202612010111.aspx"
+  ]
+ },
+ {
+  "id": "h-party-caizy",
+  "at": "2026-11-26T04:05:00Z",
+  "before": {
+   "aliases": [],
+   "category": "政治人物",
+   "events": [
+    {
+     "date": "2026-08",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "鏡週刊（三立）",
+       "t": "蔡正元影射馬郁雯「陪睡」！性騷申訴成立",
+       "url": "https://www.mirrormedia.mg/external/setn_1883826"
+      },
+      {
+       "kind": "news",
+       "pub": "NOWnews",
+       "t": "新北市府認定蔡正元性騷擾",
+       "url": "https://www.nownews.com/news/6862903"
+      }
+     ],
+     "status": "admin",
+     "tag": "性騷擾",
+     "text": "2024年於臉書及政論節目以「陪睡」等語影射馬郁雯，新北市政府依《性騷擾防治法》認定性騷擾成立，可處1萬至10萬元罰鍰；蔡正元向警方否認影射。調查結果由節目主持人李正皓公布。"
+    }
+   ],
+   "name": "蔡正元",
+   "origin": "seed",
+   "related": [
+    "馬郁雯"
+   ],
+   "summary": "前國民黨立委。公開以「陪睡」等語影射台北市議員參選人馬郁雯，新北市政府認定性騷擾成立。",
+   "tags": [
+    "性騷擾"
+   ],
+   "updated": "2026-11-26T03:55:00Z"
+  },
+  "by": "Claude 建檔",
+  "entryId": "e-caizy",
+  "name": "蔡正元",
+  "reason": "新增政黨欄位（純新增，原內容未改）"
+ },
+ {
+  "id": "h-party-chencm",
+  "at": "2026-11-26T04:05:00Z",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2022-07-06",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "台灣英文新聞",
+       "t": "立法委員集體涉貪案一審宣判",
+       "url": "https://www.taiwannews.com.tw/ch/news/4589595"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "台北地院一審判刑7年8月。"
+    },
+    {
+     "date": "2026-08-21",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "立委涉貪案二審陳超明徐永明改判無罪",
+       "url": "https://cna.com.tw/news/asoc/202608210038.aspx"
+      }
+     ],
+     "status": "clear",
+     "tag": "貪污",
+     "text": "高院認為聯繫經濟部與收受政治獻金是否具對價關係仍有疑問，改判無罪。"
+    },
+    {
+     "date": "2026-09",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "陳超明徐永明無罪 高檢署上訴三審",
+       "url": "https://udn.com/news/story/7321/9821911"
+      }
+     ],
+     "status": "trial",
+     "tag": "貪污",
+     "text": "高檢署認為二審證據取捨有理由不備等違法，對陳超明等5人提起三審上訴。"
+    }
+   ],
+   "name": "陳超明",
+   "origin": "seed",
+   "related": [
+    "SOGO案",
+    "李恒隆",
+    "梁文一"
+   ],
+   "summary": "立委。SOGO案一審有罪、二審改判無罪，檢方已上訴第三審，尚未確定。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T03:40:00Z"
+  },
+  "by": "Claude 建檔",
+  "entryId": "e-chencm",
+  "name": "陳超明",
+  "reason": "新增政黨欄位（純新增，原內容未改）"
+ },
+ {
+  "id": "h-party-chenxs",
+  "at": "2026-11-26T04:05:00Z",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2022-01",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "新頭殼",
+       "t": "陳雪生性騷擾成立賠8萬 向范雲道歉",
+       "url": "https://newtalk.tw/news/view/2022-01-28/703578"
+      },
+      {
+       "kind": "news",
+       "pub": "關鍵評論網",
+       "t": "陳雪生性騷擾判決理由",
+       "url": "https://www.thenewslens.com/article/185567"
+      }
+     ],
+     "status": "admin",
+     "tag": "性騷擾",
+     "text": "行政申訴認定性騷擾成立；北院一審簡易庭判賠8萬元，法院認定其「用肚子不會懷孕」等回應是以女性生理現象嘲諷、貶抑。陳雪生其後向范雲道歉。"
+    },
+    {
+     "date": "2023-06-06",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "公視新聞",
+       "t": "范雲控陳雪生性騷擾 台北地院判賠8萬確定",
+       "url": "https://news.pts.org.tw/article/640201"
+      },
+      {
+       "kind": "court",
+       "pub": "司法院裁判書",
+       "t": "台北地院111年度簡上字第90號",
+       "url": "https://judgment.judicial.gov.tw/FILES/TPDV/111%2c%e7%b0%a1%e4%b8%8a%2c90%2c20230606%2c1.pdf"
+      }
+     ],
+     "status": "civil",
+     "tag": "性騷擾",
+     "text": "台北地院二審駁回上訴，判賠范雲8萬元確定；另其告范雲加重誹謗，范雲無罪確定。"
+    }
+   ],
+   "name": "陳雪生",
+   "origin": "seed",
+   "related": [
+    "范雲",
+    "立法院"
+   ],
+   "summary": "立委。2020年在立法院以肚子碰觸立委范雲背部，並以女性生理現象嘲諷回應；行政申訴與民事判決均認定性騷擾成立，判賠確定。",
+   "tags": [
+    "性騷擾",
+    "性別歧視"
+   ],
+   "updated": "2026-11-26T03:55:00Z"
+  },
+  "by": "Claude 建檔",
+  "entryId": "e-chenxs",
+  "name": "陳雪生",
+  "reason": "新增政黨欄位（純新增，原內容未改）"
+ },
+ {
+  "id": "h-party-huangqr",
+  "at": "2026-11-26T04:05:00Z",
+  "before": {
+   "aliases": [],
+   "category": "政治人物",
+   "events": [
+    {
+     "date": "2025-09",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "共諜案4人判刑",
+       "url": "https://udn.com/news/story/6656/9030350"
+      }
+     ],
+     "status": "guilty",
+     "tag": "涉中",
+     "text": "台北地院一審依國家安全法、國家機密保護法等判10年；同案邱世元6年2月、何仁傑8年2月、吳尚雨4年。"
+    },
+    {
+     "date": "2026-06-25",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "前民進黨工涉共諜案二審",
+       "url": "https://www.cna.com.tw/news/asoc/202606260135.aspx"
+      }
+     ],
+     "status": "guilty",
+     "tag": "涉中",
+     "text": "高院二審改判黃取榮6年、邱世元5年、吳尚雨3年，何仁傑無罪。"
+    },
+    {
+     "date": "2026-10-29",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "前民進黨工涉共諜案 最高法院發回更審",
+       "url": "https://www.cna.com.tw/news/asoc/202610290293.aspx"
+      }
+     ],
+     "status": "trial",
+     "tag": "涉中",
+     "text": "最高法院撤銷二審有罪與無罪部分，發回高院更審。"
+    }
+   ],
+   "name": "黃取榮",
+   "origin": "seed",
+   "related": [
+    "共諜案",
+    "李余典",
+    "邱世元",
+    "吳尚雨",
+    "何仁傑",
+    "民進黨"
+   ],
+   "summary": "前民進黨黨工、新北市議員李余典前特助。被控受中共利誘，拉攝總統府、外交部人員提供機敏情資。",
+   "tags": [
+    "涉中",
+    "犯罪/司法"
+   ],
+   "updated": "2026-11-26T03:40:00Z"
+  },
+  "by": "Claude 建檔",
+  "entryId": "e-huangqr",
+  "name": "黃取榮",
+  "reason": "新增政黨欄位（純新增，原內容未改）"
+ },
+ {
+  "id": "h-party-kowj",
+  "at": "2026-11-26T04:05:00Z",
+  "before": {
+   "aliases": [
+    "柯 P",
+    "柯P"
+   ],
+   "category": "政治人物",
+   "events": [
+    {
+     "date": "2026-03-26",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "京華城案一審宣判 柯文哲遭重判17年",
+       "url": "https://udn.com/news/story/124199/9404794"
+      },
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "判決書391頁已可上網查詢",
+       "url": "https://udn.com/news/story/7315/9433567"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "台北地院一審依違背職務收受賄賂、公益侵占、背信等4罪判應執行17年、褫奪公權6年；法院認定沈慶京透過人頭匯入民眾黨專戶210萬元為賄款。檢方與柯方均表示上訴。"
+    }
+   ],
+   "name": "柯文哲",
+   "origin": "seed",
+   "related": [
+    "京華城",
+    "沈慶京",
+    "應曉薇",
+    "威京集團",
+    "李文宗",
+    "彭振聲",
+    "台灣民眾黨"
+   ],
+   "summary": "前台北市長、民眾黨前主席。京華城容積獲獎收賄、政治獻金公益侵占等案一審重判，本人否認並上訴。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T03:40:00Z"
+  },
+  "by": "Claude 建檔",
+  "entryId": "e-kowj",
+  "name": "柯文哲",
+  "reason": "新增政黨欄位（純新增，原內容未改）"
+ },
+ {
+  "id": "h-party-liaogd",
+  "at": "2026-11-26T04:05:00Z",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2022-07-06",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "台灣英文新聞",
+       "t": "立法委員集體涉貪案一審宣判",
+       "url": "https://www.taiwannews.com.tw/ch/news/4589595"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "台北地院判刑8年6月、褫奪公權4年，沒收620萬元。"
+    },
+    {
+     "date": "2026-08-21",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "立委涉貪案二審",
+       "url": "https://cna.com.tw/news/asoc/202608210098.aspx"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "二審駁回上訴，維持8年6月，可上訴。"
+    }
+   ],
+   "name": "廖國棟",
+   "origin": "seed",
+   "related": [
+    "SOGO案",
+    "太流公司",
+    "李恒隆",
+    "蘇震清",
+    "丁復華"
+   ],
+   "summary": "前立委。SOGO經營權案收賄。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T03:40:00Z"
+  },
+  "by": "Claude 建檔",
+  "entryId": "e-liaogd",
+  "name": "廖國棟",
+  "reason": "新增政黨欄位（純新增，原內容未改）"
+ },
+ {
+  "id": "h-party-suzq",
+  "at": "2026-11-26T04:05:00Z",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2022-07-06",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "台灣英文新聞",
+       "t": "立法委員集體涉貪案一審宣判",
+       "url": "https://www.taiwannews.com.tw/ch/news/4589595"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "台北地院依不違背職務收賄罪判10年、褫奪公權5年，沒收犯罪所得1580萬元。"
+    },
+    {
+     "date": "2026-08-21",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "立委涉貪案二審 蘇震清判10年、廖國棟判8年6月",
+       "url": "https://cna.com.tw/news/asoc/202608210098.aspx"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "台灣高等法院二審駁回上訴，維持10年，可上訴。"
+    }
+   ],
+   "name": "蘇震清",
+   "origin": "seed",
+   "related": [
+    "SOGO案",
+    "太流公司",
+    "李恒隆",
+    "廖國棟",
+    "陳超明",
+    "徐永明"
+   ],
+   "summary": "前立委。SOGO經營權案收賄，震稱「史上最大立委收賄案」中刑度最重者。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T03:40:00Z"
+  },
+  "by": "Claude 建檔",
+  "entryId": "e-suzq",
+  "name": "蘇震清",
+  "reason": "新增政黨欄位（純新增，原內容未改）"
+ },
+ {
+  "id": "h-party-xuym",
+  "at": "2026-11-26T04:05:00Z",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2022-07-06",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "台灣英文新聞",
+       "t": "立法委員集體涉貪案一審宣判",
+       "url": "https://www.taiwannews.com.tw/ch/news/4589595"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "依不違背職務期約賄賂罪一審判刑7年4月。"
+    },
+    {
+     "date": "2026-08-21",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "立委涉貪案二審陳超明徐永明改判無罪",
+       "url": "https://cna.com.tw/news/asoc/202608210038.aspx"
+      }
+     ],
+     "status": "clear",
+     "tag": "貪污",
+     "text": "高院二審認定罪證不足，改判無罪。"
+    },
+    {
+     "date": "2026-09",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "高檢署上訴三審",
+       "url": "https://udn.com/news/story/7321/9821911"
+      }
+     ],
+     "status": "trial",
+     "tag": "貪污",
+     "text": "高檢署提起三審上訴。"
+    }
+   ],
+   "name": "徐永明",
+   "origin": "seed",
+   "related": [
+    "SOGO案",
+    "李恒隆",
+    "吳世昌",
+    "時代力量"
+   ],
+   "summary": "前立委、時代力量前主席。SOGO案一審有罪、二審改判無罪，檢方已上訴，尚未確定。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T03:40:00Z"
+  },
+  "by": "Claude 建檔",
+  "entryId": "e-xuym",
+  "name": "徐永明",
+  "reason": "新增政黨欄位（純新增，原內容未改）"
+ },
+ {
+  "id": "h-party-yingxw",
+  "at": "2026-11-26T04:05:00Z",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2026-03-26",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "京華城案一審宣判",
+       "url": "https://udn.com/news/story/124199/9404794"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "京華城案一審判刉15年6月，可上訴。"
+    }
+   ],
+   "name": "應曉薇",
+   "origin": "seed",
+   "related": [
+    "京華城",
+    "柯文哲",
+    "沈慶京",
+    "台北市議會"
+   ],
+   "summary": "台北市議員，京華城案同案被告。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T03:40:00Z"
+  },
+  "by": "Claude 建檔",
+  "entryId": "e-yingxw",
+  "name": "應曉薇",
+  "reason": "新增政黨欄位（純新增，原內容未改）"
+ },
+ {
+  "id": "h-wk1222a",
+  "at": "2026-12-22T02:48:00Z",
+  "before": {
+   "aliases": [
+    "勞動部北分署前分署長"
+   ],
+   "category": "其他",
+   "events": [
+    {
+     "date": "2026-11-25",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "謝宜容涉貪案 最高法院判刑4年6月定讞",
+       "url": "https://www.cna.com.tw/news/asoc/202611250218.aspx"
+      }
+     ],
+     "status": "final",
+     "tag": "貪污",
+     "text": "最高法院駁回上訴，依貪污治罪條例圖利罪及公務侵占罪判刑4年6月、褫奪公權2年定讞，沒收不法所得2萬901元；法院認定其指示部屬在兩件採購案洩密圖利特定廠商，並將以公款購買的節慶禮盒帶回私用。另有關部屬輕生案，檢方先前認定無法律上因果關係不起訴。"
+    }
+   ],
+   "name": "謝宜容",
+   "origin": "auto",
+   "related": [
+    "勞動部勞動力發展署北基宜花金馬分署"
+   ],
+   "summary": "勞動部勞動力發展署北分署前分署長。圖利廠商及侵占公有禮盒，2026年11月判刑4年6月定讞。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-29T11:00:00Z"
+  },
+  "by": "每週自動更新",
+  "entryId": "a-xieyr",
+  "name": "謝宜容",
+  "reason": "附加2026-12-16到新北地檢署報到、發監執行的新事件",
+  "source": [
+   "https://www.cna.com.tw/news/asoc/202612160065.aspx"
+  ]
+ },
+ {
+  "id": "h-wk1222b",
+  "at": "2026-12-22T02:48:00Z",
+  "before": {
+   "aliases": [],
+   "category": "政治人物",
+   "events": [
+    {
+     "case": "基隆市議員選舉賄選案",
+     "date": "2026-12-07",
+     "party": "無黨籍",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "中央社",
+       "t": "涉低價旅遊賄選 基隆議員候選人李昀靜1家3口遭訴",
+       "url": "https://www.cna.com.tw/news/asoc/202612070232.aspx"
+      },
+      {
+       "kind": "news",
+       "pub": "自由時報",
+       "t": "代夫參選1家3口又涉賄 前基隆市議員張秉鈞夫妻遭起訴",
+       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665650"
+      }
+     ],
+     "status": "trial",
+     "tag": "犯罪/司法",
+     "text": "基隆地檢署於2026年12月7日偏結，認定李昀靜與前市議員張秉鈞、張錦煌以協會名義辦低價旅遊、宴客及發送物資拉票，依選罷法投票行賄及詐欺等罪嫌起訴3人，全案尚未判決。"
+    }
+   ],
+   "name": "李昀靜",
+   "origin": "auto",
+   "party": "無黨籍",
+   "related": [
+    "張秉鈞",
+    "張錦煌"
+   ],
+   "summary": "無黨籍基隆市議員參選人，2026年與丈夫、公公一同因涉嫌賄選遭基隆地檢署起訴。",
+   "tags": [
+    "犯罪/司法"
+   ],
+   "updated": "2026-12-13T10:53:01Z"
+  },
+  "by": "每週自動更新",
+  "entryId": "a-liyunjing",
+  "name": "李昀靜",
+  "reason": "2026-12-07事件內文「偏結」為錯字，加上 correction 註明應為「偵結」，原文保留",
+  "source": [
+   "https://www.chinatimes.com/realtimenews/20261207003402-260402"
+  ]
+ },
+ {
+  "entryId": "p-lisx",
+  "name": "李勝雄",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "補上政黨",
+  "by": "Claude 整理",
+  "before": {
+   "name": "李勝雄",
+   "category": "政治人物",
+   "aliases": [
+    "南澳鄉長"
+   ],
+   "related": [
+    "宜蘭縣南澳鄉公所",
+    "林志雷"
+   ],
+   "summary": "宜蘭縣南澳鄉鄉長。對女性下屬性騷擾，遭監察院彈劾，懲戒法院罰款25萬元確定。",
+   "tags": [
+    "性騷擾"
+   ],
+   "origin": "auto",
+   "updated": "2026-11-26T11:00:00Z",
+   "events": [
+    {
+     "date": "2025-05-16",
+     "case": "性騷擾懲戒案",
+     "tag": "性騷擾",
+     "status": "admin",
+     "text": "宜蘭縣府申評會認定性騷擾成立；監察院通過彈劾，移送懲戒法院，並糾正南澳鄉公所。〔線索來自 metawilo.com（台灣罪犯圖鑑），內容依所附判決與新聞核對〕",
+     "sources": [
+      {
+       "pub": "監察院",
+       "t": "南澳鄉長李勝雄對所屬員工性騷擾 彈劾案",
+       "url": "https://www.cy.gov.tw/News_Content.aspx?n=124&sms=8912&s=34049",
+       "kind": "gov"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-30",
+     "case": "性騷擾懲戒案",
+     "tag": "性騷擾",
+     "status": "final",
+     "text": "懲戒法院114年度澄字第8號判罰款25萬元，115年度澄上字第2號駁回上訴定讞。〔線索來自 metawilo.com（台灣罪犯圖鑑），內容依所附判決與新聞核對〕",
+     "sources": [
+      {
+       "pub": "司法院裁判書系統",
+       "t": "懲戒法院115年度澄上字第2號",
+       "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPPP%2c115%2c%e6%be%84%e4%b8%8a%2c2%2c20260330%2c1&ot=in",
+       "kind": "court"
+      },
+      {
+       "pub": "中央社",
+       "t": "宜蘭南澳鄉長李勝雄涉性騷 懲戒法院判罰25萬元確定",
+       "url": "https://www.cna.com.tw/news/asoc/202604080039.aspx",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://web.cec.gov.tw/api/file/a54a9e71-772a-4b59-abb6-7941d6b483b6.pdf"
+  ]
+ },
+ {
+  "entryId": "p-wangsy",
+  "name": "王詩媛",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "補上政黨",
+  "by": "Claude 整理",
+  "before": {
+   "name": "王詩媛",
+   "aliases": [],
+   "category": "政治人物",
+   "tags": [
+    "涉中",
+    "犯罪/司法"
+   ],
+   "related": [
+    "王文宗"
+   ],
+   "summary": "2026 台南市議員參選人，涉與父親王文宗招待里長赴中國旅遊，依反滲透法偵辦。",
+   "origin": "manual",
+   "updated": "2026-11-29T15:11:56Z",
+   "events": [
+    {
+     "date": "2026-10-15",
+     "case": "反滲透法、選罷法偵辦",
+     "tag": "涉中",
+     "status": "invest",
+     "text": "台南地檢署認涉投票行賄罪及反滲透法，諭令 100 萬元交保。",
+     "sources": [
+      {
+       "pub": "自由時報",
+       "t": "王文宗、王詩媛被搜索",
+       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5607776",
+       "kind": "news"
+      },
+      {
+       "pub": "公視新聞",
+       "t": "王文宗父女交保",
+       "url": "https://news.pts.org.tw/article/831747",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://news.ltn.com.tw/news/politics/paper/1774889"
+  ]
+ },
+ {
+  "entryId": "p-qiurl",
+  "name": "邱瑞蓮",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "補上政黨",
+  "by": "Claude 整理",
+  "before": {
+   "name": "邱瑞蓮",
+   "aliases": [],
+   "category": "政治人物",
+   "tags": [
+    "涉中",
+    "犯罪/司法"
+   ],
+   "related": [
+    "陳文中"
+   ],
+   "summary": "2022 北市內湖清白里長候選人（落選），受中共平潭台工部資助發中國快篩賄選，二審依反滲透法判 5 年 8 月。",
+   "origin": "manual",
+   "updated": "2026-11-29T15:11:56Z",
+   "events": [
+    {
+     "date": "2022-11-28",
+     "case": "反滲透法起訴首例",
+     "tag": "涉中",
+     "status": "trial",
+     "text": "與丈夫陳文中受福建平潭實驗區台工部資助，取得 4,320 劑中國快篩附名片發放里民。",
+     "sources": [
+      {
+       "pub": "中央社",
+       "t": "反滲透法起訴首例",
+       "url": "https://www.cna.com.tw/news/asoc/202211280256.aspx",
+       "kind": "news"
+      }
+     ]
+    },
+    {
+     "date": "2026-07-09",
+     "case": "高院二審",
+     "tag": "涉中",
+     "status": "guilty",
+     "text": "一審依醫材管理法、選罷法判 3 年 8 月；高院改依反滲透法加重判 5 年 8 月，可上訴。",
+     "sources": [
+      {
+       "pub": "聯合新聞網",
+       "t": "里長候選人發中國快篩賄選 改依反滲透法重判5年8月",
+       "url": "https://udn.com/news/story/7321/9617684",
+       "kind": "news"
+      },
+      {
+       "pub": "自由時報",
+       "t": "賄選專題",
+       "url": "https://news.ltn.com.tw/topic/賄選",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://eebulletin.cec.gov.tw/111/02%E8%87%BA%E5%8C%97%E5%B8%82/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E6%B9%96%E5%8D%80/%E5%85%A7%E6%B9%96%E5%8D%80%E6%B8%85%E7%99%BD%E9%87%8C%E9%87%8C%E9%95%B7.pdf"
+  ]
+ },
+ {
+  "entryId": "p-liuwc",
+  "name": "劉韋呈",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "補上政黨",
+  "by": "Claude 整理",
+  "before": {
+   "name": "劉韋呈",
+   "aliases": [],
+   "category": "政治人物",
+   "tags": [
+    "犯罪/司法"
+   ],
+   "related": [],
+   "summary": "板橋海山里長候選人，涉包場招待選民看電影，新北檢起訴。",
+   "origin": "manual",
+   "updated": "2026-11-29T15:11:56Z",
+   "events": [
+    {
+     "date": "2026-10-02",
+     "case": "選罷法起訴",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "text": "板橋海山里長候選人，涉包場招待選民看電影，新北地檢署依投票行賄等罪起訴。",
+     "sources": [
+      {
+       "pub": "三立新聞網",
+       "t": "新北檢起訴3里長候選人",
+       "url": "https://www.setn.com/ampnews/1916405",
+       "kind": "news"
+      }
+     ],
+     "manual": true
+    }
+   ]
+  },
+  "source": [
+   "https://formosaobservatory.com/election/65000010"
+  ]
+ },
+ {
+  "entryId": "p-xieqy",
+  "name": "謝清炎",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "補上政黨",
+  "by": "Claude 整理",
+  "before": {
+   "name": "謝清炎",
+   "aliases": [],
+   "category": "政治人物",
+   "tags": [
+    "犯罪/司法"
+   ],
+   "related": [],
+   "summary": "中和民有里長（尋求連任），涉在老人共餐發放現金 100 元，新北檢起訴。",
+   "origin": "manual",
+   "updated": "2026-11-29T15:11:56Z",
+   "events": [
+    {
+     "date": "2026-10-02",
+     "case": "選罷法起訴",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "text": "中和民有里長（尋求連任），涉在老人共餐發放現金 100 元，新北地檢署依投票行賄等罪起訴。",
+     "sources": [
+      {
+       "pub": "三立新聞網",
+       "t": "新北檢起訴3里長候選人",
+       "url": "https://www.setn.com/ampnews/1916405",
+       "kind": "news"
+      }
+     ],
+     "manual": true
+    }
+   ]
+  },
+  "source": [
+   "https://formosaobservatory.com/election/65000030"
+  ]
+ },
+ {
+  "entryId": "p-yeyx",
+  "name": "葉宜秀",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "補上政黨；姓名依選舉名單更正為葉秀宜",
+  "by": "Claude 整理",
+  "before": {
+   "name": "葉宜秀",
+   "aliases": [],
+   "category": "政治人物",
+   "tags": [
+    "犯罪/司法"
+   ],
+   "related": [],
+   "summary": "新莊全泰里長候選人，涉贈送端午節禮品，新北檢起訴。",
+   "origin": "manual",
+   "updated": "2026-11-29T15:11:56Z",
+   "events": [
+    {
+     "date": "2026-10-02",
+     "case": "選罷法起訴",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "text": "新莊全泰里長候選人，涉贈送端午節禮品，新北地檢署依投票行賄等罪起訴。",
+     "sources": [
+      {
+       "pub": "三立新聞網",
+       "t": "新北檢起訴3里長候選人",
+       "url": "https://www.setn.com/ampnews/1916405",
+       "kind": "news"
+      }
+     ],
+     "manual": true
+    }
+   ]
+  },
+  "source": [
+   "https://formosaobservatory.com/election/65000050"
+  ]
+ },
+ {
+  "entryId": "a-hejs",
+  "name": "何金松",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "補上政黨",
+  "by": "Claude 整理",
+  "before": {
+   "name": "何金松",
+   "category": "民意代表",
+   "aliases": [],
+   "related": [
+    "謝秋香"
+   ],
+   "tags": [
+    "犯罪/司法"
+   ],
+   "summary": "前立法委員。涉嫌為嘉義縣民雄鄉民代表謝秋香提供買票現金，2026年12月遭羈押禁見，尚未起訴。",
+   "origin": "auto",
+   "updated": "2026-12-14T14:45:00Z",
+   "events": [
+    {
+     "case": "2026年民雄鄉民代表選舉賄選案",
+     "date": "2026-12-12",
+     "partyNote": "曾任民進黨籍立委；本案報導未載其目前黨籍",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "自由時報",
+       "t": "每票500元買32票 民雄7連霸鄉代謝秋香、前立委何金松收押禁見",
+       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671292"
+      },
+      {
+       "kind": "news",
+       "pub": "知新聞",
+       "t": "民雄七連霸鄉代謝秋香涉500元買票 同居人前立委何金松也遭押",
+       "url": "https://www.knews.com.tw/news/432F22D973F0F72B340501217779723E"
+      }
+     ],
+     "status": "invest",
+     "tag": "犯罪/司法",
+     "text": "嘉義地檢署指何金松受民雄鄉民代表謝秋香指示，於2026年10月至11月間提供現金，由樁腳以每票500元向選民買票，共查得32票，依選罷法交付賄賂罪嫌聲請羈押，嘉義地院12月12日裁定羈押禁見。案件仍在偵辦，尚未起訴。"
+    }
+   ]
+  },
+  "source": [
+   "https://news.ltn.com.tw/news/life/paper/1782172"
+  ]
+ },
+ {
+  "entryId": "p-2d6c9eff",
+  "name": "林國順",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "補上政黨",
+  "by": "Claude 整理",
+  "before": {
+   "name": "林國順",
+   "aliases": [],
+   "category": "民意代表",
+   "tags": [
+    "犯罪/司法"
+   ],
+   "related": [],
+   "summary": "前萬巒鄉長、屏東縣議員當選人。2026年12月涉賄選遭裁定羈押禁見。",
+   "origin": "manual",
+   "updated": "2026-12-18T04:42:16Z",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "case": "2026屏東縣議員選舉賄選案",
+     "tag": "犯罪/司法",
+     "status": "invest",
+     "text": "萬巒鄉長林國順轉選屏東縣議員當選，屏東地檢署指其涉以茶葉、保溫瓶及期約工程向選民行賄；屏東地院2026年12月15日裁定羈押禁見2個月。尚未起訴。",
+     "sources": [
+      {
+       "pub": "聯合新聞網",
+       "t": "昨領當選證書今收押 萬巒鄉長林國順轉戰縣議員涉送禮、期約工程賄選",
+       "url": "https://udn.com/news/story/7321/9941906",
+       "kind": "news"
+      },
+      {
+       "pub": "自由時報",
+       "t": "屏東議員、鄉長鄉代4當選人涉賄在押 檢將提當選無效之訴",
+       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674890",
+       "kind": "news"
+      }
+     ],
+     "manual": false
+    }
+   ]
+  },
+  "source": [
+   "https://www.nownews.com/news/6895416"
+  ]
+ },
+ {
+  "entryId": "p-98ee373e",
+  "name": "石慶龍",
+  "at": "2026-12-22T03:00:19Z",
+  "reason": "補上政黨",
+  "by": "Claude 整理",
+  "before": {
+   "name": "石慶龍",
+   "aliases": [],
+   "category": "政治人物",
+   "tags": [
+    "犯罪/司法"
+   ],
+   "related": [],
+   "summary": "南投縣議員參選人（當選）。2026年11月涉現金買票遭聲押獲准。",
+   "origin": "manual",
+   "updated": "2026-12-18T04:42:16Z",
+   "events": [
+    {
+     "date": "2026-11-19",
+     "case": "2026南投縣議員選舉賄選案",
+     "tag": "犯罪/司法",
+     "status": "invest",
+     "text": "南投縣議員參選人石慶龍與樁腳涉現金買票，2026年11月遭南投地檢署聲押獲准，他在羈押中當選第六選區議員，至12月17日仍羈押禁見。尚未起訴。",
+     "sources": [
+      {
+       "pub": "自由時報",
+       "t": "南投縣議員當選人石慶龍羈押禁見 縣議會：交保後補宣誓",
+       "url": "https://news.ltn.com.tw/news/Nantou/breakingnews/5676145",
+       "kind": "news"
+      }
+     ],
+     "manual": true
+    }
+   ]
+  },
+  "source": [
+   "https://udn.com/news/story/7321/9889568"
+  ]
+ },
+ {
+  "entryId": "e-baolin",
+  "name": "寶林茶室",
+  "at": "2026-12-22T03:00:49Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "aliases": [
+    "寶林"
+   ],
+   "category": "企業/品牌",
+   "events": [
+    {
+     "date": "2024-03-29",
+     "sources": [
+      {
+       "kind": "gov",
+       "pub": "衛生福利部",
+       "t": "寶林茶室食品中毒案報告",
+       "url": "https://mohw.gov.tw/dl-88241-d43539cc-a5da-42e4-b807-b9550b9ecc21.html"
+      },
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "寶林茶室食物中毒案驗出米酵菌酸",
+       "url": "https://health.udn.com/health/story/6010/7858737"
+      }
+     ],
+     "status": "invest",
+     "tag": "食安",
+     "text": "衛福部確認患者與死者檢體驗出米酵菌酸，食藥署、疾管署與北市衛生局聯合稽查。"
+    },
+    {
+     "date": "2025",
+     "sources": [
+      {
+       "kind": "gov",
+       "pub": "監察院",
+       "t": "寶林茶室事件調查報告",
+       "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/68806"
+      }
+     ],
+     "status": "warn",
+     "tag": "食安",
+     "text": "監察院就35人中毒、6人死亡事件立案調查，檢討主管機關處理。"
+    }
+   ],
+   "name": "寶林茶室",
+   "origin": "seed",
+   "related": [
+    "遠東百貨信義A13",
+    "米酵菌酸",
+    "邦克列酸",
+    "炒粿條"
+   ],
+   "summary": "2024年3月台北信義區餐廳集體食物中毒，35人就醫、6人死亡，國內首見米酵菌酸（邦克列酸）中毒。",
+   "tags": [
+    "食安"
+   ],
+   "updated": "2026-11-26T03:40:00Z"
+  },
+  "source": [
+   "https://www.cna.com.tw/news/asoc/202611120221.aspx",
+   "https://news.tvbs.com.tw/local/4049549"
+  ]
+ },
+ {
+  "entryId": "p-changrs",
+  "name": "常如山",
+  "at": "2026-12-22T03:00:49Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "name": "常如山",
+   "category": "企業人物",
+   "aliases": [
+    "愛爾麗總裁",
+    "愛爾麗創辦人"
+   ],
+   "related": [
+    "愛爾麗醫美集團"
+   ],
+   "summary": "愛爾麗醫美集團創辦人、總裁。2026年針孔偷拍案遭羈押禁見，後遭起訴、求刑14年。",
+   "tags": [
+    "性犯罪"
+   ],
+   "origin": "auto",
+   "updated": "2026-11-26T10:45:00Z",
+   "events": [
+    {
+     "date": "2026-05-07",
+     "case": "愛爾麗偷拍案",
+     "tag": "性犯罪",
+     "status": "invest",
+     "text": "新北地院認有逃亡及勾串、滅證之虞，裁定羈押禁見。",
+     "sources": [
+      {
+       "pub": "台灣英文新聞（中央社）",
+       "t": "愛爾麗3人羈押禁見",
+       "url": "https://www.taiwannews.com.tw/zh/news/6357862",
+       "kind": "news"
+      }
+     ]
+    },
+    {
+     "date": "2026-06-25",
+     "case": "愛爾麗偷拍案",
+     "tag": "性犯罪",
+     "status": "trial",
+     "text": "新北地檢署依無故攝錄性影像、兒少性剝削防制條例等罪起訴，求刑14年。",
+     "sources": [
+      {
+       "pub": "公視新聞",
+       "t": "愛爾麗針孔偷拍案偵結 總裁常如山遭求刑14年",
+       "url": "https://news.pts.org.tw/hotTopic/655",
+       "kind": "news"
+      },
+      {
+       "pub": "自由時報",
+       "t": "新北地檢起訴愛爾麗總裁常如山等人",
+       "url": "https://news.ltn.com.tw/news/life/breakingnews/5485081",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://news.tvbs.com.tw/local/4051675",
+   "https://news.pts.org.tw/article/836069",
+   "https://news.cts.com.tw/cts/local/202611/202611173102071.html"
+  ]
+ },
+ {
+  "entryId": "p-hlujr",
+  "name": "黃呂錦茹",
+  "at": "2026-12-22T03:00:49Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "aliases": [],
+   "category": "政治人物",
+   "events": [
+    {
+     "date": "2025-04-25",
+     "party": "國民黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "TVBS",
+       "t": "黃呂錦茹遭裁定羈押禁見",
+       "url": "https://news.tvbs.com.tw/politics/2850717"
+      }
+     ],
+     "status": "trial",
+     "tag": "犯罪/司法",
+     "text": "台北地院以其涉行使偽造私文書、非法利用個資罪嫌重大，裁定羈押禁見。"
+    },
+    {
+     "date": "2025-08-01",
+     "party": "國民黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "關鍵評論網",
+       "t": "黃呂錦茹認罪 千萬交保",
+       "url": "https://www.thenewslens.com/article/256644"
+      }
+     ],
+     "status": "trial",
+     "tag": "犯罪/司法",
+     "text": "起訴指其為罷免吳思瑤、吳沛憶，於2天內以抄寫黨員名冊等方式偽造5211份提議書，偽造比率過9成；開庭時認罪，以1000萬元交保。"
+    }
+   ],
+   "name": "黃呂錦茹",
+   "origin": "seed",
+   "party": "國民黨",
+   "related": [
+    "國民黨台北市黨部",
+    "初文卿",
+    "姚富文",
+    "罷免連署偽造",
+    "吳思瑤",
+    "吳沛憶"
+   ],
+   "summary": "前國民黨台北市黨部主委。被控指示偽造5211份罷免提議書，依偽造文書、個資法起訴，已認罪。",
+   "tags": [
+    "犯罪/司法"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "source": [
+   "https://money.udn.com/money/story/7307/9910816",
+   "https://tw.news.yahoo.com/%E5%A4%A7%E7%BD%B7%E5%85%8D%E6%B6%89%E9%80%A0%E5%81%87%E5%90%8D%E5%86%8A%E8%B5%B7%E8%A8%B4-%E9%BB%83%E5%91%82%E9%8C%A6%E8%8C%B9%E7%8D%B2%E5%87%86%E8%A7%A3%E9%99%A4%E7%A7%91%E6%8A%80%E7%9B%A3%E6%8E%A7-%E8%B5%B4%E5%8C%97%E9%99%A2%E6%8B%86%E9%99%A4%E9%9B%BB%E5%AD%90%E6%89%8B%E9%90%B6-073400461.html",
+   "https://www.mirrormedia.mg/external/setn_1947301"
+  ]
+ },
+ {
+  "entryId": "a-d32164e7",
+  "name": "台灣人壽",
+  "at": "2026-12-22T03:00:49Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "name": "台灣人壽",
+   "aliases": [
+    "台壽"
+   ],
+   "category": "企業/品牌",
+   "tags": [
+    "資安"
+   ],
+   "related": [
+    "中信金控"
+   ],
+   "summary": "台灣人壽於2026年12月4日發現行動投保建議書系統遭未經授權存取，導致部分保戶之姓名、身分證字號、地址及電話等個人資料外洩，初估約54萬筆資料受影響；母公司中",
+   "origin": "auto",
+   "updated": "2026-12-22T03:00:49Z",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "tag": "資安",
+     "status": "report",
+     "text": "台灣人壽於2026年12月4日發現行動投保建議書系統遭未經授權存取，導致部分保戶之姓名、身分證字號、地址及電話等個人資料外洩，初估約54萬筆資料受影響；母公司中信金控於12月6日代為發布重大訊息並通報主管機關。",
+     "sources": [
+      {
+       "pub": "中央社",
+       "t": "台壽資安事件涉客戶個資 籲民眾留意冒名聯繫或詐騙",
+       "url": "https://www.cna.com.tw/news/afe/202612060114.aspx",
+       "kind": "news"
+      },
+      {
+       "pub": "聯合新聞網",
+       "t": "台壽資安事件涉客戶個資 籲民眾留意冒名聯繫或詐騙",
+       "url": "https://udn.com/news/story/7239/9923395",
+       "kind": "news"
+      }
+     ],
+     "case": "行動投保系統個資外洩案"
+    }
+   ]
+  },
+  "source": [
+   "https://finance.ettoday.net/news/3284293",
+   "https://money.udn.com/money/story/5613/9928038"
+  ]
+ },
+ {
+  "entryId": "p-chenop",
+  "name": "陳歐珀",
+  "at": "2026-12-22T03:00:49Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "aliases": [],
+   "category": "民意代表",
+   "events": [
+    {
+     "date": "2026-04-14",
+     "party": "民進黨",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "公視新聞",
+       "t": "陳歐珀涉貪一審判16年",
+       "url": "https://news.pts.org.tw/article/803571"
+      },
+      {
+       "kind": "news",
+       "pub": "TVBS",
+       "t": "陳歐珀一審遭判16年 民進黨送廉政會",
+       "url": "https://news.tvbs.com.tw/politics/3177593"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "台北地院依不違背職務收受賄賂及不正利益、利用職務機會詐取財物等罪合併執行16年、褫奪公權6年；妻徐慧諭判4年6月。可上訴。"
+    }
+   ],
+   "name": "陳歐珀",
+   "origin": "seed",
+   "party": "民進黨",
+   "related": [
+    "徐慧諭",
+    "聯興國際物流",
+    "商港法",
+    "UBER案",
+    "洪英正"
+   ],
+   "summary": "民進黨前立委。收受物流、租車業者賄款並詐領助理費，不法所得逾800萬元，一審判16年。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "source": [
+   "https://udn.com/news/story/7321/9929891",
+   "https://tw.news.yahoo.com/%E6%B0%91%E9%80%B2%E9%BB%A8%E5%89%8D%E7%AB%8B%E5%A7%94%E9%99%B3%E6%AD%90%E7%8F%80%E6%B6%89%E8%B2%AA-%E5%AF%A9%E5%88%A416%E5%B9%B4-%E4%BB%96%E4%BA%8C%E5%AF%A9%E4%B8%8D%E8%AA%8D%E6%B6%89%E8%B2%AA-%E5%83%85%E8%AA%8D%E5%81%BD%E6%96%87-123000196.html",
+   "https://tw.news.yahoo.com/%E6%B6%89%E8%B2%AA801%E8%90%AC-%E5%AF%A9%E5%88%A416%E5%B9%B4-%E9%99%B3%E6%AD%90%E7%8F%80%E4%B8%8A%E8%A8%B4%E4%BB%8D%E5%96%8A-%E6%B2%92%E6%94%B6%E8%B3%84-%E8%BE%AF%E7%A7%81%E8%81%98%E5%8A%A9%E7%90%86%E5%B0%B1%E8%8A%B1600%E8%90%AC-085028238.html"
+  ]
+ },
+ {
+  "entryId": "p-wukq",
+  "name": "吳克群",
+  "at": "2026-12-22T03:00:49Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "name": "吳克群",
+   "aliases": [],
+   "category": "藝人/公眾人物",
+   "tags": [
+    "涉中"
+   ],
+   "related": [
+    "明道",
+    "中國文聯"
+   ],
+   "summary": "歌手。2026年12月8日以「正式代表」身分赴北京出席中國文聯第十二次全國代表大會，陸委會表示將依兩岸條例查處。",
+   "origin": "manual",
+   "updated": "2026-12-18T04:42:16Z",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "case": "中國文聯第十二次全國代表大會",
+     "tag": "涉中",
+     "status": "report",
+     "text": "歌手吳克群與明道以「正式代表」身分出席2026年12月8日在北京人民大會堂舉行的中國文聯第十二次全國代表大會。陸委會表示若認定違反兩岸條例最高可罰50萬元，吳克群回應願意承擔。",
+     "sources": [
+      {
+       "pub": "新頭殼",
+       "t": "吳克群出席中國文聯 卓榮泰：也曾有立委地方首長排排站、沒台灣立場",
+       "url": "https://newtalk.tw/news/view/2026-12-11/1076493",
+       "kind": "news"
+      },
+      {
+       "pub": "聯合新聞網",
+       "t": "明道、吳克群出席陸文聯大會惹議 朱延平談台藝人赴陸：要知道分寸",
+       "url": "https://udn.com/news/story/7331/9936618",
+       "kind": "news"
+      },
+      {
+       "pub": "鏡週刊（三立新聞）",
+       "t": "吳克群不怕罰！邱議瑩：修法撤銷國籍",
+       "url": "https://www.mirrormedia.mg/external/setn_1953200",
+       "kind": "news"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "case": "中國文聯第十二次全國代表大會",
+     "tag": "涉中",
+     "status": "invest",
+     "text": "陸委會2026年12月17日表示，吳克群以正式代表身分參加中國文聯全國代表大會，將依兩岸人民關係條例第33條開罰（最高50萬元），會先給予陳述意見機會。尚未作成處分。",
+     "sources": [
+      {
+       "pub": "自由時報",
+       "t": "陸委會將開罰吳克群、明道 梁文傑痛批：跟加入共青團差不多",
+       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676028",
+       "kind": "news"
+      },
+      {
+       "pub": "中央社",
+       "t": "吳克群出席中國文聯大會 陸委會：依兩岸條例查處",
+       "url": "https://www.cna.com.tw/news/acn/202612160287.aspx",
+       "kind": "news"
+      }
+     ],
+     "manual": false
+    }
+   ]
+  },
+  "source": [
+   "https://www.cna.com.tw/news/acn/202612160287.aspx",
+   "https://tw.news.yahoo.com/%E8%97%9D%E4%BA%BA%E5%90%B3%E5%85%8B%E7%BE%A4%E5%87%BA%E5%B8%AD%E6%96%87%E8%81%AF%E5%A4%A7%E6%9C%83-%E7%BD%B0%E5%86%8D%E5%A4%9A%E9%83%BD%E9%A1%98%E6%84%8F-%E9%99%B8%E5%A7%94%E6%9C%83-%E4%BE%9D%E5%85%A9%E5%B2%B8%E6%A2%9D%E4%BE%8B%E6%9F%A5%E8%99%95-120038378.html"
+  ]
+ },
+ {
+  "entryId": "x-3c215d8466",
+  "name": "白玉如",
+  "at": "2026-12-22T03:00:49Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "name": "白玉如",
+   "aliases": [],
+   "category": "民意代表",
+   "party": "國民黨",
+   "partyNote": "2026年參選登記：國民黨（犯案當時政黨未逐案核實）",
+   "tags": [
+    "犯罪/司法"
+   ],
+   "related": [
+    "彰化縣議員"
+   ],
+   "summary": "2026年彰化縣議員參選人（國民黨）。1筆司法紀錄，最重：當選無效判決。",
+   "origin": "auto",
+   "updated": "2026-11-26T04:55:56Z",
+   "events": [
+    {
+     "date": "2010-06-09",
+     "case": "臺灣高等法院臺中分院99年度選上字第2號（一審臺灣彰化地方法院99年度選字第4號）",
+     "tag": "犯罪/司法",
+     "status": "civil",
+     "text": "當選無效之訴：。審級：。〔彙整自 council2026.taiwangogo.tw（時代力量管理、台灣前進製作）〕",
+     "sources": [
+      {
+       "pub": "司法院裁判書系統",
+       "t": "臺灣高等法院臺中分院99年度選上字第2號（一審臺灣彰化地方法院99年度選字第4號）",
+       "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CHDV%2C99%2C%E9%81%B8%2C4%2C20100609%2C2",
+       "kind": "court"
+      },
+      {
+       "pub": "司法院裁判書系統",
+       "t": "臺灣高等法院臺中分院99年度選上字第2號（一審臺灣彰化地方法院99年度選字第4號）",
+       "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2C99%2C%E9%81%B8%E4%B8%8A%2C2%2C20100914%2C1",
+       "kind": "court"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://www.cna.com.tw/news/asoc/202612180297.aspx",
+   "https://news.ltn.com.tw/topic/%E8%B2%AA%E6%B1%A1"
+  ]
+ },
+ {
+  "entryId": "p-tanjm",
+  "name": "譚俊明",
+  "at": "2026-12-22T03:00:49Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "name": "譚俊明",
+   "category": "其他",
+   "aliases": [],
+   "related": [],
+   "tags": [
+    "涉中"
+   ],
+   "summary": "與同案軍人涉遭中國吸收、刺探並交付軍事機密，2026年4月高院判有罪。",
+   "origin": "auto",
+   "updated": "2026-11-27T13:56:05Z",
+   "events": [
+    {
+     "date": "2026-07-01",
+     "case": "退役／現役軍人洩密案",
+     "tag": "涉中",
+     "status": "final",
+     "text": "高等法院2026年4月15日依國安法等罪判處7年2月（可上訴）；最高法院7月1日駁回上訴，全案確定。 為退役軍官。",
+     "sources": [
+      {
+       "pub": "關鍵評論網",
+       "t": "高院判6名現退役軍人刺探交付軍事機密有罪",
+       "url": "https://www.thenewslens.com/article/266667",
+       "kind": "news"
+      },
+      {
+       "pub": "新頭殼（中央社）",
+       "t": "最高院判決：王文豪、譚俊明、呂芳契定讞，3人發回",
+       "url": "https://newtalk.tw/news/view/2026-07-02/1044799",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://www.chinatimes.com/realtimenews/20261218001781-260402",
+   "https://udn.com/news/story/10930/9949542"
+  ]
+ }
+]
