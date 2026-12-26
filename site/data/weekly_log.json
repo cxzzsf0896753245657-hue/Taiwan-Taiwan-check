@@ -1,152 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T08:00:52Z",
-   "model": "gemini-3.8-flash",
-   "topics": [
-    {
-     "id": "food-recall",
-     "error": "The read operation timed out"
-    },
-    {
-     "id": "food-poison",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "kmt",
-     "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-     "id": "dpp",
-     "error": "The read operation timed out"
-    },
-    {
-     "id": "tpp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "indep",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "china",
-     "found": 2,
-     "accepted": 2
-    },
-    {
-     "id": "cyber",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "fraud",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "harass",
-     "found": 1,
-     "accepted": 1
-    },
-    {
-     "id": "sexcrime",
-     "error": "The read operation timed out"
-    },
-    {
-     "id": "gender",
-     "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-     "id": "corp",
-     "found": 0,
-     "accepted": 0
-    },
-    {
-     "id": "celeb",
-     "found": 0,
-     "accepted": 0
-    }
-   ],
-   "accepted": [
-    {
-     "name": "陳力新",
-     "tag": "犯罪/司法",
-     "status": "trial",
-     "verified": true
-    },
-    {
-     "name": "林宸佑",
-     "tag": "涉中",
-     "status": "trial",
-     "verified": true
-    },
-    {
-     "name": "徐春鶯",
-     "tag": "涉中",
-     "status": "guilty",
-     "verified": true
-    },
-    {
-     "name": "邱薏瑄",
-     "tag": "貪污",
-     "status": "guilty",
-     "verified": true
-    },
-    {
-     "name": "蕭宇成",
-     "tag": "性騷擾",
-     "status": "admin",
-     "verified": true
-    },
-    {
-     "name": "寶林茶室",
-     "tag": "食安",
-     "status": "guilty",
-     "verified": true
-    }
-   ],
-   "rejected": [],
-   "tracked": [
-    {
-     "name": "楊重源",
-     "accepted": 0
-    },
-    {
-     "name": "絕對能源集團",
-     "accepted": 0
-    },
-    {
-     "name": "鴻翰創意（曾鴻益）",
-     "accepted": 0
-    },
-    {
-     "name": "賴柏宇",
-     "accepted": 0
-    },
-    {
-     "name": "何金松",
-     "accepted": 0
-    },
-    {
-     "name": "寶林茶室",
-     "accepted": 1
-    },
-    {
-     "name": "賓漢香料",
-     "accepted": 0
-    },
-    {
-     "name": "陳超明",
-     "accepted": 0
-    }
-   ],
-   "mode": "news",
-   "holdings": []
-  },
-  {
    "at": "2026-12-16T04:52:39Z",
    "model": "gemini-3.8-flash",
    "topics": [
@@ -2283,6 +2137,188 @@
    ],
    "mode": "news",
    "holdings": []
+  },
+  {
+   "at": "2026-12-26T16:41:28Z",
+   "model": "gemini-3.8-flash",
+   "topics": [
+    {
+     "id": "food-recall",
+     "error": "The read operation timed out"
+    },
+    {
+     "id": "food-poison",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "kmt",
+     "found": 2,
+     "accepted": 1
+    },
+    {
+     "id": "dpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "tpp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "indep",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "china",
+     "found": 3,
+     "accepted": 0
+    },
+    {
+     "id": "china-trip",
+     "found": 1,
+     "accepted": 0
+    },
+    {
+     "id": "cyber",
+     "found": 2,
+     "accepted": 2
+    },
+    {
+     "id": "fraud",
+     "found": 1,
+     "accepted": 1
+    },
+    {
+     "id": "harass",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "sexcrime",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "gender",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "corp",
+     "found": 0,
+     "accepted": 0
+    },
+    {
+     "id": "celeb",
+     "found": 0,
+     "accepted": 0
+    }
+   ],
+   "accepted": [
+    {
+     "name": "翁語含",
+     "tag": "犯罪/司法",
+     "status": "trial",
+     "verified": true
+    },
+    {
+     "name": "雄獅旅行社",
+     "tag": "資安",
+     "status": "report",
+     "verified": false
+    },
+    {
+     "name": "晶豪科技",
+     "tag": "資安",
+     "status": "report",
+     "verified": false
+    },
+    {
+     "name": "圓夢國際集團",
+     "tag": "詐騙",
+     "status": "guilty",
+     "verified": false
+    }
+   ],
+   "rejected": [
+    {
+     "topic": "國民黨籍民意代表與政治人物",
+     "name": "古秀英",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "鄭明嘉",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "胡鵬年",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "涉中與國安",
+     "name": "翁語含",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "赴中出席活動",
+     "name": "翁語含",
+     "reason": "重複（已有相同來源或事件）"
+    },
+    {
+     "topic": "追蹤：黃俊哲",
+     "name": "黃俊哲",
+     "reason": "重複（已有相同來源或事件）"
+    }
+   ],
+   "tracked": [
+    {
+     "name": "好菌好俊康普茶",
+     "accepted": 0
+    },
+    {
+     "name": "陳敏政",
+     "accepted": 0
+    },
+    {
+     "name": "胡繼堯",
+     "accepted": 0
+    },
+    {
+     "name": "王文宗",
+     "accepted": 0
+    },
+    {
+     "name": "王詩媛",
+     "accepted": 0
+    },
+    {
+     "name": "邱瑞蓮",
+     "accepted": 0
+    },
+    {
+     "name": "陳文中（邱瑞蓮丈夫）",
+     "accepted": 0
+    },
+    {
+     "name": "陳賴素美",
+     "accepted": 0
+    },
+    {
+     "name": "黃俊哲",
+     "accepted": 0
+    },
+    {
+     "name": "林世宗",
+     "accepted": 0
+    }
+   ],
+   "mode": "news",
+   "holdings": []
   }
  ],
  "checked": {
@@ -2355,16 +2391,16 @@
   "白珮茹": "2026-12-25T17:24:48Z",
   "長谷農產有限公司（三英朝天椒辣椒粉）": "2026-12-25T17:24:48Z",
   "清六食堂": "2026-12-25T17:24:48Z",
-  "好菌好俊康普茶": "2026-12-13T02:23:51Z",
-  "陳敏政": "2026-12-13T02:23:51Z",
-  "胡繼堯": "2026-12-13T02:23:51Z",
-  "王文宗": "2026-12-13T02:23:51Z",
-  "王詩媛": "2026-12-14T02:13:18Z",
-  "邱瑞蓮": "2026-12-14T02:13:18Z",
-  "陳文中（邱瑞蓮丈夫）": "2026-12-14T02:13:18Z",
-  "陳賴素美": "2026-12-14T02:13:18Z",
-  "黃俊哲": "2026-12-14T02:13:18Z",
-  "林世宗": "2026-12-14T02:13:18Z",
+  "好菌好俊康普茶": "2026-12-26T16:41:28Z",
+  "陳敏政": "2026-12-26T16:41:28Z",
+  "胡繼堯": "2026-12-26T16:41:28Z",
+  "王文宗": "2026-12-26T16:41:28Z",
+  "王詩媛": "2026-12-26T16:41:28Z",
+  "邱瑞蓮": "2026-12-26T16:41:28Z",
+  "陳文中（邱瑞蓮丈夫）": "2026-12-26T16:41:28Z",
+  "陳賴素美": "2026-12-26T16:41:28Z",
+  "黃俊哲": "2026-12-26T16:41:28Z",
+  "林世宗": "2026-12-26T16:41:28Z",
   "劉韋呈": "2026-12-14T02:13:18Z",
   "謝清炎": "2026-12-14T02:13:18Z",
   "葉宜秀": "2026-12-14T02:13:18Z",
