@@ -2682,7 +2682,110 @@
    "created": "2026-12-26T16:41:28Z",
    "stage": "ai",
    "origin": "weekly"
+  },
+  {
+   "name": "DANI綜合胡椒粒鹽",
+   "aliases": [
+    "西班牙DANI綜合胡椒粒鹽"
+   ],
+   "category": "食品/產品",
+   "related": [],
+   "summary": "西班牙調味料「DANI綜合胡椒粒鹽」因疑含有劇毒雞母珠種子，經歐盟通報後食藥署公告列為回收警訊，台北市衛生局等主管機關派員稽查下游通路並監督下架回收。",
+   "verified": true,
+   "event": {
+    "date": "2026-12-27",
+    "tag": "食安",
+    "status": "admin",
+    "text": "西班牙調味料「DANI綜合胡椒粒鹽」因疑含有劇毒雞母珠種子，經歐盟通報後食藥署公告列為回收警訊，台北市衛生局等主管機關派員稽查下游通路並監督下架回收。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "西國胡椒鹽疑含劇毒雞母珠種子 北市進貨125瓶回收下架46瓶",
+      "url": "https://www.cna.com.tw/news/aloc/202612270158.aspx",
+      "kind": "news"
+     },
+     {
+      "pub": "自由時報",
+      "t": "西國胡椒鹽疑含劇毒雞母珠種子 北市進貨125瓶回收下架46瓶",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5685285",
+      "kind": "news"
+     },
+     {
+      "pub": "TVBS新聞網",
+      "t": "台北有進貨！胡椒鹽疑含「劇毒種子」 79罐已售出急回收",
+      "url": "https://news.tvbs.com.tw/life/4071359",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "DANI綜合胡椒粒鹽疑混入雞母珠種子回收案",
+    "inbox": "wk-20261228-1"
+   },
+   "id": "wk-20261228-1",
+   "created": "2026-12-27T17:08:19Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "智富新時代",
+   "aliases": [
+    "智富新時代投資網站"
+   ],
+   "category": "App/科技",
+   "related": [],
+   "summary": "詐騙集團設立假投資網站「智富新時代」並透過通訊軟體誘騙民眾註冊投資，先後詐取1398萬餘元。台中地方法院一審依三人以上共同詐欺取財罪判處涉案車手有期徒刑3年6月",
+   "verified": false,
+   "event": {
+    "date": "2026-12-27",
+    "tag": "詐騙",
+    "status": "guilty",
+    "text": "詐騙集團設立假投資網站「智富新時代」並透過通訊軟體誘騙民眾註冊投資，先後詐取1398萬餘元。台中地方法院一審依三人以上共同詐欺取財罪判處涉案車手有期徒刑3年6月。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "台中女被騙1398萬 62歲女車手未拿半毛報酬仍重判3年6月",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5685050",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "智富新時代假投資詐騙案",
+    "inbox": "wk-20261228-2"
+   },
+   "id": "wk-20261228-2",
+   "created": "2026-12-27T17:08:19Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "徐春鶯",
+   "aliases": [],
+   "category": "政治人物",
+   "related": [],
+   "summary": "前新住民團體負責人徐春鶯因涉嫌違反反滲透法遭檢方起訴，一審經法院判處有期徒刑7年。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-27",
+    "tag": "涉中",
+    "status": "guilty",
+    "text": "前新住民團體負責人徐春鶯因涉嫌違反反滲透法遭檢方起訴，一審經法院判處有期徒刑7年。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "2026新住民10大新聞 總預算未審、李貞秀遭民眾黨開除入列",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685180",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "反滲透法案",
+    "inbox": "wk-20261228-3"
+   },
+   "id": "wk-20261228-3",
+   "created": "2026-12-27T17:08:19Z",
+   "stage": "ai",
+   "origin": "weekly"
   }
  ],
- "updated": "2026-12-26T16:41:28Z"
+ "updated": "2026-12-27T17:08:19Z"
 }
