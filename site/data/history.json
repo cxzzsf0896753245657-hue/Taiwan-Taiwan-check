@@ -3005,5 +3005,191 @@
    "https://www.chinatimes.com/realtimenews/20261218001781-260402",
    "https://udn.com/news/story/10930/9949542"
   ]
+ },
+ {
+  "entryId": "e-shencj",
+  "name": "沈慶京",
+  "at": "2026-12-28T22:07:22Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "aliases": [
+    "威京集團主席"
+   ],
+   "category": "企業人物",
+   "events": [
+    {
+     "date": "2026-03-26",
+     "sources": [
+      {
+       "kind": "news",
+       "pub": "聯合新聞網",
+       "t": "柯文哲涉貪一審判17年",
+       "url": "https://udn.com/news/story/7315/9433567"
+      }
+     ],
+     "status": "guilty",
+     "tag": "貪污",
+     "text": "京華城案一審判刑10年、褫奪公權5年，可上訴。"
+    }
+   ],
+   "name": "沈慶京",
+   "origin": "seed",
+   "related": [
+    "威京集團",
+    "京華城",
+    "柯文哲",
+    "朱亞虎"
+   ],
+   "summary": "威京集團主席，京華城案被認定為行賄方。",
+   "tags": [
+    "貪污"
+   ],
+   "updated": "2026-11-26T04:26:27Z"
+  },
+  "source": [
+   "https://www.cna.com.tw/news/asoc/202611090244.aspx",
+   "https://tw.news.yahoo.com/%E6%B6%89%E8%A1%8C%E8%B3%84%E6%9F%AF%E6%96%87%E5%93%B2-%E6%B2%88%E6%85%B6%E4%BA%AC%E6%83%B3%E8%A7%A3%E9%99%A4%E7%A7%91%E6%8E%A7-%E5%85%A8%E5%8F%B0%E8%B7%91-%E9%AB%98%E9%99%A2%E9%A7%81%E5%9B%9E-%E6%9C%AA%E9%99%90%E5%88%B6%E5%8F%AA%E8%83%BD%E7%95%99%E5%9C%A8%E5%8F%B0%E5%8C%97-072526077.html",
+   "https://udn.com/news/story/7321/9867158"
+  ]
+ },
+ {
+  "entryId": "a-e344ccf6",
+  "name": "香港鎔耀資訊顧問公司",
+  "at": "2026-12-28T22:07:22Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "name": "香港鎔耀資訊顧問公司",
+   "aliases": [
+    "鎔耀"
+   ],
+   "category": "企業/品牌",
+   "tags": [
+    "詐騙"
+   ],
+   "related": [],
+   "summary": "檢調接獲檢舉，香港鎔耀資訊顧問公司未在台辦理登記，涉嫌自2019年起推出黃金、外匯代操及虛擬貨幣等投資專案，宣稱保本及最高15%年報酬率，7年間非法吸金逾9.3…",
+   "origin": "auto",
+   "updated": "2026-12-22T03:00:49Z",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "tag": "詐騙",
+     "status": "invest",
+     "text": "檢調接獲檢舉，香港鎔耀資訊顧問公司未在台辦理登記，涉嫌自2019年起推出黃金、外匯代操及虛擬貨幣等投資專案，宣稱保本及最高15%年報酬率，7年間非法吸金逾9.3億元。台北地檢署於2026年12月17日指揮調查局兵分24路搜索，並約談12名涉案幹部與業務員移送複訊，全案朝違反銀行法及詐欺罪嫌偵辦。",
+     "sources": [
+      {
+       "pub": "中央社",
+       "t": "代操黃金外匯及虛擬幣專案吸金逾9億 檢調約談12人",
+       "url": "https://www.cna.com.tw/news/asoc/202612170286.aspx",
+       "kind": "news"
+      },
+      {
+       "pub": "自由時報",
+       "t": "涉吸金9.3億！檢調24路搜索港商「鎔耀」 在台負責人已出境",
+       "url": "https://news.ltn.com.tw/news/society/breakingnews/5675972",
+       "kind": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "source": [
+   "https://udn.com/news/story/7321/9950134",
+   "https://news.ttv.com.tw/news/11512180012800N"
+  ]
+ },
+ {
+  "entryId": "c-369b3f7e",
+  "name": "涮乃葉竹北遠百店",
+  "at": "2026-12-28T22:07:22Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "name": "涮乃葉竹北遠百店",
+   "aliases": [
+    "涮乃葉"
+   ],
+   "category": "企業/品牌",
+   "tags": [
+    "食安"
+   ],
+   "related": [],
+   "summary": "火鍋連鎖分店。2026年12月食藥署抽驗蚵白菜檢出芬普尼，不符規定。",
+   "origin": "manual",
+   "updated": "2026-12-18T04:42:16Z",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "case": "食藥署蔬菜農藥殘留稽查",
+     "tag": "食安",
+     "status": "admin",
+     "text": "食藥署2026年12月10日公布蔬菜農藥殘留稽查結果，涮乃葉竹北遠百店的蚵白菜檢出芬普尼0.005ppm，不符規定，由地方衛生局依法處辦。",
+     "sources": [
+      {
+       "pub": "中央社",
+       "t": "食藥署稽查蔬菜農藥殘留 知名店家上榜",
+       "url": "https://www.cna.com.tw/news/ahel/202612100249.aspx",
+       "kind": "news"
+      }
+     ],
+     "manual": true
+    }
+   ]
+  },
+  "source": [
+   "https://udn.com/news/story/7266/9955040",
+   "https://news.tvbs.com.tw/life/4068750"
+  ]
+ },
+ {
+  "entryId": "a-15a0aa91",
+  "name": "DANI綜合胡椒粒鹽",
+  "at": "2026-12-28T22:07:22Z",
+  "reason": "自動收集的事件整理併入",
+  "by": "定期整理",
+  "before": {
+   "name": "DANI綜合胡椒粒鹽",
+   "aliases": [
+    "西班牙DANI綜合胡椒粒鹽"
+   ],
+   "category": "食品/產品",
+   "tags": [
+    "食安"
+   ],
+   "related": [],
+   "summary": "衛福部食藥署接獲歐盟通報，西班牙調味料「DANI綜合胡椒粒鹽」疑混入劇毒雞母珠種子，於2026年12月24日將該產品列為國外消費紅綠燈中度風險黃燈，並要求國內輸",
+   "origin": "auto",
+   "updated": "2026-12-28T22:07:22Z",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "tag": "食安",
+     "status": "admin",
+     "text": "衛福部食藥署接獲歐盟通報，西班牙調味料「DANI綜合胡椒粒鹽」疑混入劇毒雞母珠種子，於2026年12月24日將該產品列為國外消費紅綠燈中度風險黃燈，並要求國內輸入業者啟動自主下架回收。",
+     "sources": [
+      {
+       "pub": "中央社",
+       "t": "西班牙胡椒鹽疑含劇毒雞母珠種子 食藥署示警列回收",
+       "url": "https://www.cna.com.tw/news/ahel/202612250142.aspx",
+       "kind": "news"
+      },
+      {
+       "pub": "聯合新聞網",
+       "t": "西班牙調味料摻劇毒「雞母珠種子」 食藥署曝國內產品外觀籲民眾勿買",
+       "url": "https://udn.com/news/story/7266/9962178",
+       "kind": "news"
+      }
+     ],
+     "case": "DANI綜合胡椒粒鹽混入雞母珠種子回收案"
+    }
+   ]
+  },
+  "source": [
+   "https://www.cna.com.tw/news/aloc/202612270158.aspx",
+   "https://news.ltn.com.tw/news/society/breakingnews/5685285",
+   "https://news.tvbs.com.tw/life/4071359"
+  ]
  }
 ]
