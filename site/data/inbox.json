@@ -2348,7 +2348,462 @@
    "created": "2026-12-28T21:11:37Z",
    "stage": "ai",
    "origin": "weekly"
+  },
+  {
+   "name": "DANI綜合胡椒粒鹽",
+   "aliases": [
+    "西班牙DANI綜合胡椒粒鹽"
+   ],
+   "category": "食品/產品",
+   "related": [],
+   "summary": "衛福部食藥署接獲歐盟通報，西班牙進口「DANI綜合胡椒粒鹽」疑混入劇毒雞母珠種子（相思豆），已要求業者自主下架回收；台北市衛生局於2026年12月完成稽查並下架",
+   "verified": true,
+   "event": {
+    "date": "2026-12-27",
+    "tag": "食安",
+    "status": "admin",
+    "text": "衛福部食藥署接獲歐盟通報，西班牙進口「DANI綜合胡椒粒鹽」疑混入劇毒雞母珠種子（相思豆），已要求業者自主下架回收；台北市衛生局於2026年12月完成稽查並下架回收46瓶。",
+    "sources": [
+     {
+      "pub": "元氣網",
+      "t": "西班牙胡椒粒鹽藏劇毒！各縣市衛生局急下架 北市已售近80罐",
+      "url": "https://health.udn.com/health/story/5999/9964944",
+      "kind": "news"
+     },
+     {
+      "pub": "Yahoo奇摩新聞",
+      "t": "西班牙胡椒鹽疑含劇毒雞母珠種子 北市回收下架46瓶 已售出79瓶",
+      "url": "https://tw.news.yahoo.com/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%83%A1%E6%A4%92%E9%B9%BD%E7%96%91%E5%90%AB%E5%8A%87%E6%AF%92%E9%9B%9E%E6%AF%8D%E7%8F%A0%E7%A8%AE%E5%AD%90-%E5%8C%97%E5%B8%82%E5%9B%9E%E6%94%B6%E4%B8%8B%E6%9E%B646%E7%93%B6-%E5%B7%B2%E5%94%AE%E5%87%BA79%E7%93%B6-121346829.html",
+      "kind": "news"
+     },
+     {
+      "pub": "鏡週刊",
+      "t": "西班牙胡椒粒鹽恐混「劇毒種子」！北市已售79罐 各縣市急下架",
+      "url": "https://www.mirrormedia.mg/external/mirrordaily_106465",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "西班牙DANI綜合胡椒粒鹽混入雞母珠種子案",
+    "inbox": "wk-20261230-1"
+   },
+   "id": "wk-20261230-1",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "鍋爸涮涮鍋",
+   "aliases": [
+    "鍋霸有限公司"
+   ],
+   "category": "企業/品牌",
+   "related": [],
+   "summary": "台北市衛生局2026年12月29日公布火鍋業者食材抽驗結果，鍋爸涮涮鍋南京店之純花生粉檢出黃麴毒素與赭麴毒素超標，青江菜及白蘿蔔亦檢出農藥殘留過量，衛生局已要求",
+   "verified": true,
+   "event": {
+    "date": "2026-12-29",
+    "tag": "食安",
+    "status": "admin",
+    "text": "台北市衛生局2026年12月29日公布火鍋業者食材抽驗結果，鍋爸涮涮鍋南京店之純花生粉檢出黃麴毒素與赭麴毒素超標，青江菜及白蘿蔔亦檢出農藥殘留過量，衛生局已要求下架違規產品並移由轄管衛生局追查開罰。",
+    "sources": [
+     {
+      "pub": "風傳媒",
+      "t": "又有毒蔬菜！台灣人愛吃2青菜驗出農藥超標，富樂、辛殿都上榜，11家店不合格名單一次看",
+      "url": "https://www.storm.mg/lifestyle/11195402",
+      "kind": "news"
+     },
+     {
+      "pub": "健康2.0",
+      "t": "北市火鍋食材抽驗青江菜農藥殘留違規最多 多家知名火鍋店都有",
+      "url": "https://health.tvbs.com.tw/nutrition/368440",
+      "kind": "news"
+     },
+     {
+      "pub": "今周刊",
+      "t": "無老鍋、辛殿、momo壽喜燒食材出包！白蘿蔔、青江菜殺蟲劑殘留超標，板豆腐添加防腐劑…衛生局勒令下架",
+      "url": "https://www.businesstoday.com.tw/article/category/183030/post/202612290029/",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "2026年台北市火鍋食材抽驗違規案",
+    "inbox": "wk-20261230-2"
+   },
+   "id": "wk-20261230-2",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "鄭正鈐",
+   "aliases": [],
+   "category": "民意代表",
+   "related": [],
+   "summary": "新北地檢署因國民黨立委鄭正鈐疑涉貪瀆案件，指揮調查局搜索其國會辦公室及新竹服務處，並約談相關被告與證人，全案朝違反貪污治罪條例方向偵辦。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-28",
+    "tag": "貪污",
+    "status": "invest",
+    "text": "新北地檢署因國民黨立委鄭正鈐疑涉貪瀆案件，指揮調查局搜索其國會辦公室及新竹服務處，並約談相關被告與證人，全案朝違反貪污治罪條例方向偵辦。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "涉犯貪污治罪條例 國民黨立委鄭正鈐被搜索約談",
+      "url": "https://tw.news.yahoo.com/%E6%B6%89%E7%8A%AF%E8%B2%AA%E6%B1%A1%E6%B2%BB%E7%BD%AA%E6%A2%9D%E4%BE%8B-%E5%9C%8B%E6%B0%91%E9%BB%A8%E7%AB%8B%E5%A7%94%E9%84%AD%E6%AD%A3%E9%88%90%E8%A2%AB%E6%90%9C%E7%B4%A2%E7%B4%84%E8%AB%87-213000853.html",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "國會辦公室涉貪案",
+    "party": "國民黨",
+    "inbox": "wk-20261230-3"
+   },
+   "id": "wk-20261230-3",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "黃國昌",
+   "aliases": [],
+   "category": "民意代表",
+   "related": [
+    "許甫"
+   ],
+   "summary": "民進黨立委許智傑先前因不滿被指稱未參與財劃法表決並與他人聚餐，對黃國昌及許甫提告妨害名譽。後因許智傑向檢方撤回告訴，台北地檢署於2026年12月偵結給予不起訴處",
+   "verified": true,
+   "event": {
+    "date": "2026-12-29",
+    "tag": "犯罪/司法",
+    "status": "clear",
+    "text": "民進黨立委許智傑先前因不滿被指稱未參與財劃法表決並與他人聚餐，對黃國昌及許甫提告妨害名譽。後因許智傑向檢方撤回告訴，台北地檢署於2026年12月偵結給予不起訴處分。",
+    "sources": [
+     {
+      "pub": "鏡週刊",
+      "t": "許智傑告黃國昌、許甫 一原因檢不起訴",
+      "url": "https://www.mirrormedia.mg/external/setn_1963679",
+      "kind": "news"
+     },
+     {
+      "pub": "NOWnews今日新聞",
+      "t": "黃國昌曝許智傑「偷撤告」！獲不起訴反嗆：當時不是很囂張？",
+      "url": "https://www.nownews.com/news/6904577",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "許智傑提告妨害名譽案",
+    "party": "民眾黨",
+    "inbox": "wk-20261230-4"
+   },
+   "id": "wk-20261230-4",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "黃士駿",
+   "aliases": [],
+   "category": "民意代表",
+   "related": [
+    "潘姓樁腳",
+    "張姓樁腳"
+   ],
+   "summary": "宜蘭縣議員當選人黃士駿涉嫌於選前以每戶1萬元或每票1000元代價買票，並以「借廁所」為由將賄款藏於馬桶水箱，宜蘭地檢署偵結，依違反公職人員選舉罷免法起訴黃士駿及",
+   "verified": true,
+   "event": {
+    "date": "2026-12-28",
+    "tag": "貪污",
+    "status": "trial",
+    "text": "宜蘭縣議員當選人黃士駿涉嫌於選前以每戶1萬元或每票1000元代價買票，並以「借廁所」為由將賄款藏於馬桶水箱，宜蘭地檢署偵結，依違反公職人員選舉罷免法起訴黃士駿及2名樁腳，並對其提起當選無效之訴。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "自由日日Shoot》宜金3議員當選人買票起訴 國民黨黃士駿、王國代 無黨籍莊勝騏 檢將提當選無效",
+      "url": "https://tw.news.yahoo.com/%E8%87%AA%E7%94%B1%E6%97%A5%E6%97%A5shoot-%E5%AE%9C%E9%87%913%E8%AD%B0%E5%93%A1%E7%95%B6%E9%81%B8%E4%BA%BA%E8%B2%B7%E7%A5%A8%E8%B5%B7%E8%A8%B4-%E5%9C%8B%E6%B0%91%E9%BB%A8%E9%BB%83%E5%A3%AB%E9%A7%BF-%E7%8E%8B%E5%9C%8B%E4%BB%A3-%E7%84%A1%E9%BB%A8%E7%B1%8D%E8%8E%8A%E5%8B%9D%E9%A8%8F-213000272.html",
+      "kind": "news"
+     },
+     {
+      "pub": "聯合報",
+      "t": "宜蘭縣議員當選人黃士駿涉買票案偵結 檢方起訴3人並提當選無效之訴",
+      "url": "https://udn.com/news/story/7321/9965629",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "議員選舉賄選案",
+    "party": "國民黨",
+    "inbox": "wk-20261230-5"
+   },
+   "id": "wk-20261230-5",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "林慈愛",
+   "aliases": [],
+   "category": "民意代表",
+   "related": [],
+   "summary": "新竹市議員林慈愛於議會正副議長選舉中未依黨團決議投票，導致國民黨失去副議長席次，國民黨新竹市黨部經查證後，決議將其開除黨籍。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-29",
+    "tag": "其他",
+    "status": "admin",
+    "text": "新竹市議員林慈愛於議會正副議長選舉中未依黨團決議投票，導致國民黨失去副議長席次，國民黨新竹市黨部經查證後，決議將其開除黨籍。",
+    "sources": [
+     {
+      "pub": "ETtoday新聞雲",
+      "t": "國民黨開鍘！4屆議員跑票痛失竹市副議長 市黨部決議開除黨籍",
+      "url": "https://www.ettoday.net/news/20261229/3296512.htm",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "新竹市議會正副議長選舉跑票案",
+    "party": "國民黨",
+    "inbox": "wk-20261230-6"
+   },
+   "id": "wk-20261230-6",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "中華統一促進黨",
+   "aliases": [],
+   "category": "組織/政黨",
+   "related": [
+    "張安樂"
+   ],
+   "summary": "中華統一促進黨於台北市舉辦「中國共產黨11屆三中全會48週年」紀念活動暨「和平統一、一國兩制」論壇，陸委會表示將依法瞭解該活動是否涉及違反兩岸人民關係條例或國安",
+   "verified": false,
+   "event": {
+    "date": "2026-12-27",
+    "tag": "涉中",
+    "status": "invest",
+    "text": "中華統一促進黨於台北市舉辦「中國共產黨11屆三中全會48週年」紀念活動暨「和平統一、一國兩制」論壇，陸委會表示將依法瞭解該活動是否涉及違反兩岸人民關係條例或國安法等規定。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "統促黨北市第二果菜市場宴會館辦「和平統一」論壇 陸委會回應了",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687261",
+      "kind": "news"
+     },
+     {
+      "pub": "自由時報",
+      "t": "統促黨台北市辦統戰活動 內政部：若涉國安法依法究辦",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687298",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "舉辦紀念中共全會及統一論壇",
+    "inbox": "wk-20261230-7"
+   },
+   "id": "wk-20261230-7",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "蝦皮購物",
+   "aliases": [],
+   "category": "App/科技",
+   "related": [],
+   "summary": "蝦皮購物證實發生資安事件，涉及2024年撥款提領紀錄及2025年部分聊聊對話紀錄，平台已向數發部通報並提供受影響用戶蝦幣補償。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-28",
+    "tag": "資安",
+    "status": "admin",
+    "text": "蝦皮購物證實發生資安事件，涉及2024年撥款提領紀錄及2025年部分聊聊對話紀錄，平台已向數發部通報並提供受影響用戶蝦幣補償。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "蝦皮爆資安事件！帳戶突然多500蝦幣 網嘆不知該哭還是笑",
+      "url": "https://3c.ltn.com.tw/news/68837",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "資安事件導致個資外洩",
+    "inbox": "wk-20261230-8"
+   },
+   "id": "wk-20261230-8",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "王女",
+   "aliases": [],
+   "category": "其他",
+   "related": [],
+   "summary": "王女於屏東縣後庄代天府及台灣五府千歲慈善展望會擔任會計期間，利用職務之便侵占公款共1384萬餘元，屏東地方法院一審依業務侵占罪判處有期徒刑3年10月，可上訴。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-28",
+    "tag": "犯罪/司法",
+    "status": "guilty",
+    "text": "王女於屏東縣後庄代天府及台灣五府千歲慈善展望會擔任會計期間，利用職務之便侵占公款共1384萬餘元，屏東地方法院一審依業務侵占罪判處有期徒刑3年10月，可上訴。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "廟方行善助學逾20年 女會計辯投資失利遭詐騙 捲1384萬 法院判3年10月",
+      "url": "https://udn.com/news/story/7321/9967547",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "業務侵占案",
+    "inbox": "wk-20261230-9"
+   },
+   "id": "wk-20261230-9",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "呂秋遠",
+   "aliases": [],
+   "category": "企業人物",
+   "related": [],
+   "summary": "律師呂秋遠經營的宇達經貿法律事務所，因要求懷孕員工在墮胎與離職間二選一，並於員工拒絕墮胎後終止勞動契約，遭台北市勞動局認定違反性別平等工作法並裁罰30萬元；民事",
+   "verified": false,
+   "event": {
+    "date": "2026-12-29",
+    "tag": "性別歧視",
+    "status": "guilty",
+    "text": "律師呂秋遠經營的宇達經貿法律事務所，因要求懷孕員工在墮胎與離職間二選一，並於員工拒絕墮胎後終止勞動契約，遭台北市勞動局認定違反性別平等工作法並裁罰30萬元；民事訴訟部分，高等法院認定其構成懷孕歧視，判決賠償30萬元確定。",
+    "sources": [
+     {
+      "pub": "自由時報",
+      "t": "遭前實習律師控懷孕歧視 呂秋遠二審改判賠30萬確定",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5687065",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "懷孕歧視案",
+    "inbox": "wk-20261230-10"
+   },
+   "holdings": [
+    {
+     "name": "宇達經貿法律事務所",
+     "kind": "事業",
+     "note": "呂秋遠經營之事務所",
+     "src": {
+      "pub": "自由時報",
+      "t": "遭前實習律師控懷孕歧視 呂秋遠二審改判賠30萬確定",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5687065",
+      "kind": "news"
+     },
+     "manual": true
+    }
+   ],
+   "id": "wk-20261230-10",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "台中榮總",
+   "aliases": [],
+   "category": "企業/品牌",
+   "related": [],
+   "summary": "台中榮總前副主任涉嫌收賄，經檢察官偵結起訴，案件移審法院後，法院裁定接續羈押。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-29",
+    "tag": "貪污",
+    "status": "trial",
+    "text": "台中榮總前副主任涉嫌收賄，經檢察官偵結起訴，案件移審法院後，法院裁定接續羈押。",
+    "sources": [
+     {
+      "pub": "中央社",
+      "t": "醫美診所施打過量牛奶針致死 醫師判刑10月緩刑2年",
+      "url": "https://www.cna.com.tw/news/afe/202612290336.aspx",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "前副主任涉收賄案",
+    "inbox": "wk-20261230-11"
+   },
+   "id": "wk-20261230-11",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "林律吟",
+   "aliases": [],
+   "category": "其他",
+   "related": [],
+   "summary": "台北科技大學教授林律吟被控以「互換發票」手法，涉嫌不實核銷研究經費，檢廉於12月29日發動約談。",
+   "verified": false,
+   "event": {
+    "date": "2026-12-29",
+    "tag": "貪污",
+    "status": "invest",
+    "text": "台北科技大學教授林律吟被控以「互換發票」手法，涉嫌不實核銷研究經費，檢廉於12月29日發動約談。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "愛因斯坦培植計畫得主 北科大美女教授涉詐研究經費送辦",
+      "url": "https://udn.com/news/story/7321/9967840",
+      "kind": "news"
+     }
+    ],
+    "manual": true,
+    "case": "研究經費核銷案",
+    "inbox": "wk-20261230-12"
+   },
+   "id": "wk-20261230-12",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
+  },
+  {
+   "name": "徐永明",
+   "aliases": [],
+   "category": "民意代表",
+   "related": [],
+   "summary": "徐永明曾捲入涉貪案，經二審判決無罪確定。",
+   "verified": true,
+   "event": {
+    "date": "2026-12-26",
+    "tag": "貪污",
+    "status": "clear",
+    "text": "徐永明曾捲入涉貪案，經二審判決無罪確定。",
+    "sources": [
+     {
+      "pub": "聯合新聞網",
+      "t": "時力前主席徐永明加入民眾黨 黃國昌：歡迎一起為司法改革奮戰",
+      "url": "https://udn.com/news/story/6656/9963213",
+      "kind": "news"
+     },
+     {
+      "pub": "Yahoo奇摩新聞",
+      "t": "徐永明加入民眾黨下一步曝光！黃國昌證實邀接政策會副主委",
+      "url": "https://tw.news.yahoo.com/%E5%BE%90%E6%B0%B8%E6%98%8E%E5%8A%A0%E5%85%A5%E6%B0%91%E7%9C%BE%E9%BB%A8%E4%B8%8B-%E6%AD%A5%E6%9B%9D%E5%85%89-%E9%BB%83%E5%9C%8B%E6%98%8C%E8%AD%89%E5%AF%A6%E9%82%80%E6%8E%A5%E6%94%BF%E7%AD%96%E6%9C%83%E5%89%AF%E4%B8%BB%E5%A7%94-082307418.html",
+      "kind": "news"
+     }
+    ],
+    "manual": false,
+    "case": "貪污案（後續進度）",
+    "party": "時代力量",
+    "inbox": "wk-20261230-13"
+   },
+   "id": "wk-20261230-13",
+   "created": "2026-12-29T18:19:47Z",
+   "stage": "ai",
+   "origin": "weekly"
   }
  ],
- "updated": "2026-12-28T21:11:37Z"
+ "updated": "2026-12-29T18:19:47Z"
 }
