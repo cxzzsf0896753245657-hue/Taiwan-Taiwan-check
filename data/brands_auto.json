@@ -1,0 +1,31 @@
+{
+ "e-shencj": [],
+ "a-e344ccf6": [
+  {
+   "name": "拓荒資本",
+   "kind": "關係企業",
+   "note": "同由陳鵬宇掌控之關聯公司",
+   "src": {
+    "pub": "中時新聞網",
+    "t": "港商「鎔耀諮詢」7年吸金9.3億 檢調搜24處約談12人",
+    "url": "https://www.chinatimes.com/realtimenews/20261217004291-260402",
+    "kind": "news"
+   },
+   "manual": true
+  }
+ ],
+ "a-8ac8b05c": [
+  {
+   "name": "麥味登",
+   "kind": "品牌",
+   "note": "連鎖早午餐品牌",
+   "src": {
+    "pub": "自由時報",
+    "t": "麥味登APP被駭部分會員個資外流 已啟動資安應變",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5681798",
+    "kind": "news"
+   },
+   "manual": true
+  }
+ ]
+}
